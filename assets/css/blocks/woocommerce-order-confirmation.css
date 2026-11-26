@@ -1,0 +1,81 @@
+/**
+ * Order confirmation (templates/order-confirmation.html): the order summary on
+ * hairlines, the totals as a ruled table, the addresses in Panels.
+ * Loaded for each order-confirmation block that carries these styles.
+ */
+
+.wc-block-order-confirmation-status {
+	margin-block-end: var(--wp--preset--spacing--40);
+}
+
+.wc-block-order-confirmation-status > :is(h1, h2, p) {
+	margin-block: 0 var(--wp--preset--spacing--20);
+}
+
+/* Order number, date, total, email, payment: one ruled row of facts. */
+.wc-block-order-confirmation-summary-list {
+	border-block: 1px solid var(--wp--preset--color--line);
+	margin-block: 0 var(--wp--preset--spacing--60);
+	padding-block: var(--wp--preset--spacing--40);
+}
+
+.wc-block-order-confirmation-summary-list-item__key {
+	color: var(--wp--preset--color--ink-3);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.wc-block-order-confirmation-summary-list-item__value {
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+/* Totals: rows on hairlines, no boxed cells. */
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table {
+	border: 0;
+	border-collapse: collapse;
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(th, td) {
+	border: 0;
+	border-block-end: 1px solid var(--wp--preset--color--line);
+	padding-block: 14px;
+	padding-inline: 0 var(--wp--preset--spacing--20);
+	text-align: start;
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th {
+	border-block-end-color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--cairo);
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th:last-child {
+	text-align: end;
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(td, tfoot th):last-child {
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+	text-align: end;
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table tfoot tr:last-child :is(th, td) {
+	border-block-end: 0;
+	font-size: var(--wp--preset--font-size--large);
+}
+
+.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table a {
+	color: var(--wp--preset--color--ink);
+}
+
+/* Shipping and billing addresses as Panels. */
+.wc-block-order-confirmation-address-wrapper :is(.wc-block-order-confirmation-shipping-address, .wc-block-order-confirmation-billing-address) {
+	background-color: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--preset--border-radius--lg);
+	padding: var(--wp--preset--spacing--40);
+}
+
+.wc-block-order-confirmation-address-wrapper address {
+	font-style: normal;
+	line-height: 1.8;
+}

@@ -1,0 +1,49 @@
+/**
+ * Query and comments pagination (className mizan-pagination): a ruled row,
+ * page numbers in Cairo as 44px targets, the current page filled in ink.
+ * Core flips the arrows in right-to-left languages.
+ */
+
+.mizan-pagination {
+	border-block-start: 1px solid var(--wp--preset--color--line);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+	gap: var(--wp--preset--spacing--20);
+	padding-block-start: var(--wp--preset--spacing--40);
+}
+
+.mizan-pagination :is(a, .page-numbers) {
+	align-items: center;
+	border-radius: var(--wp--preset--border-radius--md);
+	color: var(--wp--preset--color--ink);
+	display: inline-flex;
+	gap: 6px;
+	justify-content: center;
+	min-height: 44px;
+	min-width: 44px;
+	padding-inline: 12px;
+	text-decoration: none;
+	transition: background-color var(--wp--custom--transition);
+}
+
+.mizan-pagination a:hover {
+	background-color: var(--wp--preset--color--sunken);
+}
+
+.mizan-pagination .page-numbers.current {
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--on-primary);
+}
+
+.mizan-pagination .page-numbers.dots {
+	color: var(--wp--preset--color--ink-3);
+	min-width: 0;
+	padding-inline: 4px;
+}
+
+/* The numbers stay together in the middle of the row. */
+.mizan-pagination :is(.wp-block-query-pagination-numbers, .wp-block-comments-pagination-numbers) {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}

@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Dark",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "name": "Paper", "color": "#111214" },
+				{ "slug": "surface", "name": "Surface", "color": "#1A1B1F" },
+				{ "slug": "sunken", "name": "Sunken", "color": "#0B0C0E" },
+				{ "slug": "media", "name": "Media", "color": "#202126" },
+				{ "slug": "ink", "name": "Ink", "color": "#F1F0EC" },
+				{ "slug": "ink-2", "name": "Ink secondary", "color": "#BFC1C6" },
+				{ "slug": "ink-3", "name": "Ink tertiary", "color": "#9A9EA5" },
+				{ "slug": "line", "name": "Line", "color": "#2A2C31" },
+				{ "slug": "line-2", "name": "Line strong", "color": "#3B3E44" },
+				{ "slug": "field", "name": "Field border", "color": "#71757D" },
+				{ "slug": "accent", "name": "Saffron", "color": "#F2AE40" },
+				{ "slug": "accent-ink", "name": "Saffron text", "color": "#F5BF63" },
+				{ "slug": "accent-soft", "name": "Saffron soft", "color": "#33270F" },
+				{ "slug": "on-accent", "name": "On saffron", "color": "#111214" },
+				{ "slug": "primary", "name": "Primary", "color": "#F1F0EC" },
+				{ "slug": "on-primary", "name": "On primary", "color": "#111214" },
+				{ "slug": "success", "name": "Success", "color": "#5CC98F" },
+				{ "slug": "success-soft", "name": "Success soft", "color": "#11281C" },
+				{ "slug": "error", "name": "Error", "color": "#FF8A7E" },
+				{ "slug": "error-soft", "name": "Error soft", "color": "#381613" },
+				{ "slug": "warning", "name": "Warning", "color": "#F5BF63" },
+				{ "slug": "warning-soft", "name": "Warning soft", "color": "#33270F" },
+				{ "slug": "info", "name": "Info", "color": "#93B4FF" },
+				{ "slug": "info-soft", "name": "Info soft", "color": "#141F37" }
+			]
+		},
+		"custom": {
+			"primary-hover": "#FFFFFF",
+			"primary-active": "#D9D8D3",
+			"scrim": "rgba(0, 0, 0, 0.62)"
+		},
+		"shadow": {
+			"presets": [
+				{ "slug": "raised", "name": "Raised", "shadow": "0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 16px rgba(0, 0, 0, 0.3)" },
+				{ "slug": "overlay", "name": "Overlay", "shadow": "0 24px 64px rgba(0, 0, 0, 0.55)" }
+			]
+		}
+	},
+	"styles": {
+		"css": ":root { color-scheme: dark; }"
+	}
+}

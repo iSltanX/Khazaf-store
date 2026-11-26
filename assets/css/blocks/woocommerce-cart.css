@@ -1,0 +1,257 @@
+/**
+ * Cart and Checkout blocks (loaded for woocommerce/cart and woocommerce/checkout).
+ *
+ * Only WooCommerce's component classes (.wc-block-components-*) and block
+ * wrappers are styled, never the blocks' inner nesting. Both blocks are CSS
+ * containers, so the layout changes with @container, not .is-large.
+ */
+
+/* ==========================================================================
+   Order summary: a Panel beside the items at wide sizes
+   ========================================================================== */
+
+@container (min-width: 920px) {
+	.wp-block-woocommerce-cart-totals-block,
+	.wp-block-woocommerce-checkout-totals-block {
+		background-color: var(--wp--preset--color--surface);
+		border: 1px solid var(--wp--preset--color--line);
+		border-radius: var(--wp--preset--border-radius--lg);
+		padding: var(--wp--preset--spacing--40);
+	}
+}
+
+/* Section titles of the summary and the checkout steps speak in Cairo. */
+.wc-block-cart__totals-title,
+.wc-block-components-checkout-step__title,
+.wc-block-components-checkout-order-summary__title-text,
+.wc-block-components-title {
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+.wc-block-components-checkout-step__title {
+	font-size: var(--wp--preset--font-size--x-large);
+}
+
+/* Money in Cairo, in ink: prices are never red. */
+.wc-block-components-totals-item__value,
+.wc-block-components-product-price,
+.wc-block-cart-item__total,
+.wc-block-components-order-summary-item__total-price {
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+.wc-block-components-totals-footer-item .wc-block-components-totals-item__label,
+.wc-block-components-totals-footer-item .wc-block-components-totals-item__value {
+	font-size: var(--wp--preset--font-size--x-large);
+}
+
+.wc-block-components-totals-item__description,
+.wc-block-components-totals-footer-item-tax {
+	color: var(--wp--preset--color--ink-2);
+	font-size: var(--wp--preset--font-size--small);
+}
+
+/* The struck-through price before a discount stays quiet. */
+.wc-block-components-product-price del {
+	color: var(--wp--preset--color--ink-3);
+	font-weight: 400;
+}
+
+/* "Save 13%" uses the saffron badge, like the product cards. */
+.wc-block-components-sale-badge {
+	background-color: var(--wp--preset--color--accent);
+	border: 0;
+	border-radius: var(--wp--preset--border-radius--xs);
+	color: var(--wp--preset--color--on-accent);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+/* Below 920px each cart row is a grid whose price column is as wide as its
+   widest line, and WooCommerce keeps "Save 450.00 SAR" on one line: on a
+   390px phone the row grew past the page. There the badge puts the word
+   above the amount (the amount itself never breaks) and stays that narrow. */
+@container (max-width: 919px) {
+	.wc-block-cart-item__total .wc-block-components-sale-badge {
+		inline-size: min-content;
+		white-space: normal;
+	}
+}
+
+/* ==========================================================================
+   Items
+   ========================================================================== */
+
+.wc-block-components-product-name {
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--almarai);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+a.wc-block-components-product-name:hover {
+	text-decoration: underline;
+}
+
+.wc-block-cart-items .wc-block-cart-items__row {
+	border-color: var(--wp--preset--color--line);
+}
+
+.wc-block-cart-item__image img,
+.wc-block-components-order-summary-item__image img {
+	background-color: var(--wp--preset--color--media);
+	border-radius: var(--wp--preset--border-radius--sm);
+}
+
+.wc-block-components-product-metadata {
+	color: var(--wp--preset--color--ink-2);
+}
+
+.wc-block-components-quantity-selector {
+	border-color: var(--wp--preset--color--line-2);
+	border-radius: var(--wp--preset--border-radius--md);
+}
+
+.wc-block-components-quantity-selector .wc-block-components-quantity-selector__button {
+	color: var(--wp--preset--color--ink);
+	min-width: 44px;
+}
+
+/* The theme's text-field padding (theme.json) also reached the number between
+   the buttons and made the stepper 32px wider, too wide for the cart row on
+   phones. Keep the height, drop the side padding. */
+.wc-block-components-quantity-selector input.wc-block-components-quantity-selector__input {
+	padding-inline: 0;
+}
+
+/* The quantity on each summary thumbnail: an ink dot with the number. */
+.wc-block-components-order-summary-item__quantity {
+	background-color: var(--wp--preset--color--primary);
+	border-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--on-primary);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+/* ==========================================================================
+   Buttons: theme buttons (wp-element-button) with clear states
+   ========================================================================== */
+
+.wc-block-components-button:not(.is-link):disabled,
+.wc-block-components-button:not(.is-link)[aria-disabled="true"] {
+	cursor: not-allowed;
+	opacity: 0.5;
+}
+
+.wc-block-components-button:not(.is-link):focus-visible {
+	outline: 2px solid var(--wp--preset--color--ink);
+	outline-offset: 2px;
+}
+
+.wc-block-components-button.is-link {
+	color: var(--wp--preset--color--ink);
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+/* The checkout button stays on screen at the bottom on phones. Its bar takes
+   the page color and a soft shadow that also works in the Dark style. */
+.wc-block-cart__submit-container--sticky {
+	background-color: var(--wp--preset--color--paper);
+}
+
+.wc-block-cart__submit-container--sticky::before {
+	color: color-mix(in srgb, var(--wp--preset--color--ink) 12%, transparent);
+}
+
+/* ==========================================================================
+   Choices, notices and errors
+   ========================================================================== */
+
+/* Shipping and payment options: the chosen one is ruled in ink. */
+.wc-block-components-radio-control--highlight-checked .wc-block-components-radio-control-accordion-option--checked-option-highlighted,
+.wc-block-components-radio-control--highlight-checked label.wc-block-components-radio-control__option--checked-option-highlighted {
+	box-shadow: inset 0 0 0 1.5px var(--wp--preset--color--ink);
+}
+
+.wc-block-components-radio-control__input:checked {
+	border-color: var(--wp--preset--color--ink);
+}
+
+.wc-block-components-radio-control__input:checked::before {
+	background-color: var(--wp--preset--color--ink);
+}
+
+.wc-block-components-checkbox .wc-block-components-checkbox__input[type="checkbox"]:checked {
+	background-color: var(--wp--preset--color--primary);
+	border-color: var(--wp--preset--color--primary);
+}
+
+.wc-block-components-checkbox .wc-block-components-checkbox__mark {
+	fill: var(--wp--preset--color--on-primary);
+}
+
+/* Field errors: the error color with the message, never color alone. */
+.wc-block-components-validation-error {
+	color: var(--wp--preset--color--error);
+}
+
+.wc-block-components-text-input.has-error input,
+.wc-block-components-combobox .has-error input,
+.wc-blocks-components-select.has-error .wc-blocks-components-select__select {
+	border-color: var(--wp--preset--color--error);
+	box-shadow: inset 0 0 0 1px var(--wp--preset--color--error);
+}
+
+.wc-block-components-text-input.has-error label {
+	color: var(--wp--preset--color--error);
+}
+
+/* Fields: WooCommerce paints them white whatever the theme, so the Dark
+   style would get light boxes with faint labels. "body" outranks its rules. */
+body .wc-block-components-form .wc-block-components-text-input input:not([type="checkbox"]),
+body .wc-block-components-text-input input:not([type="checkbox"]),
+body .wc-block-components-textarea,
+body .wc-blocks-components-select .wc-blocks-components-select__container,
+body .wc-blocks-components-select .wc-blocks-components-select__select {
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--ink);
+}
+
+body .wc-block-components-form .wc-block-components-text-input input:not([type="checkbox"]),
+body .wc-block-components-text-input input:not([type="checkbox"]),
+body .wc-block-components-textarea {
+	border-color: var(--wp--preset--color--field);
+}
+
+body .wc-block-components-form .wc-block-components-text-input label,
+body .wc-block-components-text-input label,
+body .wc-blocks-components-select .wc-blocks-components-select__label {
+	color: var(--wp--preset--color--ink-2);
+}
+
+/* WooCommerce clears the country field's top margin because it expects the
+   field to open the address form; here it follows the name fields, so it sat
+   flush against them. Give it the gap of the other fields unless it is first. */
+.wc-block-components-form .wc-block-components-address-form > .wc-block-components-country-input:not(:first-child) {
+	margin-block-start: 12px;
+}
+
+/* Delivery or pickup: the chosen option on the surface, ruled in ink. */
+body .wc-block-checkout__shipping-method-option.wc-block-checkout__shipping-method-option--selected {
+	background-color: var(--wp--preset--color--surface);
+	border-color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--ink);
+}
+
+/* Focused fields get the theme's focus halo. */
+.wc-block-components-text-input input:focus,
+.wc-blocks-components-select .wc-blocks-components-select__select:focus,
+.wc-block-components-textarea:focus {
+	border-color: var(--wp--preset--color--ink);
+	box-shadow: inset 0 0 0 1px var(--wp--preset--color--ink), 0 0 0 4px var(--wp--preset--color--accent-soft);
+	outline: 2px solid transparent;
+}

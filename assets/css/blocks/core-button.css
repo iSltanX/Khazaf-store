@@ -1,0 +1,14 @@
+/**
+ * Button block — states for the "Outline" style.
+ * Base colors, border and padding come from theme.json (core/button → variations → outline).
+ */
+
+.wp-block-button.is-style-outline > .wp-element-button:hover {
+	background-color: var(--wp--preset--color--sunken);
+	color: var(--wp--preset--color--ink);
+}
+
+.wp-block-button.is-style-outline > .wp-element-button:active {
+	background-color: var(--wp--preset--color--line);
+	color: var(--wp--preset--color--ink);
+}

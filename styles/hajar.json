@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Hajar",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "name": "Paper", "color": "#F6F7F8" },
+				{ "slug": "surface", "name": "Surface", "color": "#FFFFFF" },
+				{ "slug": "sunken", "name": "Sunken", "color": "#EDEFF1" },
+				{ "slug": "media", "name": "Media", "color": "#ECEFF1" },
+				{ "slug": "ink", "name": "Ink", "color": "#101418" },
+				{ "slug": "ink-2", "name": "Ink secondary", "color": "#474E56" },
+				{ "slug": "ink-3", "name": "Ink tertiary", "color": "#5F666E" },
+				{ "slug": "line", "name": "Line", "color": "#E1E4E7" },
+				{ "slug": "line-2", "name": "Line strong", "color": "#C8CDD2" },
+				{ "slug": "field", "name": "Field border", "color": "#838A92" },
+				{ "slug": "accent", "name": "Accent", "color": "#2BB3A3" },
+				{ "slug": "accent-ink", "name": "Accent text", "color": "#0B6B60" },
+				{ "slug": "accent-soft", "name": "Accent soft", "color": "#DDF4F1" },
+				{ "slug": "on-accent", "name": "On accent", "color": "#101418" },
+				{ "slug": "primary", "name": "Primary", "color": "#101418" },
+				{ "slug": "on-primary", "name": "On primary", "color": "#FFFFFF" },
+				{ "slug": "success", "name": "Success", "color": "#1B7A4B" },
+				{ "slug": "success-soft", "name": "Success soft", "color": "#E4F2EA" },
+				{ "slug": "error", "name": "Error", "color": "#B3261E" },
+				{ "slug": "error-soft", "name": "Error soft", "color": "#FBEAE8" },
+				{ "slug": "warning", "name": "Warning", "color": "#8A5300" },
+				{ "slug": "warning-soft", "name": "Warning soft", "color": "#FCEFD8" },
+				{ "slug": "info", "name": "Info", "color": "#2C55A0" },
+				{ "slug": "info-soft", "name": "Info soft", "color": "#E9EFFA" }
+			]
+		},
+		"custom": {
+			"primary-hover": "#2A3036",
+			"primary-active": "#000000"
+		},
+		"border": {
+			"radiusSizes": [
+				{ "slug": "xs", "name": "Badge", "size": "2px" },
+				{ "slug": "sm", "name": "Image", "size": "2px" },
+				{ "slug": "md", "name": "Control", "size": "4px" },
+				{ "slug": "lg", "name": "Panel", "size": "6px" },
+				{ "slug": "xl", "name": "Sheet", "size": "8px" },
+				{ "slug": "pill", "name": "Pill", "size": "999px" }
+			]
+		}
+	}
+}

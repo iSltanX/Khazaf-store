@@ -1,0 +1,38 @@
+/**
+ * Post content: the page links that WordPress adds under a post split with
+ * the Page Break block ("Pages: 1 2 3"), styled like the theme's pagination.
+ */
+
+.wp-block-post-content .post-nav-links {
+	align-items: center;
+	border-block-start: 1px solid var(--wp--preset--color--line);
+	color: var(--wp--preset--color--ink-2);
+	display: flex;
+	flex-wrap: wrap;
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+	gap: 4px;
+	margin-block-start: var(--wp--preset--spacing--60);
+	padding-block-start: var(--wp--preset--spacing--40);
+}
+
+.wp-block-post-content .post-nav-links .post-page-numbers {
+	align-items: center;
+	border-radius: var(--wp--preset--border-radius--md);
+	color: var(--wp--preset--color--ink);
+	display: inline-flex;
+	justify-content: center;
+	min-height: 44px;
+	min-width: 44px;
+	text-decoration: none;
+	transition: background-color var(--wp--custom--transition);
+}
+
+.wp-block-post-content .post-nav-links a.post-page-numbers:hover {
+	background-color: var(--wp--preset--color--sunken);
+}
+
+.wp-block-post-content .post-nav-links .post-page-numbers.current {
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--on-primary);
+}

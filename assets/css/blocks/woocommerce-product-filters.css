@@ -1,0 +1,66 @@
+/**
+ * Product Filters (patterns/product-catalog.php): the filter column of the
+ * shop. The title sits on an ink line and each filter on a hairline, like the
+ * filter panel in the design. On phones WooCommerce shows the same filters in
+ * an overlay; it takes the page colors.
+ */
+
+.mizan-filters .mizan-filters__title {
+	border-block-end: 1px solid var(--wp--preset--color--ink);
+	margin: 0;
+	padding-block-end: 14px;
+}
+
+.mizan-filters :is(
+	.wp-block-woocommerce-product-filter-price,
+	.wp-block-woocommerce-product-filter-taxonomy,
+	.wp-block-woocommerce-product-filter-attribute,
+	.wp-block-woocommerce-product-filter-rating,
+	.wp-block-woocommerce-product-filter-status
+) {
+	border-block-end: 1px solid var(--wp--preset--color--line);
+	margin: 0;
+	padding-block: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+}
+
+.mizan-filters .mizan-filter__title {
+	margin-block: 0 var(--wp--preset--spacing--20);
+}
+
+/* Active filters on top, with "Clear all" as a quiet text button. */
+.mizan-filters .wp-block-woocommerce-product-filter-active {
+	padding-block-start: var(--wp--preset--spacing--30);
+}
+
+.mizan-filters .wc-block-product-filter-clear-button .wp-element-button {
+	background: transparent;
+	border: 0;
+	color: var(--wp--preset--color--ink);
+	font-size: var(--wp--preset--font-size--small);
+	min-height: 44px;
+	padding-inline: 0;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+/* Overlay on phones: the page color, the theme's scrim behind it. */
+.wc-block-product-filters .wc-block-product-filters__overlay-dialog {
+	background-color: var(--wp--preset--color--paper);
+	color: var(--wp--preset--color--ink);
+}
+
+.wc-block-product-filters .wc-block-product-filters__overlay-wrapper {
+	background-color: var(--wp--custom--scrim);
+}
+
+/* The "Filter products" button WooCommerce shows on phones only. Its display
+   stays WooCommerce's: it hides the button on wider screens. */
+.wc-block-product-filters .wc-block-product-filters__open-overlay {
+	border: 1px solid var(--wp--preset--color--line-2);
+	border-radius: var(--wp--preset--border-radius--md);
+	color: var(--wp--preset--color--ink);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+	min-height: 44px;
+	padding-inline: 16px;
+}

@@ -1,0 +1,28 @@
+/**
+ * Product Gallery (patterns/hidden-single-product.php): images on the media
+ * ground with the image radius, the active thumbnail outlined in ink.
+ */
+
+.wc-block-product-gallery .wc-block-product-gallery-large-image,
+.wc-block-product-gallery-thumbnails img {
+	background-color: var(--wp--preset--color--media);
+	border-radius: var(--wp--preset--border-radius--sm);
+}
+
+.wc-block-product-gallery .wc-block-product-gallery-large-image {
+	overflow: hidden;
+}
+
+.wc-block-product-gallery-thumbnails--active-outline .wc-block-product-gallery-thumbnails__thumbnail__image--is-active {
+	outline-color: var(--wp--preset--color--ink);
+}
+
+/* Previous / next: round surface buttons with a 44px target. */
+.wc-block-product-gallery .wc-block-next-previous-buttons__button {
+	background-color: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--preset--border-radius--pill);
+	color: var(--wp--preset--color--ink);
+	min-height: 44px;
+	min-width: 44px;
+}

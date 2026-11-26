@@ -1,0 +1,48 @@
+/**
+ * Previous / next post links (patterns/hidden-post-footer.php): a ruled row,
+ * a small label over the linked title. The next post sits at the end of the
+ * line: left in Arabic, right in English.
+ */
+
+.mizan-post-nav {
+	border-block-start: 1px solid var(--wp--preset--color--line);
+	padding-block-start: var(--wp--preset--spacing--40);
+}
+
+/* The only post has no neighbours: no empty ruled row. */
+.mizan-post-nav:not(:has(a)) {
+	display: none;
+}
+
+.mizan-post-nav__link a {
+	color: var(--wp--preset--color--ink);
+	display: inline-flex;
+	flex-direction: column;
+	gap: 4px;
+	min-height: 44px;
+	text-decoration: none;
+}
+
+.mizan-post-nav__link .post-navigation-link__label {
+	color: var(--wp--preset--color--ink-3);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 700;
+}
+
+.mizan-post-nav__link .post-navigation-link__title {
+	font-family: var(--wp--preset--font-family--cairo);
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 700;
+	line-height: 1.5;
+}
+
+.mizan-post-nav__link a:hover .post-navigation-link__title {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: 4px;
+}
+
+.mizan-post-nav .post-navigation-link-next {
+	text-align: end;
+}

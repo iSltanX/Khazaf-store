@@ -1,0 +1,39 @@
+/**
+ * Chips (woocommerce/product-filter-chips): the variation choices on the
+ * product page (color, capacity, weight) and chip-style filters. Pills with a
+ * 44px target; the chosen one is filled in ink. WooCommerce reads these
+ * variables, the same ones its chip color settings write.
+ */
+
+.wc-block-product-filter-chips {
+	--wc-product-filter-chips-text: var(--wp--preset--color--ink);
+	--wc-product-filter-chips-background: var(--wp--preset--color--surface);
+	--wc-product-filter-chips-border: var(--wp--preset--color--line-2);
+	--wc-product-filter-chips-selected-text: var(--wp--preset--color--on-primary);
+	--wc-product-filter-chips-selected-background: var(--wp--preset--color--primary);
+	--wc-product-filter-chips-selected-border: var(--wp--preset--color--primary);
+}
+
+.wc-block-product-filter-chips .wc-block-product-filter-chips__item {
+	border-radius: var(--wp--preset--border-radius--pill);
+	font-size: var(--wp--preset--font-size--small);
+	min-height: 44px;
+	padding-inline: 16px;
+	transition: border-color var(--wp--custom--transition), background-color var(--wp--custom--transition);
+}
+
+.wc-block-product-filter-chips .wc-block-product-filter-chips__item:hover {
+	border-color: var(--wp--preset--color--ink);
+}
+
+.wc-block-product-filter-chips .wc-block-product-filter-chips__item:focus-visible {
+	outline: 2px solid var(--wp--preset--color--ink);
+	outline-offset: 2px;
+}
+
+/* A choice that cannot be bought stays visible but reads as unavailable. */
+.wc-block-product-filter-chips .wc-block-product-filter-chips__item:disabled,
+.wc-block-product-filter-chips .wc-block-product-filter-chips__item[aria-disabled="true"] {
+	opacity: 0.45;
+	text-decoration: line-through;
+}

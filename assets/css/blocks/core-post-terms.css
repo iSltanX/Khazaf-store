@@ -1,0 +1,38 @@
+/**
+ * Post terms: the tags at the end of a post (className mizan-post-tags)
+ * as ruled pills, like the makers row on the front page.
+ */
+
+.wp-block-post-terms.mizan-post-tags {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--10);
+}
+
+.mizan-post-tags .wp-block-post-terms__prefix {
+	color: var(--wp--preset--color--ink-3);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+	margin-inline-end: 4px;
+}
+
+.mizan-post-tags .wp-block-post-terms__separator {
+	display: none;
+}
+
+.mizan-post-tags a {
+	align-items: center;
+	border: 1px solid var(--wp--preset--color--line-2);
+	border-radius: var(--wp--preset--border-radius--pill);
+	color: var(--wp--preset--color--ink);
+	display: inline-flex;
+	min-height: 44px;
+	padding-inline: 16px;
+	text-decoration: none;
+	transition: border-color var(--wp--custom--transition);
+}
+
+.mizan-post-tags a:hover {
+	border-color: var(--wp--preset--color--ink);
+}

@@ -1,0 +1,16 @@
+/**
+ * Paragraph block — "Nuqta" style: a saffron diamond before the text.
+ * Used for eyebrows and the announcement bar.
+ */
+
+.wp-block-paragraph.is-style-mizan-nuqta::before {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 1px;
+	content: "";
+	display: inline-block;
+	height: 6px;
+	margin-inline-end: 10px;
+	transform: translateY(-0.15em) rotate(45deg);
+	vertical-align: middle;
+	width: 6px;
+}

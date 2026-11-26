@@ -1,0 +1,21 @@
+/**
+ * Site title block — the logo mark: the name followed by a saffron nuqta.
+ */
+
+.wp-block-site-title::after {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 1px;
+	content: "";
+	display: inline-block;
+	height: 0.3em;
+	margin-inline-start: 0.22em;
+	max-height: 10px;
+	max-width: 10px;
+	transform: rotate(45deg);
+	vertical-align: baseline;
+	width: 0.3em;
+}
+
+.wp-block-site-title a {
+	white-space: nowrap;
+}

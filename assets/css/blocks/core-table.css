@@ -1,0 +1,35 @@
+/**
+ * Table block — ruled rows, no boxes: hairlines between rows, headers in Cairo.
+ */
+
+.wp-block-table table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+/* "table" in the selector outranks core's ".wp-block-table td" boxed borders. */
+.wp-block-table table :is(th, td) {
+	border: 0;
+	border-block-end: 1px solid var(--wp--preset--color--line);
+	font-size: 15px;
+	line-height: 1.6;
+	padding-block: 14px;
+	padding-inline: 0 var(--wp--preset--spacing--20);
+	text-align: start;
+	vertical-align: top;
+}
+
+.wp-block-table table th {
+	color: var(--wp--preset--color--ink-2);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+}
+
+.wp-block-table table thead {
+	border-block-end: 1px solid var(--wp--preset--color--line-2);
+}
+
+.wp-block-table figcaption {
+	text-align: start;
+}

@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Nili",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "paper", "name": "Paper", "color": "#FAFAF7" },
+				{ "slug": "surface", "name": "Surface", "color": "#FFFFFF" },
+				{ "slug": "sunken", "name": "Sunken", "color": "#F1F0EB" },
+				{ "slug": "media", "name": "Media", "color": "#EDEBE6" },
+				{ "slug": "ink", "name": "Ink", "color": "#1C1F2E" },
+				{ "slug": "ink-2", "name": "Ink secondary", "color": "#4A4F63" },
+				{ "slug": "ink-3", "name": "Ink tertiary", "color": "#62677A" },
+				{ "slug": "line", "name": "Line", "color": "#E3E2DC" },
+				{ "slug": "line-2", "name": "Line strong", "color": "#CBCAC3" },
+				{ "slug": "field", "name": "Field border", "color": "#868B9A" },
+				{ "slug": "accent", "name": "Accent", "color": "#E08A5C" },
+				{ "slug": "accent-ink", "name": "Accent text", "color": "#9A4520" },
+				{ "slug": "accent-soft", "name": "Accent soft", "color": "#FBEDE5" },
+				{ "slug": "on-accent", "name": "On accent", "color": "#1C1F2E" },
+				{ "slug": "primary", "name": "Primary", "color": "#1F2B5C" },
+				{ "slug": "on-primary", "name": "On primary", "color": "#FFFFFF" },
+				{ "slug": "success", "name": "Success", "color": "#1B7A4B" },
+				{ "slug": "success-soft", "name": "Success soft", "color": "#E4F2EA" },
+				{ "slug": "error", "name": "Error", "color": "#B3261E" },
+				{ "slug": "error-soft", "name": "Error soft", "color": "#FBEAE8" },
+				{ "slug": "warning", "name": "Warning", "color": "#8A5300" },
+				{ "slug": "warning-soft", "name": "Warning soft", "color": "#FCEFD8" },
+				{ "slug": "info", "name": "Info", "color": "#2C55A0" },
+				{ "slug": "info-soft", "name": "Info soft", "color": "#E9EFFA" }
+			]
+		},
+		"custom": {
+			"primary-hover": "#2E3D7A",
+			"primary-active": "#141C3D"
+		}
+	}
+}

@@ -1,0 +1,64 @@
+/**
+ * Mini-Cart block — the header trigger: a 48px icon button with the saffron
+ * count. The badge color itself is set on the block (productCountColor).
+ */
+
+.wc-block-mini-cart__button {
+	border-radius: 10px;
+	color: var(--wp--preset--color--ink);
+	min-height: 48px;
+	min-width: 48px;
+	padding: 0 12px;
+	transition: background-color var(--wp--custom--transition);
+}
+
+.wc-block-mini-cart__button:hover {
+	background-color: var(--wp--preset--color--sunken);
+}
+
+.wc-block-mini-cart__badge {
+	color: var(--wp--preset--color--on-accent);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-weight: 700;
+}
+
+/* ==========================================================================
+   Drawer (parts/mini-cart.html). Component classes only.
+   ========================================================================== */
+
+.wc-block-mini-cart__drawer .wc-block-components-drawer__content {
+	background-color: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--ink);
+}
+
+.wc-block-mini-cart__title {
+	border-block-end: 1px solid var(--wp--preset--color--line);
+	font-family: var(--wp--preset--font-family--cairo);
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.5;
+}
+
+.wc-block-mini-cart__drawer .wc-block-components-drawer__close {
+	border-radius: 10px;
+	min-height: 44px;
+	min-width: 44px;
+}
+
+/* Product thumbnails sit on the media ground, like the product cards. */
+.wc-block-mini-cart__items .wc-block-cart-item__image img {
+	aspect-ratio: 4 / 5;
+	background-color: var(--wp--preset--color--media);
+	border-radius: var(--wp--preset--border-radius--sm);
+	object-fit: contain;
+}
+
+/* The short description repeats the product page; the drawer keeps the options only. */
+.wc-block-mini-cart__items .wc-block-components-product-metadata__description {
+	display: none;
+}
+
+.wc-block-mini-cart__footer {
+	background-color: var(--wp--preset--color--surface);
+	border-block-start: 1px solid var(--wp--preset--color--line);
+}

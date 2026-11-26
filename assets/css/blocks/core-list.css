@@ -1,0 +1,25 @@
+/**
+ * List block — "Nuqta bullets" style: a small saffron diamond replaces the dot.
+ */
+
+.wp-block-list.is-style-mizan-nuqta {
+	list-style: none;
+	padding-inline-start: 0;
+}
+
+.wp-block-list.is-style-mizan-nuqta > li {
+	padding-inline-start: 22px;
+	position: relative;
+}
+
+.wp-block-list.is-style-mizan-nuqta > li::before {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 1px;
+	content: "";
+	height: 6px;
+	inset-block-start: 0.78em;
+	inset-inline-start: 4px;
+	position: absolute;
+	transform: rotate(45deg);
+	width: 6px;
+}

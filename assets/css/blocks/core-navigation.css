@@ -1,0 +1,89 @@
+/**
+ * Navigation block — store sections in Cairo, a saffron nuqta under the
+ * current section, quiet submenu panels, and 44px touch targets.
+ */
+
+.wp-block-navigation .wp-block-navigation-item__content {
+	padding-block: 6px;
+}
+
+/* The current section carries the nuqta under its label. */
+.wp-block-navigation :is(.current-menu-item, .current-menu-ancestor) > .wp-block-navigation-item__content {
+	position: relative;
+}
+
+.wp-block-navigation :is(.current-menu-item, .current-menu-ancestor) > .wp-block-navigation-item__content::after {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 1px;
+	content: "";
+	height: 6px;
+	inset-block-end: -4px;
+	inset-inline-start: calc(50% - 3px);
+	position: absolute;
+	transform: rotate(45deg);
+	width: 6px;
+}
+
+/* Submenu panel. */
+.wp-block-navigation .wp-block-navigation__submenu-container {
+	background-color: var(--wp--preset--color--surface);
+	border: 1px solid var(--wp--preset--color--line);
+	border-radius: var(--wp--preset--border-radius--lg);
+	box-shadow: var(--wp--preset--shadow--raised);
+	color: var(--wp--preset--color--ink);
+	padding: 8px;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+	border-radius: var(--wp--preset--border-radius--md);
+	min-width: 200px;
+	padding: 10px 14px;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content:hover {
+	background-color: var(--wp--preset--color--sunken);
+}
+
+/* Open and close buttons of the mobile menu: 44px targets. */
+.wp-block-navigation__responsive-container-open,
+.wp-block-navigation__responsive-container-close {
+	border-radius: 10px;
+	color: var(--wp--preset--color--ink);
+	padding: 10px;
+}
+
+.wp-block-navigation__responsive-container-open:hover,
+.wp-block-navigation__responsive-container-close:hover {
+	background-color: var(--wp--preset--color--sunken);
+}
+
+/* Mobile menu overlay. */
+.wp-block-navigation__responsive-container.is-menu-open {
+	padding: var(--wp--preset--spacing--30);
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+	gap: var(--wp--preset--spacing--20);
+	padding-block-start: var(--wp--preset--spacing--60);
+}
+
+/* Sections read as headings of the menu, their subsections as quieter links. */
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container > .wp-block-navigation-item > .wp-block-navigation-item__content {
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container {
+	background-color: transparent;
+	border: 0;
+	box-shadow: none;
+	padding: 0;
+	padding-inline-start: var(--wp--preset--spacing--30);
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+	font-size: 16px;
+	font-weight: 400;
+	min-width: 0;
+	padding-block: 8px;
+}

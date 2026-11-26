@@ -1,0 +1,34 @@
+/**
+ * Heading block — "Line" style: the section head of Mizan.
+ * The heading text, then a saffron nuqta and a hairline that runs to the end
+ * of the row. Meant for plain-text headings. The comments and reviews titles
+ * take the same style (functions.php loads this file for their blocks too).
+ */
+
+.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title) {
+	align-items: center;
+	display: flex;
+}
+
+/* The nuqta sits where the line starts. */
+.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::before {
+	background-color: var(--wp--preset--color--accent);
+	border-radius: 1px;
+	content: "";
+	flex: none;
+	height: 7px;
+	margin-inline-start: var(--wp--preset--spacing--40);
+	order: 2;
+	transform: rotate(45deg);
+	width: 7px;
+}
+
+.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::after {
+	background-color: var(--wp--preset--color--line-2);
+	content: "";
+	flex: 1 1 40px;
+	height: 1px;
+	margin-inline-start: -4px;
+	min-width: 40px;
+	order: 3;
+}
