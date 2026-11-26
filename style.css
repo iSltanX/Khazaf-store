@@ -117,10 +117,38 @@ input[type="radio"] {
    Header (parts/header.html → patterns/header.php)
    ========================================================================== */
 
-/* The product search takes the free space between logo and actions. */
+/* The product search takes the free space between logo and actions, and is
+   the first to give way when the row runs out of room. */
 .mizan-header__main > .mizan-header__search {
-	flex: 1 1 auto;
+	flex: 1 6 auto;
 	max-width: 620px;
+	min-width: 0;
+}
+
+/* A long store name wraps onto a second line instead of pushing the account
+   and the cart off the screen: the brand may shrink, the actions never do. */
+.mizan-header__brand {
+	flex: 0 1 auto;
+	min-width: 0;
+}
+
+.mizan-header__brand > .wp-block-navigation,
+.mizan-header__actions {
+	flex: none;
+}
+
+.mizan-header__brand .wp-block-site-title {
+	line-height: 1.25;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+/* On phones the row tightens, so a short name and its nuqta stay on one line
+   down to 320px. */
+@media (max-width: 480px) {
+	.mizan-header .mizan-header__main {
+		gap: 12px;
+	}
 }
 
 /* On phones the search gets its own row, shaped as a pill. */
@@ -309,6 +337,22 @@ input[type="radio"] {
 .mizan-card__button .wp-element-button {
 	font-size: var(--wp--preset--font-size--small);
 	padding-block: 12px;
+}
+
+/* A discount badge is shown only beside the price it came down from. A
+   variable product lists a price range with no earlier price, so its badge
+   would announce a saving the shopper cannot check. */
+.wc-block-product:not(:has(.mizan-card__price del)) .mizan-card__media .wc-block-components-product-sale-badge {
+	display: none;
+}
+
+/* The note the store owner sets after prices in WooCommerce (for example
+   "incl. VAT"): a quiet line in the reading face, not part of the number. */
+.woocommerce-price-suffix {
+	color: var(--wp--preset--color--ink-2);
+	font-family: var(--wp--preset--font-family--almarai);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 400;
 }
 
 /* ==========================================================================
@@ -582,6 +626,12 @@ body {
 
 .woocommerce-account .woocommerce form .form-row .required {
 	color: var(--wp--preset--color--error);
+}
+
+/* Show or hide the password: a 24px target (WooCommerce draws it 22px). */
+.woocommerce form .show-password-input {
+	min-height: 24px;
+	min-width: 24px;
 }
 
 .woocommerce-account .woocommerce .woocommerce-form-login__rememberme {

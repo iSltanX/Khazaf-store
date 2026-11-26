@@ -13,6 +13,12 @@
 	overflow: hidden;
 }
 
+/* The whole product in the frame: a wide rug or a tall grinder is shown
+   entire on the media ground, not cropped to its middle. */
+.wc-block-product-gallery-thumbnails img {
+	object-fit: contain;
+}
+
 .wc-block-product-gallery-thumbnails--active-outline .wc-block-product-gallery-thumbnails__thumbnail__image--is-active {
 	outline-color: var(--wp--preset--color--ink);
 }

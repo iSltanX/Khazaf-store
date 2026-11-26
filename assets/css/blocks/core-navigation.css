@@ -24,6 +24,16 @@
 	width: 6px;
 }
 
+/* The submenu arrow is the only way to open a submenu by touch or keyboard.
+   Core draws it 0.6em wide; padding makes it a 24px target, and the negative
+   margin keeps the arrow where it was. */
+.wp-block-navigation .wp-block-navigation__submenu-icon {
+	box-sizing: content-box;
+	margin-block: -8px;
+	margin-inline: calc(0.25em - 8px) -8px;
+	padding: 8px;
+}
+
 /* Submenu panel. */
 .wp-block-navigation .wp-block-navigation__submenu-container {
 	background-color: var(--wp--preset--color--surface);

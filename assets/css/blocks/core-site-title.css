@@ -16,6 +16,8 @@
 	width: 0.3em;
 }
 
-.wp-block-site-title a {
-	white-space: nowrap;
+/* A word joiner after the name keeps the nuqta on the same line as the last
+   word, so a long name may wrap but the nuqta never sits alone on a line. */
+.wp-block-site-title a::after {
+	content: "\2060";
 }

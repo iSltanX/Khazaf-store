@@ -1,9 +1,13 @@
 /**
  * Cart and Checkout blocks (loaded for woocommerce/cart and woocommerce/checkout).
  *
- * Only WooCommerce's component classes (.wc-block-components-*) and block
- * wrappers are styled, never the blocks' inner nesting. Both blocks are CSS
- * containers, so the layout changes with @container, not .is-large.
+ * Colors, type and radii go to WooCommerce's component classes
+ * (.wc-block-components-*) and to block wrappers. A few rules have to reach
+ * the blocks' own classes (.wc-block-cart-*, .wc-block-checkout-*), which
+ * WooCommerce may rename: each one says why it is needed. They were checked
+ * against WooCommerce 11.3; tools/check-cart-layout.mjs repeats that check.
+ * Both blocks are CSS containers, so the layout changes with @container, not
+ * .is-large.
  */
 
 /* ==========================================================================
@@ -36,7 +40,6 @@
 /* Money in Cairo, in ink: prices are never red. */
 .wc-block-components-totals-item__value,
 .wc-block-components-product-price,
-.wc-block-cart-item__total,
 .wc-block-components-order-summary-item__total-price {
 	color: var(--wp--preset--color--ink);
 	font-family: var(--wp--preset--font-family--cairo);
@@ -262,6 +265,14 @@ body .wc-block-checkout__shipping-method-option.wc-block-checkout__shipping-meth
 	background-color: var(--wp--preset--color--surface);
 	border-color: var(--wp--preset--color--ink);
 	color: var(--wp--preset--color--ink);
+}
+
+/* WooCommerce turns the outline off on these two options, and the theme's
+   general focus ring (a zero-specificity :where rule in style.css) cannot win
+   it back, so keyboard users could not see which one they were on. */
+body .wc-block-checkout__shipping-method-option:focus-visible {
+	outline: 2px solid var(--wp--preset--color--ink);
+	outline-offset: 2px;
 }
 
 /* Focused fields get the theme's focus halo. */

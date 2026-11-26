@@ -5,6 +5,12 @@
  * an overlay; it takes the page colors.
  */
 
+/* Checkboxes get the field border, so the box itself can be seen (3:1 on the
+   page color in every style). WooCommerce reads this variable. */
+.mizan-filters {
+	--wc-product-filter-checkbox-list-option-element-border: var(--wp--preset--color--field);
+}
+
 .mizan-filters .mizan-filters__title {
 	border-block-end: 1px solid var(--wp--preset--color--ink);
 	margin: 0;

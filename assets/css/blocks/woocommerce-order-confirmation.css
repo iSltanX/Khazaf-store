@@ -79,3 +79,11 @@
 	font-style: normal;
 	line-height: 1.8;
 }
+
+/* A phone number is written left to right in every language. WooCommerce
+   prints it as plain text, so in a right-to-left page its groups came out in
+   reverse order ("4567 123 55 966+"). It keeps the side the address is on. */
+.woocommerce-customer-details--phone {
+	direction: ltr;
+	text-align: match-parent;
+}

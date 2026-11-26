@@ -21,7 +21,7 @@
 <div class="wp-block-group alignwide mizan-header__main" style="min-height:84px;padding-top:18px;padding-bottom:18px"><!-- wp:group {"className":"mizan-header__brand","style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group mizan-header__brand"><!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Mobile menu', 'mizan-store' ); ?>","overlayMenu":"always","overlayBackgroundColor":"paper","overlayTextColor":"ink","metadata":{"ignoredHookedBlocks":["woocommerce/customer-account"],"blockVisibility":{"viewport":{"desktop":false}}},"layout":{"type":"flex","orientation":"vertical"}} /-->
 
-<!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"32px"},"@tablet":{"typography":{"fontSize":"26px"}},"@mobile":{"typography":{"fontSize":"26px"}}}} /--></div>
+<!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"32px"},"@tablet":{"typography":{"fontSize":"26px"}},"@mobile":{"typography":{"fontSize":"clamp(20px, 6.2vw, 26px)"}}}} /--></div>
 <!-- /wp:group -->
 
 <!-- wp:search {"label":"<?php echo esc_attr__( 'Search products', 'mizan-store' ); ?>","showLabel":false,"placeholder":"<?php echo esc_attr__( 'Search products…', 'mizan-store' ); ?>","buttonText":"<?php echo esc_attr__( 'Search', 'mizan-store' ); ?>","buttonPosition":"button-inside","buttonUseIcon":true,"query":{"post_type":"product"},"namespace":"woocommerce/product-search","className":"mizan-header__search","metadata":{"blockVisibility":{"viewport":{"mobile":false,"tablet":false}}}} /-->

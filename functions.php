@@ -155,6 +155,48 @@ if ( ! function_exists( 'mizan_enqueue_block_styles' ) ) :
 endif;
 add_action( 'init', 'mizan_enqueue_block_styles' );
 
+if ( ! function_exists( 'mizan_mini_cart_part_area' ) ) :
+	/**
+	 * Files the Mini-Cart template part under WooCommerce's own "mini-cart"
+	 * area, but only while WooCommerce is active.
+	 *
+	 * WooCommerce registers that area. Declared in theme.json, it made
+	 * WordPress report an unsupported area on every editor load of a site
+	 * without WooCommerce, so the entry is added here instead.
+	 *
+	 * @param WP_Theme_JSON_Data $theme_json The theme's theme.json data.
+	 * @return WP_Theme_JSON_Data
+	 */
+	function mizan_mini_cart_part_area( $theme_json ) {
+		if ( ! class_exists( 'WooCommerce' ) ) {
+			return $theme_json;
+		}
+
+		$data  = $theme_json->get_data();
+		$parts = isset( $data['templateParts'] ) && is_array( $data['templateParts'] ) ? $data['templateParts'] : array();
+
+		foreach ( $parts as $part ) {
+			if ( isset( $part['name'] ) && 'mini-cart' === $part['name'] ) {
+				return $theme_json;
+			}
+		}
+
+		$parts[] = array(
+			'name'  => 'mini-cart',
+			'title' => _x( 'Mini-Cart', 'Template part name', 'mizan-store' ),
+			'area'  => 'mini-cart',
+		);
+
+		return $theme_json->update_with(
+			array(
+				'version'       => 3,
+				'templateParts' => $parts,
+			)
+		);
+	}
+endif;
+add_filter( 'wp_theme_json_data_theme', 'mizan_mini_cart_part_area' );
+
 if ( ! function_exists( 'mizan_register_block_styles' ) ) :
 	/**
 	 * Registers the theme's block style variations.
