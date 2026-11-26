@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mizan Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mizan-store\n"
-"POT-Creation-Date: 2026-11-26T16:18:46+00:00\n"
+"POT-Creation-Date: 2026-11-26T19:33:16+00:00\n"
 "PO-Revision-Date: 2026-11-26 03:36+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -74,7 +74,7 @@ msgstr "نقطة"
 
 #. translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space.
 #: functions.php:294 patterns/featured-product.php:59
-#: patterns/hidden-single-product.php:73
+#: patterns/hidden-single-product.php:28
 msgid "Save "
 msgstr "وفّر "
 
@@ -425,7 +425,7 @@ msgstr "ابحث في المنتجات…"
 
 #: patterns/header.php:29 patterns/header.php:45 patterns/hidden-404.php:22
 #: patterns/hidden-no-results.php:22 patterns/hidden-search.php:22
-#: patterns/mobile-tab-bar.php:34 patterns/mobile-tab-bar.php:38
+#: patterns/mobile-tab-bar.php:36 patterns/mobile-tab-bar.php:48
 msgid "Search"
 msgstr "البحث"
 
@@ -440,25 +440,25 @@ msgstr "صدر الصفحة"
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "A still hero with a short eyebrow, the main heading, one line of promise, two buttons and a product drawing. No slider."
-msgstr "صدر صفحة ثابت فيه عنوان تمهيدي قصير، والعنوان الرئيسي، وسطر وعد واحد، وزرّان، ورسم لمنتج. بلا شرائح متحركة."
+msgid "A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider."
+msgstr "صدر صفحة ثابت فيه سطر قصير فوق العنوان، والعنوان الرئيسي، وجملة واحدة، وزرّان، ورسم. نصوصه نائبة تكتب مكانها نصوصك. بلا شرائح متحركة."
 
 #: patterns/hero.php:20 patterns/hidden-front-hero.php:18
 msgctxt "block name"
 msgid "Hero"
 msgstr "صدر الصفحة"
 
-#: patterns/hero.php:24
-msgid "Made by hand, in small batches"
-msgstr "صُنعت باليد، بكميات صغيرة"
+#: patterns/hero.php:24 patterns/story.php:24
+msgid "A short line above the heading"
+msgstr "سطر قصير فوق العنوان"
 
 #: patterns/hero.php:28
-msgid "Your coffee deserves a majlis worthy of it"
-msgstr "قهوتك تستحق مجلسًا يليق بها"
+msgid "Write your main heading here"
+msgstr "اكتب عنوانك الرئيسي هنا"
 
 #: patterns/hero.php:32
-msgid "Hospitality and home pieces made by local craftspeople."
-msgstr "قطع للضيافة والبيت من صنع حِرفيين محليين."
+msgid "Say in one sentence what you sell and who it is for."
+msgstr "قل في جملة واحدة ماذا تبيع ولمن."
 
 #: patterns/hero.php:37
 msgid "Shop the collection"
@@ -469,8 +469,8 @@ msgid "See what is new"
 msgstr "اكتشف الجديد"
 
 #: patterns/hero.php:49 patterns/hidden-front-hero.php:37
-msgid "A hand-hammered copper dallah"
-msgstr "دلّة نحاسية مطروقة يدويًا"
+msgid "A drawing of a dallah"
+msgstr "رسم لدلّة"
 
 #: patterns/hidden-404.php
 msgctxt "Pattern title"
@@ -539,8 +539,8 @@ msgid "The store is being prepared. Please come back soon."
 msgstr "المتجر قيد التجهيز. عُد إلينا قريبًا."
 
 #: patterns/hidden-coming-soon.php:53 patterns/page-about.php:36
-msgid "A walnut incense burner with a copper lid"
-msgstr "مبخرة خشب الجوز بغطاء نحاسي"
+msgid "A drawing of an incense burner"
+msgstr "رسم لمبخرة"
 
 #: patterns/hidden-front-hero.php
 msgctxt "Pattern title"
@@ -654,24 +654,24 @@ msgid "The product page: gallery and buying column, the product details, reviews
 msgstr "صفحة المنتج: المعرض وعمود الشراء، وتفاصيل المنتج، والتقييمات، والمنتجات ذات الصلة."
 
 #. translators: Label before a product's SKU (stock code).
-#: patterns/hidden-single-product.php:30
+#: patterns/hidden-single-product.php:37
 msgid "SKU:"
 msgstr "رمز المنتج:"
 
 #. translators: Label before a product's categories. Keep the trailing space.
-#: patterns/hidden-single-product.php:38
+#: patterns/hidden-single-product.php:45
 msgid "Category: "
 msgstr "القسم: "
 
-#: patterns/hidden-single-product.php:94
+#: patterns/hidden-single-product.php:101
 msgid "About this piece"
 msgstr "عن القطعة"
 
-#: patterns/hidden-single-product.php:104
+#: patterns/hidden-single-product.php:111
 msgid "Specifications"
 msgstr "المواصفات"
 
-#: patterns/hidden-single-product.php:142
+#: patterns/hidden-single-product.php:149
 msgid "You may also like"
 msgstr "قد يعجبك أيضًا"
 
@@ -689,20 +689,20 @@ msgstr "شريط مثبّت أسفل شاشات الجوال والأجهزة ا
 msgid "Home"
 msgstr "الرئيسية"
 
-#: patterns/mobile-tab-bar.php:35
+#: patterns/mobile-tab-bar.php:45
 msgid "Cart"
 msgstr "السلة"
 
-#: patterns/mobile-tab-bar.php:36
+#: patterns/mobile-tab-bar.php:46
 msgid "Account"
 msgstr "حسابي"
 
-#: patterns/mobile-tab-bar.php:41
+#: patterns/mobile-tab-bar.php:51
 msgctxt "block name"
 msgid "Mobile tab bar"
 msgstr "شريط التنقل في الجوال"
 
-#: patterns/mobile-tab-bar.php:42
+#: patterns/mobile-tab-bar.php:52
 msgid "Quick links"
 msgstr "روابط سريعة"
 
@@ -856,31 +856,31 @@ msgctxt "Pattern description"
 msgid "The shop grid with a filter column (price, category, an attribute, brand, rating and availability), the result count and sorting above the products, and pagination. On phones the filters open in a panel."
 msgstr "شبكة المتجر مع عمود للتصفية (السعر، والقسم، وإحدى السمات، والعلامة التجارية، والتقييم، والتوفّر)، وعدد النتائج والترتيب فوق المنتجات، وترقيم الصفحات. وفي الجوال تُفتح التصفية في لوحة."
 
-#: patterns/product-catalog.php:73
+#: patterns/product-catalog.php:83
 msgid "Filter"
 msgstr "التصفية"
 
-#: patterns/product-catalog.php:84
+#: patterns/product-catalog.php:94
 msgid "Clear all"
 msgstr "مسح الكل"
 
-#: patterns/product-catalog.php:92
+#: patterns/product-catalog.php:102
 msgid "Price"
 msgstr "السعر"
 
-#: patterns/product-catalog.php:102
+#: patterns/product-catalog.php:112
 msgid "Category"
 msgstr "القسم"
 
-#: patterns/product-catalog.php:125
+#: patterns/product-catalog.php:135
 msgid "Brand"
 msgstr "العلامة التجارية"
 
-#: patterns/product-catalog.php:136
+#: patterns/product-catalog.php:146
 msgid "Rating"
 msgstr "التقييم"
 
-#: patterns/product-catalog.php:146
+#: patterns/product-catalog.php:156
 msgid "Availability"
 msgstr "التوفّر"
 
@@ -899,37 +899,33 @@ msgctxt "block name"
 msgid "Craft story"
 msgstr "قصة الصنعة"
 
-#: patterns/story.php:24
-msgid "From the loom"
-msgstr "من النول"
-
 #: patterns/story.php:28
-msgid "Sadu: patterns that keep the desert’s memory"
-msgstr "السدو: نقشٌ يحفظ ذاكرة البادية"
+msgid "Write the heading of your story here"
+msgstr "اكتب عنوان قصتك هنا"
 
 #: patterns/story.php:32
-msgid "Each piece is woven by hand on a ground loom, with natural wool and plant dyes. A single rug takes about three weeks, so no two are exactly alike."
-msgstr "تُنسج كل قطعة يدويًا على نول أرضي، بصوف طبيعي وصبغات نباتية. وتستغرق السجادة الواحدة نحو ثلاثة أسابيع، فلا تتطابق اثنتان."
+msgid "Tell how your products are made and what sets them apart."
+msgstr "احكِ كيف تُصنع منتجاتك وما الذي يميّزها."
 
 #: patterns/story.php:37
-msgid "Natural, hand-spun wool"
-msgstr "صوف طبيعي مغزول يدويًا"
+msgid "A fact about your materials."
+msgstr "حقيقة عن خاماتك."
 
 #: patterns/story.php:41
-msgid "Colors from plant dyes"
-msgstr "ألوان من صبغات نباتية"
+msgid "A fact about how you make it."
+msgstr "حقيقة عن طريقة صنعك."
 
 #: patterns/story.php:45
-msgid "About three weeks for each rug"
-msgstr "نحو ثلاثة أسابيع لكل سجادة"
+msgid "A fact about the time it takes."
+msgstr "حقيقة عن الوقت الذي يستغرقه صنعها."
 
 #: patterns/story.php:51
 msgid "Explore the collection"
 msgstr "اكتشف المجموعة"
 
 #: patterns/story.php:58
-msgid "A hand-woven Sadu rug with geometric patterns"
-msgstr "سجادة سدو منسوجة يدويًا بنقوش هندسية"
+msgid "A drawing of a Sadu rug"
+msgstr "رسم لسجادة سدو"
 
 #: patterns/testimonials.php
 msgctxt "Pattern title"

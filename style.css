@@ -350,12 +350,15 @@ input[type="radio"] {
 }
 
 /* The note the store owner sets after prices in WooCommerce (for example
-   "incl. VAT"): a quiet line in the reading face, not part of the number. */
+   "incl. VAT"): a quiet line of its own under the price, in the reading face,
+   not part of the number. */
 .woocommerce-price-suffix {
 	color: var(--wp--preset--color--ink-2);
+	display: block;
 	font-family: var(--wp--preset--font-family--almarai);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 400;
+	margin-block-start: 2px;
 }
 
 /* ==========================================================================

@@ -34,25 +34,35 @@ if ( function_exists( 'wc_get_attribute_taxonomies' ) ) {
 	}
 }
 
+$mizan_store_attribute_filter = '';
+if ( $mizan_store_attribute ) {
+	$mizan_store_attribute_filter = mizan_store_block_attrs(
+		array(
+			'attributeId' => (int) $mizan_store_attribute->attribute_id,
+			'showCounts'  => true,
+		)
+	);
+}
+
 $mizan_store_collection = mizan_store_block_attrs(
 	array(
 		'queryId'              => 0,
 		'query'                => array(
-			'woocommerceAttributes'  => array(),
-			'woocommerceStockStatus' => array( 'instock', 'outofstock', 'onbackorder' ),
-			'taxQuery'               => array(),
+			'woocommerceAttributes'    => array(),
+			'woocommerceStockStatus'   => array( 'instock', 'outofstock', 'onbackorder' ),
+			'taxQuery'                 => array(),
 			'isProductCollectionBlock' => true,
-			'perPage'                => 12,
-			'pages'                  => 0,
-			'offset'                 => 0,
-			'postType'               => 'product',
-			'order'                  => 'asc',
-			'orderBy'                => 'title',
-			'author'                 => '',
-			'search'                 => '',
-			'exclude'                => array(),
-			'sticky'                 => '',
-			'inherit'                => true,
+			'perPage'                  => 12,
+			'pages'                    => 0,
+			'offset'                   => 0,
+			'postType'                 => 'product',
+			'order'                    => 'asc',
+			'orderBy'                  => 'title',
+			'author'                   => '',
+			'search'                   => '',
+			'exclude'                  => array(),
+			'sticky'                   => '',
+			'inherit'                  => true,
 		),
 		'tagName'              => 'div',
 		'displayLayout'        => array(
@@ -108,7 +118,7 @@ $mizan_store_collection = mizan_store_block_attrs(
 <!-- /wp:woocommerce/product-filter-taxonomy -->
 <?php if ( $mizan_store_attribute ) : ?>
 
-<!-- wp:woocommerce/product-filter-attribute <?php echo mizan_store_block_attrs( array( 'attributeId' => (int) $mizan_store_attribute->attribute_id, 'showCounts' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
+<!-- wp:woocommerce/product-filter-attribute <?php echo $mizan_store_attribute_filter; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
 <div class="wp-block-woocommerce-product-filter-attribute"><!-- wp:heading {"level":3,"className":"mizan-filter__title","fontSize":"medium"} -->
 <h3 class="wp-block-heading mizan-filter__title has-medium-font-size"><?php echo esc_html( $mizan_store_attribute->attribute_label ); ?></h3>
 <!-- /wp:heading -->

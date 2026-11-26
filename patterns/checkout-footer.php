@@ -39,7 +39,7 @@ foreach ( array( get_option( 'woocommerce_refund_returns_page_id' ), get_option(
 <?php if ( $mizan_store_policy_links ) : ?>
 
 <!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Policies', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"fontSize":"x-small","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<?php echo implode( "\n\n", $mizan_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built with wp_json_encode above. ?>
+	<?php echo implode( "\n\n", $mizan_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation -->
 <?php endif; ?></div>
 <!-- /wp:group --></div>

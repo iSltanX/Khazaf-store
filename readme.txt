@@ -104,11 +104,11 @@ Known limits, which come from blocks the theme styles but does not write:
 * Navigation: a submenu that opened on hover closes when the pointer leaves, not with Escape. Its arrow button opens and closes it by keyboard and touch.
 * Mini-cart: while closed, the drawer is hidden from assistive technology but still holds focusable controls (axe: aria-hidden-focus).
 * Product options: the option buttons are not exposed with the roles their group expects (axe: aria-required-children), and sold-out options are not marked.
-* Rating filter: the stars carry a label on an element that should not have one (axe: aria-prohibited-attr).
+* Rating filter, and the placeholders the cart and checkout show while they load: a label on an element that should not have one (axe: aria-prohibited-attr).
 * Cart: after an item is removed, focus returns to the top of the page.
 * Filters on phones: the panel does not take focus when it opens and has no dialog role.
 * Checkout: with text-only zoom at 200% (an option in Firefox) the country field cuts off its value. Zooming the whole page works.
-* In Arabic, the "Select options" button has an accessible name that differs from its visible text; this comes from the WooCommerce translation.
+* In Arabic, the "Add to cart" and "Select options" buttons have accessible names that differ from their visible text; this comes from the WooCommerce translation.
 
 These belong to WooCommerce and WordPress and are fixed there. The theme does not hide them with code of its own.
 
@@ -174,6 +174,6 @@ License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Screenshot
-Screenshot of the theme's front page with its own product drawings, Copyright 2026 Sultan, GPLv2 or later
+Screenshot of a demo store's front page, built with the theme's patterns and its own product drawings, Copyright 2026 Sultan, GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Files: screenshot.png

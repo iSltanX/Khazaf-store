@@ -22,6 +22,13 @@ $mizan_store_brand = mizan_store_block_attrs(
 	)
 );
 
+$mizan_store_sale_badge = mizan_store_block_attrs(
+	array(
+		'badgeContent' => 'percentage',
+		'prefix'       => __( 'Save ', 'mizan-store' ),
+	)
+);
+
 // WooCommerce's block.json sets "SKU:" as the default prefix, so its own
 // translated prefix never shows. The theme passes a translatable one.
 $mizan_store_meta_sku = mizan_store_block_attrs(
@@ -70,7 +77,7 @@ $mizan_store_meta_categories = mizan_store_block_attrs(
 <!-- wp:group {"className":"mizan-product__price","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group mizan-product__price"><!-- wp:woocommerce/product-price {"fontSize":"xx-large"} /-->
 
-<!-- wp:woocommerce/product-sale-badge <?php echo mizan_store_block_attrs( array( 'badgeContent' => 'percentage', 'prefix' => __( 'Save ', 'mizan-store' ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
+<!-- wp:woocommerce/product-sale-badge <?php echo $mizan_store_sale_badge; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
 <!-- /wp:group -->
 
 <!-- wp:post-excerpt {"excerptLength":100,"className":"mizan-product__excerpt","__woocommerceNamespace":"woocommerce/product-query/product-summary"} /-->

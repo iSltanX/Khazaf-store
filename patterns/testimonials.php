@@ -38,10 +38,10 @@ echo mizan_store_section_head_markup( __( 'In our customers’ words', 'mizan-st
 <!-- wp:column {"style":{"border":{"top":{"color":"var:preset|color|line-2","width":"1px"}},"spacing":{"padding":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column" style="border-top-color:var(--wp--preset--color--line-2);border-top-width:1px;padding-top:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"fontSize":"large"} -->
 <p class="has-large-font-size">
-<?php
-/* translators: %s: A customer's quote. The quotation marks follow the language, e.g. «%s» in Arabic. */
-printf( esc_html__( '“%s”', 'mizan-store' ), esc_html( $mizan_store_quote['text'] ) );
-?>
+	<?php
+	/* translators: %s: A customer's quote. The quotation marks follow the language, e.g. «%s» in Arabic. */
+	printf( esc_html__( '“%s”', 'mizan-store' ), esc_html( $mizan_store_quote['text'] ) );
+	?>
 </p>
 <!-- /wp:paragraph -->
 

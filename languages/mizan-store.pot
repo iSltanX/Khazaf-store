@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T16:18:46+00:00\n"
+"POT-Creation-Date: 2026-11-26T19:33:16+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: mizan-store\n"
@@ -75,7 +75,7 @@ msgstr ""
 #. translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space.
 #: functions.php:294
 #: patterns/featured-product.php:59
-#: patterns/hidden-single-product.php:73
+#: patterns/hidden-single-product.php:28
 msgid "Save "
 msgstr ""
 
@@ -440,8 +440,8 @@ msgstr ""
 #: patterns/hidden-404.php:22
 #: patterns/hidden-no-results.php:22
 #: patterns/hidden-search.php:22
-#: patterns/mobile-tab-bar.php:34
-#: patterns/mobile-tab-bar.php:38
+#: patterns/mobile-tab-bar.php:36
+#: patterns/mobile-tab-bar.php:48
 msgid "Search"
 msgstr ""
 
@@ -456,7 +456,7 @@ msgstr ""
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "A still hero with a short eyebrow, the main heading, one line of promise, two buttons and a product drawing. No slider."
+msgid "A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider."
 msgstr ""
 
 #: patterns/hero.php:20
@@ -466,15 +466,16 @@ msgid "Hero"
 msgstr ""
 
 #: patterns/hero.php:24
-msgid "Made by hand, in small batches"
+#: patterns/story.php:24
+msgid "A short line above the heading"
 msgstr ""
 
 #: patterns/hero.php:28
-msgid "Your coffee deserves a majlis worthy of it"
+msgid "Write your main heading here"
 msgstr ""
 
 #: patterns/hero.php:32
-msgid "Hospitality and home pieces made by local craftspeople."
+msgid "Say in one sentence what you sell and who it is for."
 msgstr ""
 
 #: patterns/hero.php:37
@@ -487,7 +488,7 @@ msgstr ""
 
 #: patterns/hero.php:49
 #: patterns/hidden-front-hero.php:37
-msgid "A hand-hammered copper dallah"
+msgid "A drawing of a dallah"
 msgstr ""
 
 #: patterns/hidden-404.php
@@ -558,7 +559,7 @@ msgstr ""
 
 #: patterns/hidden-coming-soon.php:53
 #: patterns/page-about.php:36
-msgid "A walnut incense burner with a copper lid"
+msgid "A drawing of an incense burner"
 msgstr ""
 
 #: patterns/hidden-front-hero.php
@@ -674,24 +675,24 @@ msgid "The product page: gallery and buying column, the product details, reviews
 msgstr ""
 
 #. translators: Label before a product's SKU (stock code).
-#: patterns/hidden-single-product.php:30
+#: patterns/hidden-single-product.php:37
 msgid "SKU:"
 msgstr ""
 
 #. translators: Label before a product's categories. Keep the trailing space.
-#: patterns/hidden-single-product.php:38
+#: patterns/hidden-single-product.php:45
 msgid "Category: "
 msgstr ""
 
-#: patterns/hidden-single-product.php:94
+#: patterns/hidden-single-product.php:101
 msgid "About this piece"
 msgstr ""
 
-#: patterns/hidden-single-product.php:104
+#: patterns/hidden-single-product.php:111
 msgid "Specifications"
 msgstr ""
 
-#: patterns/hidden-single-product.php:142
+#: patterns/hidden-single-product.php:149
 msgid "You may also like"
 msgstr ""
 
@@ -709,20 +710,20 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:35
+#: patterns/mobile-tab-bar.php:45
 msgid "Cart"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:36
+#: patterns/mobile-tab-bar.php:46
 msgid "Account"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:41
+#: patterns/mobile-tab-bar.php:51
 msgctxt "block name"
 msgid "Mobile tab bar"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:42
+#: patterns/mobile-tab-bar.php:52
 msgid "Quick links"
 msgstr ""
 
@@ -876,31 +877,31 @@ msgctxt "Pattern description"
 msgid "The shop grid with a filter column (price, category, an attribute, brand, rating and availability), the result count and sorting above the products, and pagination. On phones the filters open in a panel."
 msgstr ""
 
-#: patterns/product-catalog.php:73
+#: patterns/product-catalog.php:83
 msgid "Filter"
 msgstr ""
 
-#: patterns/product-catalog.php:84
+#: patterns/product-catalog.php:94
 msgid "Clear all"
 msgstr ""
 
-#: patterns/product-catalog.php:92
+#: patterns/product-catalog.php:102
 msgid "Price"
 msgstr ""
 
-#: patterns/product-catalog.php:102
+#: patterns/product-catalog.php:112
 msgid "Category"
 msgstr ""
 
-#: patterns/product-catalog.php:125
+#: patterns/product-catalog.php:135
 msgid "Brand"
 msgstr ""
 
-#: patterns/product-catalog.php:136
+#: patterns/product-catalog.php:146
 msgid "Rating"
 msgstr ""
 
-#: patterns/product-catalog.php:146
+#: patterns/product-catalog.php:156
 msgid "Availability"
 msgstr ""
 
@@ -919,28 +920,24 @@ msgctxt "block name"
 msgid "Craft story"
 msgstr ""
 
-#: patterns/story.php:24
-msgid "From the loom"
-msgstr ""
-
 #: patterns/story.php:28
-msgid "Sadu: patterns that keep the desert’s memory"
+msgid "Write the heading of your story here"
 msgstr ""
 
 #: patterns/story.php:32
-msgid "Each piece is woven by hand on a ground loom, with natural wool and plant dyes. A single rug takes about three weeks, so no two are exactly alike."
+msgid "Tell how your products are made and what sets them apart."
 msgstr ""
 
 #: patterns/story.php:37
-msgid "Natural, hand-spun wool"
+msgid "A fact about your materials."
 msgstr ""
 
 #: patterns/story.php:41
-msgid "Colors from plant dyes"
+msgid "A fact about how you make it."
 msgstr ""
 
 #: patterns/story.php:45
-msgid "About three weeks for each rug"
+msgid "A fact about the time it takes."
 msgstr ""
 
 #: patterns/story.php:51
@@ -948,7 +945,7 @@ msgid "Explore the collection"
 msgstr ""
 
 #: patterns/story.php:58
-msgid "A hand-woven Sadu rug with geometric patterns"
+msgid "A drawing of a Sadu rug"
 msgstr ""
 
 #: patterns/testimonials.php

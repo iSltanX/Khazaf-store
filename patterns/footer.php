@@ -71,7 +71,7 @@ $mizan_store_shop_terms    = get_terms(
 		'exclude'    => array( (int) get_option( 'product_cat' === $mizan_store_shop_taxonomy ? 'default_product_cat' : 'default_category' ) ),
 	)
 );
-$mizan_store_shop_links = array();
+$mizan_store_shop_links    = array();
 if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 	foreach ( $mizan_store_shop_terms as $mizan_store_shop_term ) {
 		$mizan_store_shop_links[] = $mizan_store_link( $mizan_store_shop_term->name, get_term_link( $mizan_store_shop_term ) );
@@ -104,7 +104,7 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <!-- /wp:heading -->
 
 <!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Shop', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-<?php echo implode( "\n\n", $mizan_store_shop_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+	<?php echo implode( "\n\n", $mizan_store_shop_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?>
@@ -116,7 +116,7 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <!-- /wp:heading -->
 
 <!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Help', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-<?php echo implode( "\n\n", $mizan_store_help_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+	<?php echo implode( "\n\n", $mizan_store_help_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?>
@@ -128,7 +128,7 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <!-- /wp:heading -->
 
 <!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Policies', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-<?php echo implode( "\n\n", $mizan_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+	<?php echo implode( "\n\n", $mizan_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?></div>

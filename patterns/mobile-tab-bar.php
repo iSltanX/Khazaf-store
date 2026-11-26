@@ -31,7 +31,17 @@ $mizan_store_tabs   = array();
 $mizan_store_tabs[] = $mizan_store_tab( 'home', __( 'Home', 'mizan-store' ), home_url( '/' ) );
 if ( function_exists( 'wc_get_page_permalink' ) ) {
 	$mizan_store_tabs[] = $mizan_store_tab( 'shop', __( 'Shop', 'mizan-store' ), wc_get_page_permalink( 'shop' ) );
-	$mizan_store_tabs[] = $mizan_store_tab( 'search', __( 'Search', 'mizan-store' ), add_query_arg( array( 's' => '', 'post_type' => 'product' ), home_url( '/' ) ) );
+	$mizan_store_tabs[] = $mizan_store_tab(
+		'search',
+		__( 'Search', 'mizan-store' ),
+		add_query_arg(
+			array(
+				's'         => '',
+				'post_type' => 'product',
+			),
+			home_url( '/' )
+		)
+	);
 	$mizan_store_tabs[] = $mizan_store_tab( 'cart', __( 'Cart', 'mizan-store' ), wc_get_cart_url() );
 	$mizan_store_tabs[] = $mizan_store_tab( 'account', __( 'Account', 'mizan-store' ), wc_get_page_permalink( 'myaccount' ) );
 } else {
