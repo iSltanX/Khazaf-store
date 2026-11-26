@@ -92,10 +92,10 @@ The theme was built against WCAG 2.2 level AA and checked with axe-core and by k
 
 What the theme does:
 
-* Every text link is underlined and every focused control has a visible indicator, in all four style variations.
+* Links inside text are underlined, and every focused control has a visible indicator, in all four style variations.
 * Text and controls meet the AA contrast ratios in all four style variations.
 * Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
-* Touch targets are at least 24 by 24 pixels; the main ones are 44.
+* Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
 * One h1 on every template, landmarks for the header, main content and footer, and a skip link from WordPress.
 * Motion stops when the visitor asks for reduced motion.
 
@@ -107,9 +107,10 @@ Known limits, which come from blocks the theme styles but does not write:
 * Rating filter: the stars carry a label on an element that should not have one (axe: aria-prohibited-attr).
 * Cart: after an item is removed, focus returns to the top of the page.
 * Filters on phones: the panel does not take focus when it opens and has no dialog role.
+* Checkout: with text-only zoom at 200% (an option in Firefox) the country field cuts off its value. Zooming the whole page works.
 * In Arabic, the "Select options" button has an accessible name that differs from its visible text; this comes from the WooCommerce translation.
 
-These are reported to WooCommerce and WordPress, not hidden with theme code.
+These belong to WooCommerce and WordPress and are fixed there. The theme does not hide them with code of its own.
 
 == Changelog ==
 
