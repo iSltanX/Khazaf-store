@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T07:34:09+00:00\n"
+"POT-Creation-Date: 2026-11-26T16:11:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: mizan-store\n"
@@ -26,13 +26,13 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, shows prices, tax and shipping clearly, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
+msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
 msgstr ""
 
 #. Author of the theme
 #: style.css
 #: inc/admin-about.php:66
-#: patterns/footer.php:158
+#: patterns/footer.php:152
 msgid "Sultan"
 msgstr ""
 
@@ -41,53 +41,63 @@ msgstr ""
 msgid "https://bysltan.com/themes"
 msgstr ""
 
-#: functions.php:168
+#: functions.php:185
+msgctxt "Template part name"
+msgid "Mini-Cart"
+msgstr ""
+
+#: functions.php:209
 msgctxt "block style"
 msgid "Line"
 msgstr ""
 
-#: functions.php:171
+#: functions.php:212
 msgctxt "block style"
 msgid "Panel"
 msgstr ""
 
-#: functions.php:172
+#: functions.php:213
 msgctxt "block style"
 msgid "Ruled"
 msgstr ""
 
-#: functions.php:175
+#: functions.php:216
 msgctxt "block style"
 msgid "Nuqta bullets"
 msgstr ""
 
-#: functions.php:178
-#: functions.php:181
+#: functions.php:219
+#: functions.php:222
 msgctxt "block style"
 msgid "Nuqta"
 msgstr ""
 
 #. translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space.
-#: functions.php:253
-#: patterns/featured-product.php:55
-#: patterns/hidden-single-product.php:69
+#: functions.php:294
+#: patterns/featured-product.php:59
+#: patterns/hidden-single-product.php:73
 msgid "Save "
 msgstr ""
 
-#: functions.php:341
+#: functions.php:382
 msgid "New pieces are on their way. Check back soon."
 msgstr ""
 
-#: functions.php:369
+#: functions.php:410
 msgctxt "pattern category"
 msgid "Mizan Store"
 msgstr ""
 
-#: functions.php:370
+#: functions.php:411
 msgid "Sections and pages designed for Mizan Store."
 msgstr ""
 
-#: functions.php:388
+#: functions.php:433
+msgctxt "Label for the block binding placeholder in the editor"
+msgid "Copyright line"
+msgstr ""
+
+#: functions.php:464
 msgid "Breadcrumb"
 msgstr ""
 
@@ -121,7 +131,7 @@ msgstr ""
 
 #. translators: %s: Theme author name, linked to the author's website.
 #: inc/admin-about.php:65
-#: patterns/footer.php:157
+#: patterns/footer.php:151
 #, php-format
 msgid "Designed and developed by %s"
 msgstr ""
@@ -133,16 +143,16 @@ msgstr ""
 
 #: patterns/announcement-bar.php
 msgctxt "Pattern description"
-msgid "A thin bar with one store message, such as free shipping and returns."
+msgid "A thin bar for one short store message, such as your shipping or returns terms. Write your own."
 msgstr ""
 
-#: patterns/announcement-bar.php:16
+#: patterns/announcement-bar.php:20
 msgctxt "block name"
 msgid "Announcement bar"
 msgstr ""
 
-#: patterns/announcement-bar.php:18
-msgid "Free shipping on orders over 300 · Free returns within 14 days"
+#: patterns/announcement-bar.php:22
+msgid "One short message for your shoppers"
 msgstr ""
 
 #: patterns/best-sellers.php
@@ -155,18 +165,18 @@ msgctxt "Pattern description"
 msgid "A section head and the four best-selling products as Mizan product cards."
 msgstr ""
 
-#: patterns/best-sellers.php:16
+#: patterns/best-sellers.php:20
 msgctxt "block name"
 msgid "Best sellers"
 msgstr ""
 
-#: patterns/best-sellers.php:20
+#: patterns/best-sellers.php:24
 msgid "Most loved"
 msgstr ""
 
-#: patterns/best-sellers.php:20
-#: patterns/featured-products.php:20
-#: patterns/new-arrivals.php:20
+#: patterns/best-sellers.php:24
+#: patterns/featured-products.php:24
+#: patterns/new-arrivals.php:24
 msgid "View all"
 msgstr ""
 
@@ -180,12 +190,12 @@ msgctxt "Pattern description"
 msgid "A section head and a row of the store's brands, each linking to its products."
 msgstr ""
 
-#: patterns/brands-row.php:31
+#: patterns/brands-row.php:35
 msgctxt "block name"
 msgid "Our makers"
 msgstr ""
 
-#: patterns/brands-row.php:34
+#: patterns/brands-row.php:38
 msgid "Our makers"
 msgstr ""
 
@@ -199,16 +209,16 @@ msgctxt "Pattern description"
 msgid "A section head and a grid of the store's main categories with their pictures and product counts."
 msgstr ""
 
-#: patterns/category-grid.php:16
+#: patterns/category-grid.php:20
 msgctxt "block name"
 msgid "Shop by category"
 msgstr ""
 
-#: patterns/category-grid.php:19
+#: patterns/category-grid.php:23
 msgid "Shop by category"
 msgstr ""
 
-#: patterns/category-grid.php:19
+#: patterns/category-grid.php:23
 msgid "All products"
 msgstr ""
 
@@ -219,27 +229,17 @@ msgstr ""
 
 #: patterns/checkout-footer.php
 msgctxt "Pattern description"
-msgid "A quiet footer for the checkout: the legal line and the store policies, nothing that leads away from paying."
+msgid "A quiet footer for the checkout: the copyright line and the store policies, nothing that leads away from paying."
 msgstr ""
 
-#: patterns/checkout-footer.php:28
+#: patterns/checkout-footer.php:32
 msgctxt "block name"
 msgid "Checkout footer"
 msgstr ""
 
-#: patterns/checkout-footer.php:36
-#: patterns/footer.php:144
-msgid "Commercial registration 1010000000"
-msgstr ""
-
-#: patterns/checkout-footer.php:40
-#: patterns/footer.php:148
-msgid "VAT number 300000000000003"
-msgstr ""
-
-#: patterns/checkout-footer.php:45
-#: patterns/footer.php:125
-#: patterns/footer.php:128
+#: patterns/checkout-footer.php:41
+#: patterns/footer.php:127
+#: patterns/footer.php:130
 msgid "Policies"
 msgstr ""
 
@@ -253,16 +253,16 @@ msgctxt "Pattern description"
 msgid "A quiet header for checkout: the logo, a secure checkout note and a link back to the cart."
 msgstr ""
 
-#: patterns/checkout-header.php:18
+#: patterns/checkout-header.php:22
 msgctxt "block name"
 msgid "Checkout header"
 msgstr ""
 
-#: patterns/checkout-header.php:29
+#: patterns/checkout-header.php:33
 msgid "Secure checkout"
 msgstr ""
 
-#: patterns/checkout-header.php:35
+#: patterns/checkout-header.php:39
 msgid "Back to cart"
 msgstr ""
 
@@ -286,52 +286,53 @@ msgctxt "Pattern description"
 msgid "A heading and five questions that open and close, on shipping, returns, payment, tracking and tax."
 msgstr ""
 
-#: patterns/faq.php:16
+#: patterns/faq.php:20
 msgid "How much is shipping?"
 msgstr ""
 
-#: patterns/faq.php:16
-msgid "Shipping is free on orders over 300. Below that, one flat fee covers the whole order, and you see it in the cart before you pay."
+#: patterns/faq.php:20
+msgid "Write your shipping fee here, and when shipping is free."
 msgstr ""
 
-#: patterns/faq.php:17
+#: patterns/faq.php:21
 msgid "When will my order arrive?"
 msgstr ""
 
-#: patterns/faq.php:17
-msgid "Within 1–3 working days in major cities and 3–5 days elsewhere. Pre-order items show their shipping date on the product page."
+#: patterns/faq.php:21
+msgid "Write how long delivery takes, in your main areas and elsewhere."
 msgstr ""
 
-#: patterns/faq.php:18
+#: patterns/faq.php:22
 msgid "How do I return a product?"
 msgstr ""
 
-#: patterns/faq.php:18
-msgid "Returns are free within 14 days of delivery. Ask from your account, we collect the item from your door and refund the same payment method."
-msgstr ""
-
-#: patterns/faq.php:19
-msgid "Which payment methods can I use?"
-msgstr ""
-
-#: patterns/faq.php:19
-msgid "Cards, Apple Pay, instalments and cash on delivery, depending on what the store has turned on."
-msgstr ""
-
-#: patterns/faq.php:20
-msgid "Do prices include VAT?"
-msgstr ""
-
-#: patterns/faq.php:20
-msgid "Yes. Every price includes VAT, and the amount appears in the cart and on your invoice."
+#: patterns/faq.php:22
+msgid "Write how long shoppers have to return an item, and the steps."
 msgstr ""
 
 #: patterns/faq.php:23
+msgid "Which payment methods can I use?"
+msgstr ""
+
+#: patterns/faq.php:23
+#: patterns/trust-strip.php:33
+msgid "List the payment methods your store accepts."
+msgstr ""
+
+#: patterns/faq.php:24
+msgid "Do prices include VAT?"
+msgstr ""
+
+#: patterns/faq.php:24
+msgid "Say whether your prices include tax."
+msgstr ""
+
+#: patterns/faq.php:27
 msgctxt "block name"
 msgid "Frequently asked questions"
 msgstr ""
 
-#: patterns/faq.php:25
+#: patterns/faq.php:29
 msgid "Frequently asked questions"
 msgstr ""
 
@@ -345,12 +346,12 @@ msgctxt "Pattern description"
 msgid "One featured product, large: its picture beside the brand, name, rating, price, summary and button."
 msgstr ""
 
-#: patterns/featured-product.php:58
+#: patterns/featured-product.php:62
 msgctxt "block name"
 msgid "Product spotlight"
 msgstr ""
 
-#: patterns/featured-product.php:70
+#: patterns/featured-product.php:74
 msgid "Our pick"
 msgstr ""
 
@@ -364,12 +365,12 @@ msgctxt "Pattern description"
 msgid "A section head and four featured products as Mizan product cards."
 msgstr ""
 
-#: patterns/featured-products.php:16
+#: patterns/featured-products.php:20
 msgctxt "block name"
 msgid "Featured products"
 msgstr ""
 
-#: patterns/featured-products.php:20
+#: patterns/featured-products.php:24
 msgid "Our picks"
 msgstr ""
 
@@ -380,26 +381,26 @@ msgstr ""
 
 #: patterns/footer.php
 msgctxt "Pattern description"
-msgid "The trust strip, the store name and tagline, shop categories, help and policy links, and the legal line."
+msgid "The store name and tagline, social links, shop categories, help and policy links, and the copyright line. Social icons appear on the site once you give them a link."
 msgstr ""
 
-#: patterns/footer.php:43
+#: patterns/footer.php:47
 msgid "Track your order"
 msgstr ""
 
-#: patterns/footer.php:77
+#: patterns/footer.php:81
 msgctxt "block name"
 msgid "Footer"
 msgstr ""
 
-#: patterns/footer.php:101
-#: patterns/footer.php:104
-#: patterns/mobile-tab-bar.php:29
+#: patterns/footer.php:103
+#: patterns/footer.php:106
+#: patterns/mobile-tab-bar.php:33
 msgid "Shop"
 msgstr ""
 
-#: patterns/footer.php:113
-#: patterns/footer.php:116
+#: patterns/footer.php:115
+#: patterns/footer.php:118
 msgid "Help"
 msgstr ""
 
@@ -410,41 +411,41 @@ msgstr ""
 
 #: patterns/header.php
 msgctxt "Pattern description"
-msgid "Announcement bar, logo, product search, account and cart, with the store sections below."
+msgid "Logo, product search, account and cart, with the store sections below."
 msgstr ""
 
-#: patterns/header.php:19
+#: patterns/header.php:21
 msgctxt "block name"
 msgid "Header"
 msgstr ""
 
-#: patterns/header.php:22
+#: patterns/header.php:24
 msgid "Mobile menu"
 msgstr ""
 
-#: patterns/header.php:27
-#: patterns/header.php:43
+#: patterns/header.php:29
+#: patterns/header.php:45
 msgid "Search products"
 msgstr ""
 
-#: patterns/header.php:27
-#: patterns/header.php:43
-#: patterns/hidden-404.php:17
-#: patterns/hidden-no-results.php:17
+#: patterns/header.php:29
+#: patterns/header.php:45
+#: patterns/hidden-404.php:21
+#: patterns/hidden-no-results.php:21
 msgid "Search products…"
 msgstr ""
 
-#: patterns/header.php:27
-#: patterns/header.php:43
-#: patterns/hidden-404.php:18
-#: patterns/hidden-no-results.php:18
-#: patterns/hidden-search.php:18
-#: patterns/mobile-tab-bar.php:30
+#: patterns/header.php:29
+#: patterns/header.php:45
+#: patterns/hidden-404.php:22
+#: patterns/hidden-no-results.php:22
+#: patterns/hidden-search.php:22
 #: patterns/mobile-tab-bar.php:34
+#: patterns/mobile-tab-bar.php:38
 msgid "Search"
 msgstr ""
 
-#: patterns/header.php:39
+#: patterns/header.php:41
 msgid "Store sections"
 msgstr ""
 
@@ -458,36 +459,34 @@ msgctxt "Pattern description"
 msgid "A still hero with a short eyebrow, the main heading, one line of promise, two buttons and a product drawing. No slider."
 msgstr ""
 
-#: patterns/hero.php:16
+#: patterns/hero.php:20
+#: patterns/hidden-front-hero.php:18
 msgctxt "block name"
 msgid "Hero"
 msgstr ""
 
-#: patterns/hero.php:20
+#: patterns/hero.php:24
 msgid "Made by hand, in small batches"
 msgstr ""
 
-#: patterns/hero.php:24
+#: patterns/hero.php:28
 msgid "Your coffee deserves a majlis worthy of it"
 msgstr ""
 
-#: patterns/hero.php:28
-msgid "Hospitality and home pieces made by local craftspeople, priced clearly with tax included and delivered in 1–3 days."
-msgstr ""
-
-#: patterns/hero.php:33
-msgid "Shop the collection"
+#: patterns/hero.php:32
+msgid "Hospitality and home pieces made by local craftspeople."
 msgstr ""
 
 #: patterns/hero.php:37
+msgid "Shop the collection"
+msgstr ""
+
+#: patterns/hero.php:41
 msgid "See what is new"
 msgstr ""
 
-#: patterns/hero.php:42
-msgid "Free returns within 14 days · Prices include VAT"
-msgstr ""
-
 #: patterns/hero.php:49
+#: patterns/hidden-front-hero.php:37
 msgid "A hand-hammered copper dallah"
 msgstr ""
 
@@ -501,23 +500,23 @@ msgctxt "Pattern description"
 msgid "The content of the 404 template: a short explanation, product search and ways back."
 msgstr ""
 
-#: patterns/hidden-404.php:15
+#: patterns/hidden-404.php:19
 msgid "Search the store"
 msgstr ""
 
-#: patterns/hidden-404.php:32
+#: patterns/hidden-404.php:36
 msgid "This page stepped off the line"
 msgstr ""
 
-#: patterns/hidden-404.php:36
+#: patterns/hidden-404.php:40
 msgid "Its link may have changed, or it was removed. Try a search, or start again from one of these:"
 msgstr ""
 
-#: patterns/hidden-404.php:43
+#: patterns/hidden-404.php:47
 msgid "Visit the shop"
 msgstr ""
 
-#: patterns/hidden-404.php:47
+#: patterns/hidden-404.php:51
 msgid "Back to the home page"
 msgstr ""
 
@@ -531,16 +530,8 @@ msgctxt "Pattern description"
 msgid "The heading of the posts page: an eyebrow, the page title and one line about what is published here."
 msgstr ""
 
-#: patterns/hidden-blog-heading.php:16
-msgid "Guides and stories"
-msgstr ""
-
 #: patterns/hidden-blog-heading.php:20
-msgid "Journal"
-msgstr ""
-
-#: patterns/hidden-blog-heading.php:24
-msgid "How things are made, how to care for them and how to use them well."
+msgid "Blog"
 msgstr ""
 
 #: patterns/hidden-coming-soon.php
@@ -550,24 +541,38 @@ msgstr ""
 
 #: patterns/hidden-coming-soon.php
 msgctxt "Pattern description"
-msgid "The store's coming-soon page: the store name, an opening line, one sentence of promise, the social links and a product drawing. Shown by WooCommerce while the store is in coming-soon mode."
-msgstr ""
-
-#: patterns/hidden-coming-soon.php:24
-msgid "Coming soon"
+msgid "The store's coming-soon page: the store name, an opening line, the social links and a drawing. Social icons appear once you give them a link. Shown by WooCommerce while the store is in coming-soon mode."
 msgstr ""
 
 #: patterns/hidden-coming-soon.php:28
-msgid "We are opening our doors soon"
+msgid "Coming soon"
 msgstr ""
 
 #: patterns/hidden-coming-soon.php:32
-msgid "Hospitality pieces made by craftspeople, with clear prices. Follow us to hear the day we open."
+msgid "We are opening soon"
 msgstr ""
 
-#: patterns/hidden-coming-soon.php:49
-#: patterns/page-about.php:32
+#: patterns/hidden-coming-soon.php:36
+msgid "The store is being prepared. Please come back soon."
+msgstr ""
+
+#: patterns/hidden-coming-soon.php:53
+#: patterns/page-about.php:36
 msgid "A walnut incense burner with a copper lid"
+msgstr ""
+
+#: patterns/hidden-front-hero.php
+msgctxt "Pattern title"
+msgid "Front page hero"
+msgstr ""
+
+#: patterns/hidden-front-hero.php
+msgctxt "Pattern description"
+msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and a drawing. It shows only what the site itself says; for your own headline, replace it with the Hero pattern."
+msgstr ""
+
+#: patterns/hidden-front-hero.php:28
+msgid "Shop all products"
 msgstr ""
 
 #: patterns/hidden-front-page.php
@@ -577,7 +582,7 @@ msgstr ""
 
 #: patterns/hidden-front-page.php
 msgctxt "Pattern description"
-msgid "The front page. With a static front page: hero, categories, best sellers, craft story, new arrivals and testimonials, the product sections only when WooCommerce is active. The trust strip is already in the footer. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
+msgid "The front page. With a static front page: the store name and tagline, then categories, best sellers and new arrivals when WooCommerce is active. Everything it shows comes from the site itself; add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
 msgstr ""
 
 #: patterns/hidden-no-results.php
@@ -587,19 +592,19 @@ msgstr ""
 
 #: patterns/hidden-no-results.php
 msgctxt "Pattern description"
-msgid "What shows when a search or a list has nothing to show: a short note and a new search."
+msgid "What shows when a search or a section has nothing to show: a short note that fits both, and a search field."
 msgstr ""
 
-#: patterns/hidden-no-results.php:15
+#: patterns/hidden-no-results.php:19
 msgid "Search again"
 msgstr ""
 
-#: patterns/hidden-no-results.php:28
-msgid "Nothing matched"
+#: patterns/hidden-no-results.php:32
+msgid "Nothing found"
 msgstr ""
 
-#: patterns/hidden-no-results.php:32
-msgid "Check the spelling or try fewer words. You can also browse the categories from the menu."
+#: patterns/hidden-no-results.php:36
+msgid "If you searched, check the spelling or try fewer words. You can also browse the sections from the menu."
 msgstr ""
 
 #: patterns/hidden-post-footer.php
@@ -613,20 +618,20 @@ msgid "The end of a single post: its tags, then links to the previous and next p
 msgstr ""
 
 #. translators: Label before the list of a post's tags. Keep the trailing space.
-#: patterns/hidden-post-footer.php:17
+#: patterns/hidden-post-footer.php:21
 msgid "Tags: "
 msgstr ""
 
-#: patterns/hidden-post-footer.php:28
+#: patterns/hidden-post-footer.php:32
 msgid "Previous post"
 msgstr ""
 
-#: patterns/hidden-post-footer.php:38
+#: patterns/hidden-post-footer.php:42
 msgid "Next post"
 msgstr ""
 
-#: patterns/hidden-post-footer.php:46
-#: patterns/hidden-post-footer.php:47
+#: patterns/hidden-post-footer.php:50
+#: patterns/hidden-post-footer.php:51
 msgid "More posts"
 msgstr ""
 
@@ -650,11 +655,11 @@ msgctxt "Pattern description"
 msgid "The search field on the search results page, filled with the current search."
 msgstr ""
 
-#: patterns/hidden-search.php:15
+#: patterns/hidden-search.php:19
 msgid "Search the site"
 msgstr ""
 
-#: patterns/hidden-search.php:17
+#: patterns/hidden-search.php:21
 msgid "Search articles and pages…"
 msgstr ""
 
@@ -669,24 +674,24 @@ msgid "The product page: gallery and buying column, the product details, reviews
 msgstr ""
 
 #. translators: Label before a product's SKU (stock code).
-#: patterns/hidden-single-product.php:26
+#: patterns/hidden-single-product.php:30
 msgid "SKU:"
 msgstr ""
 
 #. translators: Label before a product's categories. Keep the trailing space.
-#: patterns/hidden-single-product.php:34
+#: patterns/hidden-single-product.php:38
 msgid "Category: "
 msgstr ""
 
-#: patterns/hidden-single-product.php:90
+#: patterns/hidden-single-product.php:94
 msgid "About this piece"
 msgstr ""
 
-#: patterns/hidden-single-product.php:100
+#: patterns/hidden-single-product.php:104
 msgid "Specifications"
 msgstr ""
 
-#: patterns/hidden-single-product.php:138
+#: patterns/hidden-single-product.php:142
 msgid "You may also like"
 msgstr ""
 
@@ -700,24 +705,24 @@ msgctxt "Pattern description"
 msgid "A bar fixed to the bottom of phone and tablet screens with Home, Shop, Search, Cart and Account. Add it to the footer template part; it is hidden on desktops."
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:27
+#: patterns/mobile-tab-bar.php:31
 msgid "Home"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:31
+#: patterns/mobile-tab-bar.php:35
 msgid "Cart"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:32
+#: patterns/mobile-tab-bar.php:36
 msgid "Account"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:37
+#: patterns/mobile-tab-bar.php:41
 msgctxt "block name"
 msgid "Mobile tab bar"
 msgstr ""
 
-#: patterns/mobile-tab-bar.php:38
+#: patterns/mobile-tab-bar.php:42
 msgid "Quick links"
 msgstr ""
 
@@ -731,12 +736,12 @@ msgctxt "Pattern description"
 msgid "A section head and the four newest products as Mizan product cards."
 msgstr ""
 
-#: patterns/new-arrivals.php:16
+#: patterns/new-arrivals.php:20
 msgctxt "block name"
 msgid "New arrivals"
 msgstr ""
 
-#: patterns/new-arrivals.php:20
+#: patterns/new-arrivals.php:24
 msgid "Just arrived"
 msgstr ""
 
@@ -750,20 +755,20 @@ msgctxt "Pattern description"
 msgid "A quiet panel that invites visitors to your newsletter. Point the button to your signup page, or replace it with a form block from your newsletter plugin."
 msgstr ""
 
-#: patterns/newsletter.php:16
+#: patterns/newsletter.php:20
 msgctxt "block name"
 msgid "Newsletter invitation"
 msgstr ""
 
-#: patterns/newsletter.php:20
-msgid "A letter every two weeks"
-msgstr ""
-
 #: patterns/newsletter.php:24
-msgid "New pieces and makers’ stories, without the noise. Unsubscribe whenever you like."
+msgid "Join our newsletter"
 msgstr ""
 
-#: patterns/newsletter.php:30
+#: patterns/newsletter.php:28
+msgid "Say what subscribers receive and how often."
+msgstr ""
+
+#: patterns/newsletter.php:34
 msgid "Subscribe"
 msgstr ""
 
@@ -777,40 +782,36 @@ msgctxt "Pattern description"
 msgid "A full About page: who you are, what you promise, the craft story and how to visit."
 msgstr ""
 
-#: patterns/page-about.php:21
-msgid "We are a small store for hospitality and home pieces. We started with copper coffee pots ordered from craftspeople we know by name, then added cups, incense and woven rugs."
-msgstr ""
-
 #: patterns/page-about.php:25
-msgid "We choose every piece ourselves, price it clearly and tell you how it was made. If something is not right, we make it right."
+msgid "Tell your story here: who you are, what you sell and why you started."
 msgstr ""
 
-#: patterns/page-about.php:39
+#: patterns/page-about.php:29
+msgid "Say what shoppers can expect from you, in plain words."
+msgstr ""
+
+#: patterns/page-about.php:43
 msgid "What we promise"
 msgstr ""
 
-#: patterns/page-about.php:44
-msgid "The price you see includes VAT, and shipping shows before you pay."
-msgstr ""
-
 #: patterns/page-about.php:48
-msgid "No fake countdowns. When stock is low, it really is low."
+msgid "A promise about your prices."
 msgstr ""
 
 #: patterns/page-about.php:52
-msgid "Free returns within 14 days, collected from your door."
+msgid "A promise about how you sell."
 msgstr ""
 
-#: patterns/page-about.php:60
-msgid "Visit us"
+#: patterns/page-about.php:56
+msgid "A promise about returns."
 msgstr ""
 
 #: patterns/page-about.php:64
-msgid "Our showroom is open every day from 9 am to 11 pm. You can also collect your orders there for free, ready within two hours."
+msgid "Visit us"
 msgstr ""
 
 #: patterns/page-about.php:68
-msgid "Commercial registration 1010000000 · VAT number 300000000000003"
+msgid "Your address and opening hours, and whether shoppers can collect their orders."
 msgstr ""
 
 #: patterns/page-help.php
@@ -823,20 +824,32 @@ msgctxt "Pattern description"
 msgid "A full Help page: how to reach you, then answers to the common questions."
 msgstr ""
 
-#: patterns/page-help.php:18
+#: patterns/page-help.php:22
 msgid "WhatsApp"
 msgstr ""
 
-#: patterns/page-help.php:19
+#: patterns/page-help.php:22
+msgid "Your WhatsApp number"
+msgstr ""
+
+#: patterns/page-help.php:23
 msgid "Phone"
 msgstr ""
 
-#: patterns/page-help.php:20
+#: patterns/page-help.php:23
+msgid "Your phone number"
+msgstr ""
+
+#: patterns/page-help.php:24
 msgid "Email"
 msgstr ""
 
 #: patterns/page-help.php:24
-msgid "Short answers to what customers ask us most. Cannot find yours? Write to us, we reply every day from 9 am to 11 pm."
+msgid "Your email address"
+msgstr ""
+
+#: patterns/page-help.php:28
+msgid "Short answers to what customers ask us most. Cannot find yours? Write to us."
 msgstr ""
 
 #: patterns/posts-list.php
@@ -849,7 +862,7 @@ msgctxt "Pattern description"
 msgid "Posts in a three-column grid: image, category, title, excerpt and date, with numbered pagination."
 msgstr ""
 
-#: patterns/posts-list.php:41
+#: patterns/posts-list.php:45
 msgid "Nothing to show here. Try a search with different words."
 msgstr ""
 
@@ -863,31 +876,31 @@ msgctxt "Pattern description"
 msgid "The shop grid with a filter column (price, category, an attribute, brand, rating and availability), the result count and sorting above the products, and pagination. On phones the filters open in a panel."
 msgstr ""
 
-#: patterns/product-catalog.php:68
+#: patterns/product-catalog.php:73
 msgid "Filter"
 msgstr ""
 
-#: patterns/product-catalog.php:79
+#: patterns/product-catalog.php:84
 msgid "Clear all"
 msgstr ""
 
-#: patterns/product-catalog.php:87
+#: patterns/product-catalog.php:92
 msgid "Price"
 msgstr ""
 
-#: patterns/product-catalog.php:97
+#: patterns/product-catalog.php:102
 msgid "Category"
 msgstr ""
 
-#: patterns/product-catalog.php:120
+#: patterns/product-catalog.php:125
 msgid "Brand"
 msgstr ""
 
-#: patterns/product-catalog.php:131
+#: patterns/product-catalog.php:136
 msgid "Rating"
 msgstr ""
 
-#: patterns/product-catalog.php:141
+#: patterns/product-catalog.php:146
 msgid "Availability"
 msgstr ""
 
@@ -901,40 +914,40 @@ msgctxt "Pattern description"
 msgid "A picture beside a short story about how a collection is made, with three facts and a link to the collection."
 msgstr ""
 
-#: patterns/story.php:16
+#: patterns/story.php:20
 msgctxt "block name"
 msgid "Craft story"
 msgstr ""
 
-#: patterns/story.php:20
+#: patterns/story.php:24
 msgid "From the loom"
 msgstr ""
 
-#: patterns/story.php:24
+#: patterns/story.php:28
 msgid "Sadu: patterns that keep the desert’s memory"
 msgstr ""
 
-#: patterns/story.php:28
+#: patterns/story.php:32
 msgid "Each piece is woven by hand on a ground loom, with natural wool and plant dyes. A single rug takes about three weeks, so no two are exactly alike."
 msgstr ""
 
-#: patterns/story.php:33
+#: patterns/story.php:37
 msgid "Natural, hand-spun wool"
 msgstr ""
 
-#: patterns/story.php:37
-msgid "Colours from plant dyes"
+#: patterns/story.php:41
+msgid "Colors from plant dyes"
 msgstr ""
 
-#: patterns/story.php:41
+#: patterns/story.php:45
 msgid "About three weeks for each rug"
 msgstr ""
 
-#: patterns/story.php:47
+#: patterns/story.php:51
 msgid "Explore the collection"
 msgstr ""
 
-#: patterns/story.php:54
+#: patterns/story.php:58
 msgid "A hand-woven Sadu rug with geometric patterns"
 msgstr ""
 
@@ -945,60 +958,32 @@ msgstr ""
 
 #: patterns/testimonials.php
 msgctxt "Pattern description"
-msgid "Three short customer quotes with a rating, a name and a city. Replace them with your own customers' words."
-msgstr ""
-
-#: patterns/testimonials.php:17
-msgid "The engraving is finer than in the photos, and the handle stays cool. It is the first thing our guests notice."
-msgstr ""
-
-#: patterns/testimonials.php:18
-msgid "Noura"
-msgstr ""
-
-#: patterns/testimonials.php:19
-msgid "Riyadh"
-msgstr ""
-
-#: patterns/testimonials.php:22
-msgid "A light roast, just as I like it, and the roast date really is printed on the bag."
+msgid "Three places for customer quotes, each with a name and a city. The pattern ships with no quotes: write your own customers' words."
 msgstr ""
 
 #: patterns/testimonials.php:23
-msgid "Fahad"
+msgid "Write here what a customer told you, in their own words."
 msgstr ""
 
 #: patterns/testimonials.php:24
-msgid "Dammam"
+msgid "Customer name"
 msgstr ""
 
-#: patterns/testimonials.php:27
-msgid "Packed with care and delivered in two days. The tray holds the dallah and six cups exactly."
-msgstr ""
-
-#: patterns/testimonials.php:28
-msgid "Reem"
+#: patterns/testimonials.php:25
+msgid "City"
 msgstr ""
 
 #: patterns/testimonials.php:29
-msgid "Jeddah"
-msgstr ""
-
-#: patterns/testimonials.php:33
 msgctxt "block name"
 msgid "Testimonials"
 msgstr ""
 
-#: patterns/testimonials.php:36
+#: patterns/testimonials.php:32
 msgid "In our customers’ words"
 msgstr ""
 
-#: patterns/testimonials.php:44
-msgid "Rated 5 out of 5"
-msgstr ""
-
 #. translators: %s: A customer's quote. The quotation marks follow the language, e.g. «%s» in Arabic.
-#: patterns/testimonials.php:51
+#: patterns/testimonials.php:43
 #, php-format
 msgid "“%s”"
 msgstr ""
@@ -1010,42 +995,38 @@ msgstr ""
 
 #: patterns/trust-strip.php
 msgctxt "Pattern description"
-msgid "Four short promises with line icons: delivery, returns, payment and support."
+msgid "Four short lines with line icons: delivery, returns, payment and support. Replace each line with your store's own terms."
 msgstr ""
 
-#: patterns/trust-strip.php:18
-msgid "Delivery in 1–3 days"
-msgstr ""
-
-#: patterns/trust-strip.php:19
-msgid "To major cities, 3–5 days elsewhere. Free over 300."
+#: patterns/trust-strip.php:22
+msgid "Delivery"
 msgstr ""
 
 #: patterns/trust-strip.php:23
-msgid "Free returns within 14 days"
+msgid "Say when orders arrive and what shipping costs."
 msgstr ""
 
-#: patterns/trust-strip.php:24
-msgid "We collect from your door and refund the same payment method."
+#: patterns/trust-strip.php:27
+msgid "Returns"
 msgstr ""
 
 #: patterns/trust-strip.php:28
-msgid "Pay the way you prefer"
+msgid "Say how long shoppers have to return an item, and how."
 msgstr ""
 
-#: patterns/trust-strip.php:29
-msgid "Cards, Apple Pay, instalments or cash on delivery."
+#: patterns/trust-strip.php:32
+msgid "Payment"
 msgstr ""
 
-#: patterns/trust-strip.php:33
-msgid "We reply 9 am – 11 pm"
-msgstr ""
-
-#: patterns/trust-strip.php:34
-msgid "Message us on WhatsApp: +966 50 000 0000"
+#: patterns/trust-strip.php:37
+msgid "Support"
 msgstr ""
 
 #: patterns/trust-strip.php:38
+msgid "Say when and how shoppers can reach you."
+msgstr ""
+
+#: patterns/trust-strip.php:42
 msgctxt "block name"
 msgid "Trust strip"
 msgstr ""
@@ -1405,11 +1386,6 @@ msgstr ""
 #: theme.json
 msgctxt "Template part name"
 msgid "Checkout footer"
-msgstr ""
-
-#: theme.json
-msgctxt "Template part name"
-msgid "Mini-Cart"
 msgstr ""
 
 #: theme.json

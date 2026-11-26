@@ -5,7 +5,7 @@
  * Categories: footer
  * Block Types: core/template-part/footer
  * Keywords: footer, links, categories, policies
- * Description: The store name and tagline, social links, shop categories, help and policy links, and the legal line. Social icons appear on the site once you give them a link.
+ * Description: The store name and tagline, social links, shop categories, help and policy links, and the copyright line. Social icons appear on the site once you give them a link.
  * Viewport width: 1440
  *
  * Links come from the site's own pages, so the footer works in any store

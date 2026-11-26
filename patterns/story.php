@@ -38,7 +38,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><?php esc_html_e( 'Colours from plant dyes', 'mizan-store' ); ?></li>
+<li><?php esc_html_e( 'Colors from plant dyes', 'mizan-store' ); ?></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
