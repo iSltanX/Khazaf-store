@@ -22,19 +22,19 @@ if ( ! defined( 'ABSPATH' ) ) {
  * The attribute filter shows one product attribute: Color when the store has
  * one, otherwise the first attribute. Its heading is that attribute's own label.
  */
-$mizan_attribute = null;
+$mizan_store_attribute = null;
 if ( function_exists( 'wc_get_attribute_taxonomies' ) ) {
-	foreach ( wc_get_attribute_taxonomies() as $mizan_taxonomy ) {
-		if ( null === $mizan_attribute || 'color' === $mizan_taxonomy->attribute_name ) {
-			$mizan_attribute = $mizan_taxonomy;
+	foreach ( wc_get_attribute_taxonomies() as $mizan_store_taxonomy ) {
+		if ( null === $mizan_store_attribute || 'color' === $mizan_store_taxonomy->attribute_name ) {
+			$mizan_store_attribute = $mizan_store_taxonomy;
 		}
-		if ( 'color' === $mizan_taxonomy->attribute_name ) {
+		if ( 'color' === $mizan_store_taxonomy->attribute_name ) {
 			break;
 		}
 	}
 }
 
-$mizan_collection = mizan_block_attrs(
+$mizan_store_collection = mizan_store_block_attrs(
 	array(
 		'queryId'              => 0,
 		'query'                => array(
@@ -106,11 +106,11 @@ $mizan_collection = mizan_block_attrs(
 <div class="wp-block-woocommerce-product-filter-checkbox-list wc-block-product-filter-checkbox-list"></div>
 <!-- /wp:woocommerce/product-filter-checkbox-list --></div>
 <!-- /wp:woocommerce/product-filter-taxonomy -->
-<?php if ( $mizan_attribute ) : ?>
+<?php if ( $mizan_store_attribute ) : ?>
 
-<!-- wp:woocommerce/product-filter-attribute <?php echo mizan_block_attrs( array( 'attributeId' => (int) $mizan_attribute->attribute_id, 'showCounts' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
+<!-- wp:woocommerce/product-filter-attribute <?php echo mizan_store_block_attrs( array( 'attributeId' => (int) $mizan_store_attribute->attribute_id, 'showCounts' => true ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
 <div class="wp-block-woocommerce-product-filter-attribute"><!-- wp:heading {"level":3,"className":"mizan-filter__title","fontSize":"medium"} -->
-<h3 class="wp-block-heading mizan-filter__title has-medium-font-size"><?php echo esc_html( $mizan_attribute->attribute_label ); ?></h3>
+<h3 class="wp-block-heading mizan-filter__title has-medium-font-size"><?php echo esc_html( $mizan_store_attribute->attribute_label ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:woocommerce/product-filter-checkbox-list -->
@@ -160,9 +160,9 @@ $mizan_collection = mizan_block_attrs(
 <!-- wp:woocommerce/catalog-sorting {"useLabel":true} /--></div>
 <!-- /wp:group -->
 
-<!-- wp:woocommerce/product-collection <?php echo $mizan_collection; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
+<!-- wp:woocommerce/product-collection <?php echo $mizan_store_collection; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
 <div class="wp-block-woocommerce-product-collection mizan-products"><!-- wp:woocommerce/product-template -->
-<?php echo mizan_product_card_markup(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?>
+<?php echo mizan_store_product_card_markup(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?>
 
 <!-- /wp:woocommerce/product-template -->
 

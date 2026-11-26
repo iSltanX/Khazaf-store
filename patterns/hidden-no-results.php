@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$mizan_search = mizan_block_attrs(
+$mizan_store_search = mizan_store_block_attrs(
 	array(
 		'label'          => __( 'Search again', 'mizan-store' ),
 		'showLabel'      => false,
@@ -36,5 +36,5 @@ $mizan_search = mizan_block_attrs(
 <p class="has-ink-2-color has-text-color"><?php esc_html_e( 'If you searched, check the spelling or try fewer words. You can also browse the sections from the menu.', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search <?php echo $mizan_search; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
+<!-- wp:search <?php echo $mizan_store_search; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
 <!-- /wp:group -->

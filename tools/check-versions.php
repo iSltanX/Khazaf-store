@@ -16,7 +16,7 @@ if ( 'cli' !== PHP_SAPI ) {
 	exit( 1 );
 }
 
-$mizan_theme_dir = dirname( __DIR__ );
+$mizan_store_theme_dir = dirname( __DIR__ );
 
 /**
  * Reads one "Key: value" header line from a theme file, like get_file_data().
@@ -25,7 +25,7 @@ $mizan_theme_dir = dirname( __DIR__ );
  * @param string $key  Header name.
  * @return string The value, or an empty string when the file or the header is missing.
  */
-function mizan_read_header( $file, $key ) {
+function mizan_store_read_header( $file, $key ) {
 	if ( ! is_readable( $file ) ) {
 		return '';
 	}
@@ -39,13 +39,13 @@ function mizan_read_header( $file, $key ) {
 	return '';
 }
 
-$mizan_version    = mizan_read_header( $mizan_theme_dir . '/style.css', 'Version' );
-$mizan_stable_tag = mizan_read_header( $mizan_theme_dir . '/readme.txt', 'Stable tag' );
+$mizan_store_version    = mizan_store_read_header( $mizan_store_theme_dir . '/style.css', 'Version' );
+$mizan_store_stable_tag = mizan_store_read_header( $mizan_store_theme_dir . '/readme.txt', 'Stable tag' );
 
-echo 'style.css Version:     ' . ( '' !== $mizan_version ? $mizan_version : '(missing)' ) . PHP_EOL;
-echo 'readme.txt Stable tag: ' . ( '' !== $mizan_stable_tag ? $mizan_stable_tag : '(missing)' ) . PHP_EOL;
+echo 'style.css Version:     ' . ( '' !== $mizan_store_version ? $mizan_store_version : '(missing)' ) . PHP_EOL;
+echo 'readme.txt Stable tag: ' . ( '' !== $mizan_store_stable_tag ? $mizan_store_stable_tag : '(missing)' ) . PHP_EOL;
 
-if ( '' === $mizan_version || '' === $mizan_stable_tag || $mizan_version !== $mizan_stable_tag ) {
+if ( '' === $mizan_store_version || '' === $mizan_store_stable_tag || $mizan_store_version !== $mizan_store_stable_tag ) {
 	echo 'Mismatch: set both to the same version before packaging.' . PHP_EOL;
 	exit( 1 );
 }

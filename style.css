@@ -231,7 +231,7 @@ input[type="radio"] {
 }
 
 /* ==========================================================================
-   Section head (mizan_section_head_markup): "Line" heading + "View all"
+   Section head (mizan_store_section_head_markup): "Line" heading + "View all"
    ========================================================================== */
 
 .mizan-section-head > .wp-block-heading {
@@ -272,7 +272,7 @@ input[type="radio"] {
 }
 
 /* ==========================================================================
-   Product card (mizan_product_card_markup)
+   Product card (mizan_store_product_card_markup)
    ========================================================================== */
 
 .mizan-card__media {
@@ -624,6 +624,19 @@ body {
    ========================================================================== */
 
 /* Login and register side by side, login first: at the start of the line. */
+/* Browsers slant <address>. Arabic has no italic, and a slanted Arabic
+   address is only harder to read, so addresses stay upright everywhere. */
+address {
+	font-style: normal;
+}
+
+/* WooCommerce makes the account title and the account itself 1000px wide,
+   but the page's content column is narrower, so the account stopped short of
+   its own title. The content column takes the same width here. */
+.woocommerce-account main > .wp-block-post-content {
+	max-width: 1000px;
+}
+
 .woocommerce-account .woocommerce .u-columns.col2-set {
 	display: grid;
 	gap: var(--wp--preset--spacing--60);

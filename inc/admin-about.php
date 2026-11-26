@@ -12,31 +12,31 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-if ( ! function_exists( 'mizan_add_about_page' ) ) :
+if ( ! function_exists( 'mizan_store_add_about_page' ) ) :
 	/**
 	 * Adds "About Mizan" to the Appearance menu.
 	 *
 	 * @return void
 	 */
-	function mizan_add_about_page() {
+	function mizan_store_add_about_page() {
 		add_theme_page(
 			__( 'About Mizan', 'mizan-store' ),
 			__( 'About Mizan', 'mizan-store' ),
 			'edit_theme_options',
 			'mizan-about',
-			'mizan_render_about_page'
+			'mizan_store_render_about_page'
 		);
 	}
 endif;
-add_action( 'admin_menu', 'mizan_add_about_page' );
+add_action( 'admin_menu', 'mizan_store_add_about_page' );
 
-if ( ! function_exists( 'mizan_render_about_page' ) ) :
+if ( ! function_exists( 'mizan_store_render_about_page' ) ) :
 	/**
 	 * Prints the "About Mizan" screen with the admin's own markup and styles.
 	 *
 	 * @return void
 	 */
-	function mizan_render_about_page() {
+	function mizan_store_render_about_page() {
 		$links = array(
 			'https://bysltan.com/themes/mizan' => __( 'Mizan Store page', 'mizan-store' ),
 			'https://bysltan.com/'             => __( "Sultan's website", 'mizan-store' ),

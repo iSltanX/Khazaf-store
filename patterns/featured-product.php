@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$mizan_spotlight = array(
+$mizan_store_spotlight = array(
 	'queryId'              => 104,
 	'query'                => array(
 		'perPage'                       => 1,
@@ -53,19 +53,19 @@ $mizan_spotlight = array(
 	'align'                => 'wide',
 	'className'            => 'mizan-spotlight',
 );
-$mizan_badge     = array(
+$mizan_store_badge     = array(
 	'badgeContent' => 'percentage',
 	/* translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space. */
 	'prefix'       => __( 'Save ', 'mizan-store' ),
 );
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Product spotlight', 'block name', 'mizan-store' ); ?>"},"align":"full","backgroundColor":"sunken","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-sunken-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:woocommerce/product-collection <?php echo mizan_block_attrs( $mizan_spotlight ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
+<div class="wp-block-group alignfull has-sunken-background-color has-background" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:woocommerce/product-collection <?php echo mizan_store_block_attrs( $mizan_store_spotlight ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> -->
 <div class="wp-block-woocommerce-product-collection alignwide mizan-spotlight"><!-- wp:woocommerce/product-template -->
 <!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|70"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:woocommerce/product-image {"showSaleBadge":false,"isDescendentOfQueryLoop":true,"aspectRatio":"1","scale":"contain","className":"mizan-card__media"} -->
-<!-- wp:woocommerce/product-sale-badge <?php echo mizan_block_attrs( $mizan_badge ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<!-- wp:woocommerce/product-sale-badge <?php echo mizan_store_block_attrs( $mizan_store_badge ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 <!-- /wp:woocommerce/product-image --></div>
 <!-- /wp:column -->
 

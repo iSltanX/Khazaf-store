@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$mizan_tags = mizan_block_attrs(
+$mizan_store_tags = mizan_store_block_attrs(
 	array(
 		'term'      => 'post_tag',
 		/* translators: Label before the list of a post's tags. Keep the trailing space. */
@@ -24,7 +24,7 @@ $mizan_tags = mizan_block_attrs(
 	)
 );
 
-$mizan_previous = mizan_block_attrs(
+$mizan_store_previous = mizan_store_block_attrs(
 	array(
 		'type'      => 'previous',
 		'showTitle' => true,
@@ -34,7 +34,7 @@ $mizan_previous = mizan_block_attrs(
 	)
 );
 
-$mizan_next = mizan_block_attrs(
+$mizan_store_next = mizan_store_block_attrs(
 	array(
 		'type'      => 'next',
 		'showTitle' => true,
@@ -45,11 +45,11 @@ $mizan_next = mizan_block_attrs(
 );
 ?>
 <!-- wp:group {"className":"mizan-post-footer","style":{"spacing":{"blockGap":"var:preset|spacing|50","margin":{"top":"var:preset|spacing|60"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group mizan-post-footer" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:post-terms <?php echo $mizan_tags; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<div class="wp-block-group mizan-post-footer" style="margin-top:var(--wp--preset--spacing--60)"><!-- wp:post-terms <?php echo $mizan_store_tags; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
 <!-- wp:group {"tagName":"nav","className":"mizan-post-nav","ariaLabel":"<?php echo esc_attr__( 'More posts', 'mizan-store' ); ?>","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"grid","columnCount":2,"minimumColumnWidth":"16rem"}} -->
-<nav class="wp-block-group mizan-post-nav" aria-label="<?php echo esc_attr__( 'More posts', 'mizan-store' ); ?>"><!-- wp:post-navigation-link <?php echo $mizan_previous; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<nav class="wp-block-group mizan-post-nav" aria-label="<?php echo esc_attr__( 'More posts', 'mizan-store' ); ?>"><!-- wp:post-navigation-link <?php echo $mizan_store_previous; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
-<!-- wp:post-navigation-link <?php echo $mizan_next; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></nav>
+<!-- wp:post-navigation-link <?php echo $mizan_store_next; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></nav>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
