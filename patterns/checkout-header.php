@@ -13,7 +13,11 @@
  * @license GPL-2.0-or-later
  */
 
-$mizan_cart_url = function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/' );
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+$mizan_store_cart_url = function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/' );
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Checkout header', 'block name', 'mizan-store' ); ?>"},"className":"mizan-checkout-header","backgroundColor":"paper","style":{"border":{"bottom":{"color":"var:preset|color|line","width":"1px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group mizan-checkout-header has-paper-background-color has-background" style="border-bottom-color:var(--wp--preset--color--line);border-bottom-width:1px"><!-- wp:group {"align":"wide","style":{"dimensions":{"minHeight":"80px"},"spacing":{"blockGap":"var:preset|spacing|30","padding":{"top":"12px","bottom":"12px"}},"@mobile":{"dimensions":{"minHeight":"60px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
@@ -32,7 +36,7 @@ $mizan_cart_url = function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : hom
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"mizan-back-link","style":{"typography":{"fontWeight":"600"}},"fontSize":"small","fontFamily":"cairo"} -->
-<p class="mizan-back-link has-cairo-font-family has-small-font-size" style="font-weight:600"><a href="<?php echo esc_url( $mizan_cart_url ); ?>"><?php esc_html_e( 'Back to cart', 'mizan-store' ); ?></a></p>
+<p class="mizan-back-link has-cairo-font-family has-small-font-size" style="font-weight:600"><a href="<?php echo esc_url( $mizan_store_cart_url ); ?>"><?php esc_html_e( 'Back to cart', 'mizan-store' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

@@ -10,7 +10,11 @@
  * @license GPL-2.0-or-later
  */
 
-$mizan_brand = mizan_block_attrs(
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+$mizan_store_brand = mizan_store_block_attrs(
 	array(
 		'term'      => 'product_brand',
 		'separator' => wp_get_list_item_separator(),
@@ -18,16 +22,23 @@ $mizan_brand = mizan_block_attrs(
 	)
 );
 
+$mizan_store_sale_badge = mizan_store_block_attrs(
+	array(
+		'badgeContent' => 'percentage',
+		'prefix'       => __( 'Save ', 'mizan-store' ),
+	)
+);
+
 // WooCommerce's block.json sets "SKU:" as the default prefix, so its own
 // translated prefix never shows. The theme passes a translatable one.
-$mizan_meta_sku = mizan_block_attrs(
+$mizan_store_meta_sku = mizan_store_block_attrs(
 	array(
 		/* translators: Label before a product's SKU (stock code). */
 		'prefix' => __( 'SKU:', 'mizan-store' ),
 	)
 );
 
-$mizan_meta_categories = mizan_block_attrs(
+$mizan_store_meta_categories = mizan_store_block_attrs(
 	array(
 		'term'      => 'product_cat',
 		/* translators: Label before a product's categories. Keep the trailing space. */
@@ -47,7 +58,7 @@ $mizan_meta_categories = mizan_block_attrs(
 <div class="wp-block-woocommerce-product-gallery wc-block-product-gallery"><!-- wp:woocommerce/product-gallery-thumbnails {"thumbnailSize":"16%","aspectRatio":"3/4","activeThumbnailStyle":"outline"} /-->
 
 <!-- wp:woocommerce/product-gallery-large-image -->
-<div class="wp-block-woocommerce-product-gallery-large-image wc-block-product-gallery-large-image__inner-blocks"><!-- wp:woocommerce/product-image {"showProductLink":false,"showSaleBadge":false,"style":{"dimensions":{"aspectRatio":"3/4"}}} /-->
+<div class="wp-block-woocommerce-product-gallery-large-image wc-block-product-gallery-large-image__inner-blocks"><!-- wp:woocommerce/product-image {"showProductLink":false,"showSaleBadge":false,"scale":"contain","style":{"dimensions":{"aspectRatio":"3/4"}}} /-->
 
 <!-- wp:woocommerce/product-gallery-large-image-next-previous {"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"bottom"}} -->
 <div class="wp-block-woocommerce-product-gallery-large-image-next-previous"></div>
@@ -57,7 +68,7 @@ $mizan_meta_categories = mizan_block_attrs(
 <!-- /wp:column -->
 
 <!-- wp:column {"className":"mizan-product__summary","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
-<div class="wp-block-column mizan-product__summary"><!-- wp:post-terms <?php echo $mizan_brand; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<div class="wp-block-column mizan-product__summary"><!-- wp:post-terms <?php echo $mizan_store_brand; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
 <!-- wp:post-title {"level":1,"className":"mizan-product__title","__woocommerceNamespace":"woocommerce/product-query/product-title"} /-->
 
@@ -66,7 +77,7 @@ $mizan_meta_categories = mizan_block_attrs(
 <!-- wp:group {"className":"mizan-product__price","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group mizan-product__price"><!-- wp:woocommerce/product-price {"fontSize":"xx-large"} /-->
 
-<!-- wp:woocommerce/product-sale-badge <?php echo mizan_block_attrs( array( 'badgeContent' => 'percentage', 'prefix' => __( 'Save ', 'mizan-store' ) ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
+<!-- wp:woocommerce/product-sale-badge <?php echo $mizan_store_sale_badge; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
 <!-- /wp:group -->
 
 <!-- wp:post-excerpt {"excerptLength":100,"className":"mizan-product__excerpt","__woocommerceNamespace":"woocommerce/product-query/product-summary"} /-->
@@ -75,9 +86,9 @@ $mizan_meta_categories = mizan_block_attrs(
 
 <!-- wp:woocommerce/product-meta -->
 <div class="wp-block-woocommerce-product-meta"><!-- wp:group {"className":"mizan-product__meta","style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group mizan-product__meta"><!-- wp:woocommerce/product-sku <?php echo $mizan_meta_sku; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<div class="wp-block-group mizan-product__meta"><!-- wp:woocommerce/product-sku <?php echo $mizan_store_meta_sku; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
-<!-- wp:post-terms <?php echo $mizan_meta_categories; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
+<!-- wp:post-terms <?php echo $mizan_store_meta_categories; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /--></div>
 <!-- /wp:group --></div>
 <!-- /wp:woocommerce/product-meta --></div>
 <!-- /wp:column --></div>
@@ -135,7 +146,7 @@ $mizan_meta_categories = mizan_block_attrs(
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"wide","className":"mizan-related","style":{"spacing":{"margin":{"top":"var:preset|spacing|80"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide mizan-related" style="margin-top:var(--wp--preset--spacing--80)"><?php echo mizan_section_head_markup( __( 'You may also like', 'mizan-store' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?>
+<div class="wp-block-group alignwide mizan-related" style="margin-top:var(--wp--preset--spacing--80)"><?php echo mizan_store_section_head_markup( __( 'You may also like', 'mizan-store' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?>
 
-<?php echo mizan_product_collection_markup( 'related', 21, 4 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?></div>
+<?php echo mizan_store_product_collection_markup( 'related', 21, 4 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Block markup built from escaped parts. ?></div>
 <!-- /wp:group -->

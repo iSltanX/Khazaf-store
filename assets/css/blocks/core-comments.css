@@ -14,7 +14,7 @@
 	min-width: 0;
 }
 
-/* Replies: indented under the parent's avatar, with a line marking the thread.
+/* Replies: indented under their parent, with a line marking the thread.
    The comment template prints replies as a plain nested ol. */
 .mizan-comments .wp-block-comment-template li > ol {
 	border-inline-start: 1px solid var(--wp--preset--color--line-2);

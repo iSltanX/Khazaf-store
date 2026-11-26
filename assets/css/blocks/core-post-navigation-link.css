@@ -14,12 +14,20 @@
 	display: none;
 }
 
+/* A grid item is as wide as its longest word unless told otherwise; a title
+   that is one very long word breaks inside its column instead. */
+.mizan-post-nav__link {
+	min-width: 0;
+}
+
 .mizan-post-nav__link a {
 	color: var(--wp--preset--color--ink);
 	display: inline-flex;
 	flex-direction: column;
 	gap: 4px;
+	max-width: 100%;
 	min-height: 44px;
+	overflow-wrap: anywhere;
 	text-decoration: none;
 }
 

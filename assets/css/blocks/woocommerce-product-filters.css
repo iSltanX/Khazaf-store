@@ -5,6 +5,12 @@
  * an overlay; it takes the page colors.
  */
 
+/* Checkboxes get the field border, so the box itself can be seen (3:1 on the
+   page color in every style). WooCommerce reads this variable. */
+.mizan-filters {
+	--wc-product-filter-checkbox-list-option-element-border: var(--wp--preset--color--field);
+}
+
 .mizan-filters .mizan-filters__title {
 	border-block-end: 1px solid var(--wp--preset--color--ink);
 	margin: 0;
@@ -44,18 +50,18 @@
 }
 
 /* Overlay on phones: the page color, the theme's scrim behind it. */
-.wc-block-product-filters .wc-block-product-filters__overlay-dialog {
+.wp-block-woocommerce-product-filters .wc-block-product-filters__overlay-dialog {
 	background-color: var(--wp--preset--color--paper);
 	color: var(--wp--preset--color--ink);
 }
 
-.wc-block-product-filters .wc-block-product-filters__overlay-wrapper {
+.wp-block-woocommerce-product-filters .wc-block-product-filters__overlay-wrapper {
 	background-color: var(--wp--custom--scrim);
 }
 
 /* The "Filter products" button WooCommerce shows on phones only. Its display
    stays WooCommerce's: it hides the button on wider screens. */
-.wc-block-product-filters .wc-block-product-filters__open-overlay {
+.wp-block-woocommerce-product-filters .wc-block-product-filters__open-overlay {
 	border: 1px solid var(--wp--preset--color--line-2);
 	border-radius: var(--wp--preset--border-radius--md);
 	color: var(--wp--preset--color--ink);

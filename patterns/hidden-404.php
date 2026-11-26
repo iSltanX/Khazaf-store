@@ -10,7 +10,11 @@
  * @license GPL-2.0-or-later
  */
 
-$mizan_search = mizan_block_attrs(
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+$mizan_store_search = mizan_store_block_attrs(
 	array(
 		'label'          => __( 'Search the store', 'mizan-store' ),
 		'showLabel'      => false,
@@ -36,11 +40,11 @@ $mizan_search = mizan_block_attrs(
 <p class="has-ink-2-color has-text-color has-large-font-size"><?php esc_html_e( 'Its link may have changed, or it was removed. Try a search, or start again from one of these:', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search <?php echo $mizan_search; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<!-- wp:search <?php echo $mizan_store_search; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( mizan_shop_url() ); ?>"><?php esc_html_e( 'Visit the shop', 'mizan-store' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( mizan_store_shop_url() ); ?>"><?php esc_html_e( 'Visit the shop', 'mizan-store' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->

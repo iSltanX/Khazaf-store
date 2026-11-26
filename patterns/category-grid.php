@@ -12,11 +12,15 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Shop by category', 'block name', 'mizan-store' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 <?php
-echo mizan_section_head_markup( __( 'Shop by category', 'mizan-store' ), __( 'All products', 'mizan-store' ), mizan_shop_url() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside the helper.
+echo mizan_store_section_head_markup( __( 'Shop by category', 'mizan-store' ), __( 'All products', 'mizan-store' ), mizan_store_shop_url() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside the helper.
 ?>
 
 <?php if ( class_exists( 'WooCommerce' ) ) : ?>

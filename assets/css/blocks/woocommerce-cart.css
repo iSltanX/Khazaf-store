@@ -1,9 +1,13 @@
 /**
  * Cart and Checkout blocks (loaded for woocommerce/cart and woocommerce/checkout).
  *
- * Only WooCommerce's component classes (.wc-block-components-*) and block
- * wrappers are styled, never the blocks' inner nesting. Both blocks are CSS
- * containers, so the layout changes with @container, not .is-large.
+ * Colors, type and radii go to WooCommerce's component classes
+ * (.wc-block-components-*) and to block wrappers. A few rules have to reach
+ * the blocks' own classes (.wc-block-cart-*, .wc-block-checkout-*), which
+ * WooCommerce may rename: each one says why it is needed. They were checked
+ * against WooCommerce 11.3.1; tools/check-woocommerce.mjs repeats that check.
+ * Both blocks are CSS containers, so the layout changes with @container, not
+ * .is-large.
  */
 
 /* ==========================================================================
@@ -21,7 +25,7 @@
 }
 
 /* Section titles of the summary and the checkout steps speak in Cairo. */
-.wc-block-cart__totals-title,
+.wp-block-woocommerce-cart-order-summary-heading-block,
 .wc-block-components-checkout-step__title,
 .wc-block-components-checkout-order-summary__title-text,
 .wc-block-components-title {
@@ -36,7 +40,6 @@
 /* Money in Cairo, in ink: prices are never red. */
 .wc-block-components-totals-item__value,
 .wc-block-components-product-price,
-.wc-block-cart-item__total,
 .wc-block-components-order-summary-item__total-price {
 	color: var(--wp--preset--color--ink);
 	font-family: var(--wp--preset--font-family--cairo);
@@ -86,13 +89,13 @@
    page. Let that column shrink: the name wraps, and the quantity stepper,
    which spans the next column too, keeps its 44px buttons. */
 @container (max-width: 519px) {
-	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row {
+	body .wp-block-woocommerce-filled-cart-block table.wc-block-cart-items .wc-block-cart-items__row {
 		grid-template-columns: 60px minmax(0, 132px);
 	}
 
 	/* The stepper and the remove button sat on one line that could not
 	   wrap (166px); where there is no room the remove button goes below. */
-	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-item__quantity {
+	body .wp-block-woocommerce-filled-cart-block table.wc-block-cart-items .wc-block-cart-item__quantity {
 		flex-wrap: wrap;
 		row-gap: 8px;
 	}
@@ -217,7 +220,6 @@ a.wc-block-components-product-name:hover {
 }
 
 .wc-block-components-text-input.has-error input,
-.wc-block-components-combobox .has-error input,
 .wc-blocks-components-select.has-error .wc-blocks-components-select__select {
 	border-color: var(--wp--preset--color--error);
 	box-shadow: inset 0 0 0 1px var(--wp--preset--color--error);
@@ -262,6 +264,14 @@ body .wc-block-checkout__shipping-method-option.wc-block-checkout__shipping-meth
 	background-color: var(--wp--preset--color--surface);
 	border-color: var(--wp--preset--color--ink);
 	color: var(--wp--preset--color--ink);
+}
+
+/* WooCommerce turns the outline off on these two options, and the theme's
+   general focus ring (a zero-specificity :where rule in style.css) cannot win
+   it back, so keyboard users could not see which one they were on. */
+body .wc-block-checkout__shipping-method-option:focus-visible {
+	outline: 2px solid var(--wp--preset--color--ink);
+	outline-offset: 2px;
 }
 
 /* Focused fields get the theme's focus halo. */

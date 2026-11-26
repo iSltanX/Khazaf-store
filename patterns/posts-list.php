@@ -13,7 +13,11 @@
  * @license GPL-2.0-or-later
  */
 
-$mizan_categories = mizan_block_attrs(
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+$mizan_store_categories = mizan_store_block_attrs(
 	array(
 		'term'      => 'category',
 		'separator' => wp_get_list_item_separator(),
@@ -26,7 +30,7 @@ $mizan_categories = mizan_block_attrs(
 <!-- wp:group {"className":"mizan-post-card","style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group mizan-post-card"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2","className":"mizan-post-card__media","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|20"}}}} /-->
 
-<!-- wp:post-terms <?php echo $mizan_categories; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
+<!-- wp:post-terms <?php echo $mizan_store_categories; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
 <!-- wp:post-title {"isLink":true,"level":2,"fontSize":"x-large","className":"mizan-post-card__title"} /-->
 

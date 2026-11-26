@@ -5,7 +5,7 @@
  * variables, the same ones its chip color settings write.
  */
 
-.wc-block-product-filter-chips {
+.wp-block-woocommerce-product-filter-chips {
 	--wc-product-filter-chips-text: var(--wp--preset--color--ink);
 	--wc-product-filter-chips-background: var(--wp--preset--color--surface);
 	--wc-product-filter-chips-border: var(--wp--preset--color--line-2);
@@ -14,7 +14,7 @@
 	--wc-product-filter-chips-selected-border: var(--wp--preset--color--primary);
 }
 
-.wc-block-product-filter-chips .wc-block-product-filter-chips__item {
+.wp-block-woocommerce-product-filter-chips .wc-block-product-filter-chips__item {
 	border-radius: var(--wp--preset--border-radius--pill);
 	font-size: var(--wp--preset--font-size--small);
 	min-height: 44px;
@@ -22,18 +22,18 @@
 	transition: border-color var(--wp--custom--transition), background-color var(--wp--custom--transition);
 }
 
-.wc-block-product-filter-chips .wc-block-product-filter-chips__item:hover {
+.wp-block-woocommerce-product-filter-chips .wc-block-product-filter-chips__item:hover {
 	border-color: var(--wp--preset--color--ink);
 }
 
-.wc-block-product-filter-chips .wc-block-product-filter-chips__item:focus-visible {
+.wp-block-woocommerce-product-filter-chips .wc-block-product-filter-chips__item:focus-visible {
 	outline: 2px solid var(--wp--preset--color--ink);
 	outline-offset: 2px;
 }
 
 /* A choice that cannot be bought stays visible but reads as unavailable. */
-.wc-block-product-filter-chips .wc-block-product-filter-chips__item:disabled,
-.wc-block-product-filter-chips .wc-block-product-filter-chips__item[aria-disabled="true"] {
+.wp-block-woocommerce-product-filter-chips .wc-block-product-filter-chips__item:disabled,
+.wp-block-woocommerce-product-filter-chips .wc-block-product-filter-chips__item[aria-disabled="true"] {
 	opacity: 0.45;
 	text-decoration: line-through;
 }

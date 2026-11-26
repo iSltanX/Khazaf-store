@@ -3,7 +3,7 @@ Contributors: bysltan
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,13 +13,16 @@ A calm, honest block theme for WooCommerce, designed Arabic-first with full RTL 
 
 Mizan Store is a block theme for online stores. It was designed in Arabic first and works just as well in left-to-right languages.
 
-The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organise the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
+The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
 
-* Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading.
-* Prices stay in ink, never red. Tax and shipping are shown early.
+* Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading. Both are bundled; no font is loaded from another site.
+* Prices stay in ink, never red. A discount badge shows only beside a price that has its price before the discount.
 * Text links are underlined, focus is always visible, and every control works with the keyboard.
 * A Dark style and two color variations, Nili and Hajar.
-* Block styles: Line headings, Panel and Ruled groups, Nuqta lists and separators, Outline buttons.
+* Block styles: Line headings, Panel and Ruled groups, Nuqta lists, paragraphs and separators.
+* 33 patterns: 23 you insert from the editor, and 10 that build the templates.
+
+Nothing the theme shows by default speaks for your store. The header, footer and front page print only what your site itself says: its title, tagline, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and fill with your own words.
 
 The theme works with or without WooCommerce. It adds no settings page, no tracking and no demo import.
 
@@ -37,7 +40,17 @@ Go to Appearance > Editor > Styles and choose Dark.
 
 = What does the front page show? =
 
-With a static front page (Settings > Reading), the front page shows the store sections: hero, categories, best sellers, craft story, new arrivals and testimonials. The product sections appear only when WooCommerce is active. If the front page is set to show your latest posts, it shows them as on the blog. Edit the sections in Appearance > Editor > Templates > Front Page.
+With a static front page (Settings > Reading), the front page opens with your site title and tagline, then shows your categories, best sellers and new arrivals. The product sections and the button to the shop appear only when WooCommerce is active. If the front page is set to show your latest posts, it shows them as on the blog.
+
+To add your own headline, shipping terms, a story or customer quotes, edit Appearance > Editor > Templates > Front Page and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each comes with placeholder text for you to replace.
+
+= Where do I write my shipping terms and my registration numbers? =
+
+In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. For a commercial registration and VAT number in the footer, the companion plugin Mizan Tools has a Business Trust Line block.
+
+= How do I show "VAT included" under the price? =
+
+That text comes from WooCommerce: WooCommerce > Settings > Tax > Price display suffix. The theme styles it, small and quiet, under the product price. The theme does not write it for you, because it would be untrue in a store whose prices do not include tax.
 
 = Which page templates are included? =
 
@@ -45,24 +58,74 @@ Besides the default page, there is "Page (no title)" for pages that start with t
 
 = Does the theme support threaded comments? =
 
-Yes. Replies are nested under their comment, up to the depth set in Settings > Discussion.
+Yes. Replies are nested under their comment, up to the depth set in Settings > Discussion. The comments pattern shows no avatars, so no visitor's browser is sent to Gravatar by the theme.
 
 = Is the theme translated? =
 
-The theme is written in English and ships with a complete Arabic translation in the languages folder, together with a POT file for other languages. When your site language is Arabic, every text the theme adds appears in Arabic and the layout reads right to left. Translations from translate.wordpress.org take priority over the bundled files.
+The theme is written in English and ships with a complete Arabic translation in the languages folder, together with a POT file for other languages. When your site language is Arabic and no language pack for the theme is installed, every text the theme adds appears in Arabic and the layout reads right to left. A translation from translate.wordpress.org, once one exists for your language, replaces the bundled file.
+
+= Which plugins does the theme work with? =
+
+The theme needs none. Two were tested with its templates in November 2026 and work without any change: TI WooCommerce Wishlist (its button appears by itself under Add to cart) and FiboSearch (insert its block in the header in place of the search block). Their look comes from their own settings.
+
+The product page already shows options as buttons, so a swatches plugin is not needed. Plugins that add their buttons through the classic WooCommerce templates, such as compare buttons, do not appear by themselves in block templates.
+
+= Which plugins do Saudi stores usually add? =
+
+These are in the WordPress.org directory as of November 2026. They were not tested with the theme, because each needs a merchant account with its provider; check that the one you choose supports the block-based checkout. Payments: Moyasar, Tabby Checkout, Tamara Checkout. Shipping: Torod, OTO Shipping Gateway, SMSA Shipping (official), Aramex eCommCore.
+
+= Does the theme add SEO tags or a cookie notice? =
+
+No. Titles and descriptions for search engines, social sharing tags and cookie notices are the work of plugins, and the theme leaves them to the one you choose.
+
+= Does my store set cookies? =
+
+The theme sets none and stores nothing in the browser. WooCommerce does: cookies for the cart and the session, and, from the first visit, cookies named sbjs_* for its Order Attribution feature, which tells you where your orders come from and sends nothing outside your site. You can turn that feature off in WooCommerce > Settings > Advanced > Features.
+
+= Sold-out options are not marked on the product page. Why? =
+
+WooCommerce disables an option only when no variation exists for it, not when the variation is sold out; the theme strikes through the options WooCommerce disables. If you turn on WooCommerce > Settings > Products > Inventory > "Hide out of stock items from the catalog", sold-out options are removed from the product page.
+
+== Accessibility ==
+
+The theme was built against WCAG 2.2 level AA and checked with axe-core and by keyboard in Chromium, Firefox and WebKit, in Arabic and in English. It does not carry the accessibility-ready tag yet: that tag is requested after testing with screen readers on real devices.
+
+What the theme does:
+
+* Links inside text are underlined, and every focused control has a visible indicator, in all four style variations.
+* Text and controls meet the AA contrast ratios in all four style variations.
+* Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
+* Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
+* One h1 on every template, landmarks for the header, main content and footer, and a skip link from WordPress.
+* Motion stops when the visitor asks for reduced motion.
+
+Known limits, which come from blocks the theme styles but does not write:
+
+* Navigation: a submenu that opened on hover closes when the pointer leaves, not with Escape. Its arrow button opens and closes it by keyboard and touch.
+* Mini-cart: while closed, the drawer is hidden from assistive technology but still holds focusable controls (axe: aria-hidden-focus).
+* Product options: the option buttons are not exposed with the roles their group expects (axe: aria-required-children), and sold-out options are not marked.
+* Rating filter, and the placeholders the cart and checkout show while they load: a label on an element that should not have one (axe: aria-prohibited-attr).
+* Cart: after an item is removed, focus returns to the top of the page.
+* Filters on phones: the panel does not take focus when it opens and has no dialog role.
+* Checkout: with text-only zoom at 200% (an option in Firefox) the country field cuts off its value. Zooming the whole page works.
+* In Arabic, the "Add to cart" and "Select options" buttons have accessible names that differ from their visible text; this comes from the WooCommerce translation.
+
+These belong to WooCommerce and WordPress and are fixed there. The theme does not hide them with code of its own.
 
 == Changelog ==
 
-= 0.1.0 =
-* Theme foundation: design tokens in theme.json, local fonts, style variations and block styles.
-* Header, footer, checkout header and mini-cart template parts.
-* 21 patterns: hero, trust strip, categories, product collections, product spotlight, craft story, makers, testimonials, FAQ, newsletter invitation, About and Help pages, mobile tab bar.
+= 1.0.0 =
+First release.
+
+* Design tokens in theme.json, bundled Cairo and Almarai fonts, a Dark style, the Nili and Hajar color variations, and block styles for headings, groups, lists, paragraphs and separators.
+* Header, footer, checkout header, checkout footer and mini-cart template parts.
+* 33 patterns: 23 to insert (hero, announcement bar, trust strip, categories, product collections, product spotlight, craft story, makers, testimonials, FAQ, newsletter invitation, About and Help pages, posts grid, comments, product catalog with filters, mobile tab bar, header, footer, checkout header and checkout footer) and 10 that build the templates.
 * WordPress templates: front page, blog, index, single post, page, Page (no title), Full width, archive, search and 404.
-* Posts grid and comments patterns, with threaded comments, numbered pagination and page links for split posts.
 * WooCommerce templates: shop and product archives with filters, product search results, single product, cart, checkout with its own header and footer, order confirmation and coming soon.
-* Product catalog pattern with price, category, attribute, brand, rating and availability filters.
-* Styles for the cart, checkout, order confirmation, notices, variation chips, product gallery, reviews and the account pages, in every style variation.
-* Translation ready: a POT file and a complete Arabic translation (ar.po and ar.mo) in the languages folder. The product SKU label is translatable.
+* Styles for the cart, checkout, order confirmation, notices, option buttons, product gallery, reviews and the account pages, in every style variation.
+* Defaults that speak for no store: the front page opens with the site title and tagline, and store terms live in patterns with placeholder text.
+* The footer's copyright year is read on every page view, so it stays current after the footer is edited.
+* A complete Arabic translation (ar.po and ar.mo) and a POT file.
 
 == Copyright ==
 
@@ -99,7 +162,7 @@ License URI: https://openfontlicense.org/
 Source: https://fonts.google.com/specimen/Almarai
 Files: assets/fonts/almarai/ (Arabic and Latin subsets, weights 400 and 700)
 
-Product drawings (dallah, finjan, mabkhara, sadu)
+Product drawings (dallah, mabkhara, sadu)
 Copyright 2026 Sultan, created for Mizan Store
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -111,6 +174,6 @@ License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Screenshot
-Screenshot of the theme's front page with its own product drawings, Copyright 2026 Sultan, GPLv2 or later
+Screenshot of a demo store's front page, built with the theme's patterns and its own product drawings, Copyright 2026 Sultan, GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Files: screenshot.png

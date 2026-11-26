@@ -3,12 +3,16 @@
  * Title: Coming soon
  * Slug: mizan-store/hidden-coming-soon
  * Inserter: no
- * Description: The store's coming-soon page: the store name, an opening line, one sentence of promise, the social links and a product drawing. Shown by WooCommerce while the store is in coming-soon mode.
+ * Description: The store's coming-soon page: the store name, an opening line, the social links and a drawing. Social icons appear once you give them a link. Shown by WooCommerce while the store is in coming-soon mode.
  *
  * @package mizan-store
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 ?>
 <!-- wp:group {"align":"full","className":"mizan-coming-soon","style":{"dimensions":{"minHeight":"100vh"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
@@ -25,28 +29,28 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"fontSize":"display-large","style":{"typography":{"fontWeight":"800","lineHeight":"1.12"}}} -->
-<h1 class="wp-block-heading has-display-large-font-size" style="font-weight:800;line-height:1.12"><?php esc_html_e( 'We are opening our doors soon', 'mizan-store' ); ?></h1>
+<h1 class="wp-block-heading has-display-large-font-size" style="font-weight:800;line-height:1.12"><?php esc_html_e( 'We are opening soon', 'mizan-store' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"ink-2","fontSize":"large"} -->
-<p class="has-ink-2-color has-text-color has-large-font-size"><?php esc_html_e( 'Hospitality pieces made by craftspeople, with clear prices. Follow us to hear the day we open.', 'mizan-store' ); ?></p>
+<p class="has-ink-2-color has-text-color has-large-font-size"><?php esc_html_e( 'The store is being prepared. Please come back soon.', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:social-links {"iconColor":"ink","iconColorValue":"#18191C","className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
-<ul class="wp-block-social-links has-icon-color is-style-logos-only"><!-- wp:social-link {"url":"#","service":"instagram"} /-->
+<ul class="wp-block-social-links has-icon-color is-style-logos-only"><!-- wp:social-link {"service":"instagram"} /-->
 
-<!-- wp:social-link {"url":"#","service":"x"} /-->
+<!-- wp:social-link {"service":"x"} /-->
 
-<!-- wp:social-link {"url":"#","service":"snapchat"} /-->
+<!-- wp:social-link {"service":"snapchat"} /-->
 
-<!-- wp:social-link {"url":"#","service":"tiktok"} /--></ul>
+<!-- wp:social-link {"service":"tiktok"} /--></ul>
 <!-- /wp:social-links --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%"><!-- wp:group {"backgroundColor":"media","style":{"border":{"radius":"var:preset|border-radius|sm"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|60","right":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"320px"}} -->
 <div class="wp-block-group has-media-background-color has-background" style="border-radius:var(--wp--preset--border-radius--sm);padding-top:var(--wp--preset--spacing--60);padding-right:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60);padding-left:var(--wp--preset--spacing--60)"><!-- wp:image {"aspectRatio":"4/5","scale":"contain","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/mabkhara.svg' ) ); ?>" alt="<?php echo esc_attr__( 'A walnut incense burner with a copper lid', 'mizan-store' ); ?>" style="aspect-ratio:4/5;object-fit:contain"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/mabkhara.svg' ) ); ?>" alt="<?php echo esc_attr__( 'A drawing of an incense burner', 'mizan-store' ); ?>" style="aspect-ratio:4/5;object-fit:contain"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>

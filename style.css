@@ -3,13 +3,13 @@ Theme Name: Mizan Store
 Theme URI: https://bysltan.com/themes/mizan
 Author: Sultan
 Author URI: https://bysltan.com/themes
-Description: Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, shows prices, tax and shipping clearly, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce.
+Description: Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce.
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Version: 0.1.0
+Version: 1.0.0
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: mizan-store
 Tags: e-commerce, grid-layout, one-column, wide-blocks, block-patterns, block-styles, custom-colors, editor-style, featured-images, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing, threaded-comments, translation-ready
 */
@@ -90,9 +90,12 @@ a:where(:not(.wp-element-button)) {
 	outline: 2px solid transparent;
 }
 
+/* Chromium and WebKit clip the placeholder to its line box, which cut the
+   two dots under a final Arabic yeh ("في" read as "فى"). */
 ::placeholder {
 	color: var(--wp--preset--color--ink-3);
 	opacity: 1;
+	overflow: visible;
 }
 
 input[type="checkbox"],
@@ -117,10 +120,38 @@ input[type="radio"] {
    Header (parts/header.html → patterns/header.php)
    ========================================================================== */
 
-/* The product search takes the free space between logo and actions. */
+/* The product search takes the free space between logo and actions, and is
+   the first to give way when the row runs out of room. */
 .mizan-header__main > .mizan-header__search {
-	flex: 1 1 auto;
+	flex: 1 6 auto;
 	max-width: 620px;
+	min-width: 0;
+}
+
+/* A long store name wraps onto a second line instead of pushing the account
+   and the cart off the screen: the brand may shrink, the actions never do. */
+.mizan-header__brand {
+	flex: 0 1 auto;
+	min-width: 0;
+}
+
+.mizan-header__brand > .wp-block-navigation,
+.mizan-header__actions {
+	flex: none;
+}
+
+.mizan-header__brand .wp-block-site-title {
+	line-height: 1.25;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+/* On phones the row tightens, so a short name and its nuqta stay on one line
+   down to 320px. */
+@media (max-width: 480px) {
+	.mizan-header .mizan-header__main {
+		gap: 12px;
+	}
 }
 
 /* On phones the search gets its own row, shaped as a pill. */
@@ -200,7 +231,7 @@ input[type="radio"] {
 }
 
 /* ==========================================================================
-   Section head (mizan_section_head_markup): "Line" heading + "View all"
+   Section head (mizan_store_section_head_markup): "Line" heading + "View all"
    ========================================================================== */
 
 .mizan-section-head > .wp-block-heading {
@@ -241,7 +272,7 @@ input[type="radio"] {
 }
 
 /* ==========================================================================
-   Product card (mizan_product_card_markup)
+   Product card (mizan_store_product_card_markup)
    ========================================================================== */
 
 .mizan-card__media {
@@ -311,6 +342,25 @@ input[type="radio"] {
 	padding-block: 12px;
 }
 
+/* A discount badge is shown only beside the price it came down from. A
+   variable product lists a price range with no earlier price, so its badge
+   would announce a saving the shopper cannot check. */
+.wc-block-product:not(:has(.mizan-card__price del)) .mizan-card__media .wc-block-components-product-sale-badge {
+	display: none;
+}
+
+/* The note the store owner sets after prices in WooCommerce (for example
+   "incl. VAT"): a quiet line of its own under the price, in the reading face,
+   not part of the number. */
+.woocommerce-price-suffix {
+	color: var(--wp--preset--color--ink-2);
+	display: block;
+	font-family: var(--wp--preset--font-family--almarai);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 400;
+	margin-block-start: 2px;
+}
+
 /* ==========================================================================
    Category grid (patterns/category-grid.php)
    The main categories as tiles; subcategories stay on the category pages.
@@ -330,7 +380,7 @@ input[type="radio"] {
 }
 
 /* The doubled class outranks WooCommerce's 50px thumbnail with physical margins. */
-.mizan-category-grid.wc-block-product-categories .wc-block-product-categories-list-item {
+.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -352,7 +402,7 @@ input[type="radio"] {
 	text-decoration: underline;
 }
 
-.mizan-category-grid.wc-block-product-categories .wc-block-product-categories-list-item__image {
+.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item__image {
 	aspect-ratio: 1;
 	background-color: var(--wp--preset--color--media);
 	border: 0;
@@ -379,19 +429,30 @@ input[type="radio"] {
    Mobile tab bar (patterns/mobile-tab-bar.php)
    Fixed to the bottom on phones and tablets; hidden on desktop by
    block visibility. The page gets room underneath so nothing hides.
+
+   --site-bottom-bar-height says how much of the bottom edge the bar takes,
+   home indicator included: 69px is a 56px tab with 6px of padding above and
+   below, and the 1px rule. Anything else fixed to the bottom of the screen
+   (a sticky add-to-cart bar, a cookie notice) can sit above the tab bar by
+   reading it: inset-block-end: var(--site-bottom-bar-height, 0px).
    ========================================================================== */
 
 .mizan-tabbar {
 	inset-block-end: 0;
 	inset-inline: 0;
-	padding-block-end: env(safe-area-inset-bottom);
+	padding-block-end: env(safe-area-inset-bottom, 0px);
 	position: fixed;
 	z-index: 50;
 }
 
 @media (max-width: 782px) {
+	:root:has(.mizan-tabbar) {
+		--site-bottom-bar-height: calc(69px + env(safe-area-inset-bottom, 0px));
+		scroll-padding-block-end: var(--site-bottom-bar-height);
+	}
+
 	body:has(.mizan-tabbar) {
-		padding-block-end: 64px;
+		padding-block-end: var(--site-bottom-bar-height);
 	}
 }
 
@@ -400,16 +461,34 @@ input[type="radio"] {
 	width: 100%;
 }
 
+/* Five tabs share the width of the screen equally, down to 320px: no gap
+   between them, and each may be narrower than its 56px height. */
+.mizan-tabbar__nav .wp-block-navigation__container {
+	gap: 0;
+}
+
+.mizan-tab {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
 .mizan-tab .wp-block-navigation-item__content {
 	align-items: center;
+	box-sizing: border-box;
 	display: flex;
 	flex-direction: column;
 	font-size: 11.5px;
 	gap: 2px;
 	justify-content: center;
-	min-height: 56px;
-	min-width: 56px;
-	padding: 6px 4px;
+	min-height: 68px;
+	padding: 6px 2px;
+	text-align: center;
+	width: 100%;
+}
+
+.mizan-tab .wp-block-navigation-item__label {
+	max-width: 100%;
+	overflow-wrap: anywhere;
 }
 
 .mizan-tab .wp-block-navigation-item__content:hover {
@@ -548,6 +627,19 @@ body {
    ========================================================================== */
 
 /* Login and register side by side, login first: at the start of the line. */
+/* Browsers slant <address>. Arabic has no italic, and a slanted Arabic
+   address is only harder to read, so addresses stay upright everywhere. */
+address {
+	font-style: normal;
+}
+
+/* WooCommerce makes the account title and the account itself 1000px wide,
+   but the page's content column is narrower, so the account stopped short of
+   its own title. The content column takes the same width here. */
+.woocommerce-account main > .wp-block-post-content {
+	max-width: 1000px;
+}
+
 .woocommerce-account .woocommerce .u-columns.col2-set {
 	display: grid;
 	gap: var(--wp--preset--spacing--60);
@@ -582,6 +674,12 @@ body {
 
 .woocommerce-account .woocommerce form .form-row .required {
 	color: var(--wp--preset--color--error);
+}
+
+/* Show or hide the password: a 24px target (WooCommerce draws it 22px). */
+.woocommerce form .show-password-input {
+	min-height: 24px;
+	min-width: 24px;
 }
 
 .woocommerce-account .woocommerce .woocommerce-form-login__rememberme {
@@ -686,6 +784,102 @@ body {
 	margin-inline-end: auto !important;
 	margin-inline-start: 0 !important;
 	max-width: 560px;
+}
+
+/* ==========================================================================
+   Content the theme did not shape
+   ========================================================================== */
+
+/* Posts written before the block editor, comments, and anything a block does
+   not wrap. Whatever they hold, the page stays as wide as the screen: a
+   caption with a width in pixels, an image without a WordPress class, a bare
+   embed, and preformatted text, which wraps here as it does in the
+   Preformatted and Code blocks. */
+:where(.wp-block-post-content, .wp-block-comment-content, .wp-block-post-excerpt) :where(img, iframe, embed, object, video) {
+	max-width: 100%;
+}
+
+/* WordPress gives every child of the post content the content width as its
+   max-width; a caption needs the narrower of that and the screen. */
+.wp-block-post-content .wp-caption,
+.wp-block-comment-content .wp-caption {
+	max-width: min(100%, var(--wp--style--global--content-size));
+}
+
+/* A floated caption also carries WordPress's 2em margin beside the text. */
+.wp-block-post-content .wp-caption:is(.alignleft, .alignright) {
+	max-width: calc(100% - 2em);
+}
+
+/* An image aligned inside a paragraph by the classic editor: WordPress floats
+   only the direct children of the post content. "Left" and "right" are the
+   sides the author chose, so these stay physical in both directions. */
+:where(.wp-block-post-content, .wp-block-comment-content) :where(p, li, dd) :where(img.alignleft) {
+	float: left;
+	margin: 0.25em 1.5em 1em 0;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(p, li, dd) :where(img.alignright) {
+	float: right;
+	margin: 0.25em 0 1em 1.5em;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(p, li, dd) :where(img.aligncenter) {
+	display: block;
+	margin-inline: auto;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content, .wp-block-post-excerpt) :where(.wp-caption img, img) {
+	height: auto;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(pre) {
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+/* Code reads from left to right whatever the language of the page, so its
+   punctuation stays where it was typed. In preformatted text each line takes
+   its own direction: Arabic verse from the right, code from the left. */
+:where(code, kbd, samp) {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+:where(pre) {
+	text-align: start;
+	unicode-bidi: plaintext;
+}
+
+:where(pre) :where(code, kbd, samp) {
+	direction: inherit;
+	unicode-bidi: normal;
+}
+
+/* A quotation and a definition list typed as plain HTML, shaped like the
+   Quote block and readable as term and meaning. */
+:where(.wp-block-post-content, .wp-block-comment-content) blockquote:where(:not([class])) {
+	border-inline-start: 2px solid var(--wp--preset--color--ink);
+	margin-inline: 0;
+	padding-inline-start: var(--wp--preset--spacing--40);
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(dt) {
+	font-weight: 700;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) :where(dd) {
+	margin-block: 0 1em;
+	margin-inline: 1.5em 0;
+}
+
+/* A word longer than the line (a long address, a name without spaces) breaks
+   instead of pushing the page sideways. */
+.wp-block-post-title,
+.wp-block-post-content,
+.wp-block-comment-content,
+.wp-block-post-excerpt {
+	overflow-wrap: break-word;
 }
 
 /* ==========================================================================
