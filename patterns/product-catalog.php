@@ -5,6 +5,7 @@
  * Categories: mizan-store, woo-commerce
  * Keywords: shop, catalog, products, filters, sorting, grid
  * Block Types: woocommerce/product-collection
+ * Post Types: wp_template
  * Description: The shop grid with a filter column (price, category, an attribute, brand, rating and availability), the result count and sorting above the products, and pagination. On phones the filters open in a panel.
  * Viewport width: 1440
  *
@@ -12,6 +13,10 @@
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /*
  * The attribute filter shows one product attribute: Color when the store has

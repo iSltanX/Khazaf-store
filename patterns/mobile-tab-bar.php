@@ -12,6 +12,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_tab = static function ( $slug, $label, $url ) {
 	return '<!-- wp:navigation-link ' . mizan_block_attrs(
 		array(

@@ -12,6 +12,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_brand_taxonomy = taxonomy_exists( 'product_brand' ) ? 'product_brand' : ( taxonomy_exists( 'product_cat' ) ? 'product_cat' : 'category' );
 $mizan_brand_query    = array(
 	'termQuery' => array(

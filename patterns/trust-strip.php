@@ -4,7 +4,7 @@
  * Slug: mizan-store/trust-strip
  * Categories: mizan-store, featured
  * Keywords: trust, shipping, returns, payment, support
- * Description: Four short promises with line icons: delivery, returns, payment and support.
+ * Description: Four short lines with line icons: delivery, returns, payment and support. Replace each line with your store's own terms.
  * Viewport width: 1440
  *
  * @package mizan-store
@@ -12,26 +12,30 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_trust_items = array(
 	array(
 		'icon'  => 'M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3.2v2.8h-7M6.5 18.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM17 18.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Z',
-		'title' => __( 'Delivery in 1–3 days', 'mizan-store' ),
-		'text'  => __( 'To major cities, 3–5 days elsewhere. Free over 300.', 'mizan-store' ),
+		'title' => __( 'Delivery', 'mizan-store' ),
+		'text'  => __( 'Say when orders arrive and what shipping costs.', 'mizan-store' ),
 	),
 	array(
 		'icon'  => 'M4 9h11a5 5 0 0 1 0 10H8M4 9l4-4M4 9l4 4',
-		'title' => __( 'Free returns within 14 days', 'mizan-store' ),
-		'text'  => __( 'We collect from your door and refund the same payment method.', 'mizan-store' ),
+		'title' => __( 'Returns', 'mizan-store' ),
+		'text'  => __( 'Say how long shoppers have to return an item, and how.', 'mizan-store' ),
 	),
 	array(
 		'icon'  => 'M3 6h18v12H3zM3 10h18M7 15h3',
-		'title' => __( 'Pay the way you prefer', 'mizan-store' ),
-		'text'  => __( 'Cards, Apple Pay, instalments or cash on delivery.', 'mizan-store' ),
+		'title' => __( 'Payment', 'mizan-store' ),
+		'text'  => __( 'List the payment methods your store accepts.', 'mizan-store' ),
 	),
 	array(
 		'icon'  => 'M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4A8 8 0 1 1 20 12Z',
-		'title' => __( 'We reply 9 am – 11 pm', 'mizan-store' ),
-		'text'  => __( 'Message us on WhatsApp: +966 50 000 0000', 'mizan-store' ),
+		'title' => __( 'Support', 'mizan-store' ),
+		'text'  => __( 'Say when and how shoppers can reach you.', 'mizan-store' ),
 	),
 );
 ?>

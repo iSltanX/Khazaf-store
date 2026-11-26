@@ -12,6 +12,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_spotlight = array(
 	'queryId'              => 104,
 	'query'                => array(

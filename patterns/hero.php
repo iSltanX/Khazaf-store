@@ -12,6 +12,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Hero', 'block name', 'mizan-store' ); ?>"},"align":"full","className":"mizan-hero","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull mizan-hero" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|60","left":"var:preset|spacing|70"}}}} -->
@@ -25,7 +29,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"ink-2","fontSize":"large"} -->
-<p class="has-ink-2-color has-text-color has-large-font-size"><?php esc_html_e( 'Hospitality and home pieces made by local craftspeople, priced clearly with tax included and delivered in 1–3 days.', 'mizan-store' ); ?></p>
+<p class="has-ink-2-color has-text-color has-large-font-size"><?php esc_html_e( 'Hospitality and home pieces made by local craftspeople.', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|20","margin":{"top":"var:preset|spacing|20"}}}} -->
@@ -36,11 +40,7 @@
 <!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( mizan_shop_url() ); ?>"><?php esc_html_e( 'See what is new', 'mizan-store' ); ?></a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons -->
-
-<!-- wp:paragraph {"textColor":"ink-3","fontSize":"small"} -->
-<p class="has-ink-3-color has-text-color has-small-font-size"><?php esc_html_e( 'Free returns within 14 days · Prices include VAT', 'mizan-store' ); ?></p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"48%"} -->

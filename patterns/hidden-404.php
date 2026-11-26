@@ -10,6 +10,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_search = mizan_block_attrs(
 	array(
 		'label'          => __( 'Search the store', 'mizan-store' ),

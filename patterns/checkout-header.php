@@ -13,6 +13,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_cart_url = function_exists( 'wc_get_cart_url' ) ? wc_get_cart_url() : home_url( '/' );
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Checkout header', 'block name', 'mizan-store' ); ?>"},"className":"mizan-checkout-header","backgroundColor":"paper","style":{"border":{"bottom":{"color":"var:preset|color|line","width":"1px"}}},"layout":{"type":"constrained"}} -->

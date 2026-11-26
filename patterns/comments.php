@@ -12,6 +12,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 ?>
 <!-- wp:comments {"className":"mizan-comments","style":{"spacing":{"margin":{"top":"var:preset|spacing|70"}}}} -->
 <div class="wp-block-comments mizan-comments" style="margin-top:var(--wp--preset--spacing--70)"><!-- wp:comments-title {"showPostTitle":false,"level":2,"className":"is-style-mizan-line","fontSize":"xx-large"} /-->

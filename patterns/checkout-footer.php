@@ -11,6 +11,10 @@
  * @license GPL-2.0-or-later
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $mizan_policy_links = array();
 foreach ( array( get_option( 'woocommerce_refund_returns_page_id' ), get_option( 'woocommerce_terms_page_id' ), get_option( 'wp_page_for_privacy_policy' ) ) as $mizan_page_id ) {
 	$mizan_page_id = (int) $mizan_page_id;
@@ -30,14 +34,6 @@ foreach ( array( get_option( 'woocommerce_refund_returns_page_id' ), get_option(
 <div class="wp-block-group alignwide" style="padding-top:22px;padding-bottom:30px"><!-- wp:group {"textColor":"ink-3","style":{"spacing":{"blockGap":"8px 22px"}},"fontSize":"x-small","layout":{"type":"flex","flexWrap":"wrap"}} -->
 <div class="wp-block-group has-ink-3-color has-text-color has-x-small-font-size"><!-- wp:paragraph -->
 <p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo( 'name' ) ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Commercial registration 1010000000', 'mizan-store' ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'VAT number 300000000000003', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <?php if ( $mizan_policy_links ) : ?>

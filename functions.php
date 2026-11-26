@@ -117,7 +117,6 @@ if ( ! function_exists( 'mizan_enqueue_block_styles' ) ) :
 			'woocommerce/checkout'                            => 'woocommerce/cart',
 			'woocommerce/customer-account'                    => 'woocommerce/customer-account',
 			'woocommerce/mini-cart'                           => 'woocommerce/mini-cart',
-			'woocommerce/mini-cart-contents'                  => 'woocommerce/mini-cart-contents',
 			'woocommerce/order-confirmation-billing-address'  => 'woocommerce/order-confirmation',
 			'woocommerce/order-confirmation-shipping-address' => 'woocommerce/order-confirmation',
 			'woocommerce/order-confirmation-status'           => 'woocommerce/order-confirmation',

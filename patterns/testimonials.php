@@ -4,7 +4,7 @@
  * Slug: mizan-store/testimonials
  * Categories: mizan-store, testimonials
  * Keywords: reviews, testimonials, quotes, customers
- * Description: Three short customer quotes with a rating, a name and a city. Replace them with your own customers' words.
+ * Description: Three places for customer quotes, each with a name and a city. The pattern ships with no quotes: write your own customers' words.
  * Viewport width: 1440
  *
  * @package mizan-store
@@ -12,22 +12,18 @@
  * @license GPL-2.0-or-later
  */
 
-$mizan_quotes = array(
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+$mizan_quotes = array_fill(
+	0,
+	3,
 	array(
-		'text' => __( 'The engraving is finer than in the photos, and the handle stays cool. It is the first thing our guests notice.', 'mizan-store' ),
-		'name' => __( 'Noura', 'mizan-store' ),
-		'city' => __( 'Riyadh', 'mizan-store' ),
-	),
-	array(
-		'text' => __( 'A light roast, just as I like it, and the roast date really is printed on the bag.', 'mizan-store' ),
-		'name' => __( 'Fahad', 'mizan-store' ),
-		'city' => __( 'Dammam', 'mizan-store' ),
-	),
-	array(
-		'text' => __( 'Packed with care and delivered in two days. The tray holds the dallah and six cups exactly.', 'mizan-store' ),
-		'name' => __( 'Reem', 'mizan-store' ),
-		'city' => __( 'Jeddah', 'mizan-store' ),
-	),
+		'text' => __( 'Write here what a customer told you, in their own words.', 'mizan-store' ),
+		'name' => __( 'Customer name', 'mizan-store' ),
+		'city' => __( 'City', 'mizan-store' ),
+	)
 );
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Testimonials', 'block name', 'mizan-store' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
@@ -40,11 +36,7 @@ echo mizan_section_head_markup( __( 'In our customers’ words', 'mizan-store' )
 <div class="wp-block-columns alignwide">
 <?php foreach ( $mizan_quotes as $mizan_quote ) : ?>
 <!-- wp:column {"style":{"border":{"top":{"color":"var:preset|color|line-2","width":"1px"}},"spacing":{"padding":{"top":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|30"}}} -->
-<div class="wp-block-column" style="border-top-color:var(--wp--preset--color--line-2);border-top-width:1px;padding-top:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"className":"mizan-stars"} -->
-<p class="mizan-stars"><span class="screen-reader-text"><?php esc_html_e( 'Rated 5 out of 5', 'mizan-store' ); ?></span><span aria-hidden="true">★★★★★</span></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"fontSize":"large"} -->
+<div class="wp-block-column" style="border-top-color:var(--wp--preset--color--line-2);border-top-width:1px;padding-top:var(--wp--preset--spacing--40)"><!-- wp:paragraph {"fontSize":"large"} -->
 <p class="has-large-font-size">
 <?php
 /* translators: %s: A customer's quote. The quotation marks follow the language, e.g. «%s» in Arabic. */

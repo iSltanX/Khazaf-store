@@ -5,7 +5,7 @@
  * Categories: header
  * Block Types: core/template-part/header
  * Keywords: header, menu, search, cart
- * Description: Announcement bar, logo, product search, account and cart, with the store sections below.
+ * Description: Logo, product search, account and cart, with the store sections below.
  * Viewport width: 1440
  *
  * @package mizan-store
@@ -13,9 +13,11 @@
  * @license GPL-2.0-or-later
  */
 
-?>
-<!-- wp:pattern {"slug":"mizan-store/announcement-bar"} /-->
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
+?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Header', 'block name', 'mizan-store' ); ?>"},"className":"mizan-header","backgroundColor":"paper","style":{"border":{"bottom":{"color":"var:preset|color|line","width":"1px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group mizan-header has-paper-background-color has-background" style="border-bottom-color:var(--wp--preset--color--line);border-bottom-width:1px"><!-- wp:group {"align":"wide","className":"mizan-header__main","style":{"dimensions":{"minHeight":"84px"},"spacing":{"blockGap":"var:preset|spacing|40","padding":{"top":"18px","bottom":"18px"}},"@tablet":{"dimensions":{"minHeight":"56px"},"spacing":{"padding":{"top":"6px","bottom":"6px"}}},"@mobile":{"dimensions":{"minHeight":"56px"},"spacing":{"padding":{"top":"6px","bottom":"6px"}}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group alignwide mizan-header__main" style="min-height:84px;padding-top:18px;padding-bottom:18px"><!-- wp:group {"className":"mizan-header__brand","style":{"spacing":{"blockGap":"var:preset|spacing|10"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->

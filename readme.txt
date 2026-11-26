@@ -99,7 +99,7 @@ License URI: https://openfontlicense.org/
 Source: https://fonts.google.com/specimen/Almarai
 Files: assets/fonts/almarai/ (Arabic and Latin subsets, weights 400 and 700)
 
-Product drawings (dallah, finjan, mabkhara, sadu)
+Product drawings (dallah, mabkhara, sadu)
 Copyright 2026 Sultan, created for Mizan Store
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html

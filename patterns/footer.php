@@ -5,7 +5,7 @@
  * Categories: footer
  * Block Types: core/template-part/footer
  * Keywords: footer, links, categories, policies
- * Description: The trust strip, the store name and tagline, shop categories, help and policy links, and the legal line.
+ * Description: The store name and tagline, social links, shop categories, help and policy links, and the legal line. Social icons appear on the site once you give them a link.
  * Viewport width: 1440
  *
  * Links come from the site's own pages, so the footer works in any store
@@ -15,6 +15,10 @@
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 $mizan_link = static function ( $label, $url ) {
 	return '<!-- wp:navigation-link ' . wp_json_encode(
@@ -75,9 +79,7 @@ if ( ! is_wp_error( $mizan_shop_terms ) ) {
 }
 ?>
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Footer', 'block name', 'mizan-store' ); ?>"},"className":"mizan-footer","backgroundColor":"paper","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group mizan-footer has-paper-background-color has-background"><!-- wp:pattern {"slug":"mizan-store/trust-strip"} /-->
-
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"56px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group mizan-footer has-paper-background-color has-background"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"56px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:56px"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"34%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column" style="flex-basis:34%"><!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"28px"}}} /-->
@@ -85,13 +87,13 @@ if ( ! is_wp_error( $mizan_shop_terms ) ) {
 <!-- wp:site-tagline {"textColor":"ink-2","fontSize":"small"} /-->
 
 <!-- wp:social-links {"className":"is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|20"}}}} -->
-<ul class="wp-block-social-links is-style-logos-only"><!-- wp:social-link {"url":"https://www.instagram.com/","service":"instagram"} /-->
+<ul class="wp-block-social-links is-style-logos-only"><!-- wp:social-link {"service":"instagram"} /-->
 
-<!-- wp:social-link {"url":"https://x.com/","service":"x"} /-->
+<!-- wp:social-link {"service":"x"} /-->
 
-<!-- wp:social-link {"url":"https://www.snapchat.com/","service":"snapchat"} /-->
+<!-- wp:social-link {"service":"snapchat"} /-->
 
-<!-- wp:social-link {"url":"https://www.tiktok.com/","service":"tiktok"} /--></ul>
+<!-- wp:social-link {"service":"tiktok"} /--></ul>
 <!-- /wp:social-links --></div>
 <!-- /wp:column -->
 
@@ -138,14 +140,6 @@ if ( ! is_wp_error( $mizan_shop_terms ) ) {
 <div class="wp-block-group alignwide" style="padding-top:22px;padding-bottom:30px"><!-- wp:group {"textColor":"ink-3","style":{"spacing":{"blockGap":"8px 22px"}},"fontSize":"x-small","layout":{"type":"flex","flexWrap":"wrap"}} -->
 <div class="wp-block-group has-ink-3-color has-text-color has-x-small-font-size"><!-- wp:paragraph -->
 <p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo( 'name' ) ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Commercial registration 1010000000', 'mizan-store' ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'VAT number 300000000000003', 'mizan-store' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

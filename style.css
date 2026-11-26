@@ -9,7 +9,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 Version: 0.1.0
 License: GNU General Public License v2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: mizan-store
 Tags: e-commerce, grid-layout, one-column, wide-blocks, block-patterns, block-styles, custom-colors, editor-style, featured-images, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing, threaded-comments, translation-ready
 */
@@ -90,9 +90,12 @@ a:where(:not(.wp-element-button)) {
 	outline: 2px solid transparent;
 }
 
+/* Chromium and WebKit clip the placeholder to its line box, which cut the
+   two dots under a final Arabic yeh ("في" read as "فى"). */
 ::placeholder {
 	color: var(--wp--preset--color--ink-3);
 	opacity: 1;
+	overflow: visible;
 }
 
 input[type="checkbox"],
