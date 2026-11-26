@@ -81,6 +81,23 @@
 	}
 }
 
+/* Below 520px WooCommerce gives the product column a fixed 132px, so on a
+   320px screen (the width for reflow at 400% zoom) the row was wider than the
+   page. Let that column shrink: the name wraps, and the quantity stepper,
+   which spans the next column too, keeps its 44px buttons. */
+@container (max-width: 519px) {
+	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row {
+		grid-template-columns: 60px minmax(0, 132px);
+	}
+
+	/* The stepper and the remove button sat on one line that could not
+	   wrap (166px); where there is no room the remove button goes below. */
+	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-item__quantity {
+		flex-wrap: wrap;
+		row-gap: 8px;
+	}
+}
+
 /* ==========================================================================
    Items
    ========================================================================== */
