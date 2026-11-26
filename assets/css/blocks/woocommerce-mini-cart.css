@@ -31,7 +31,7 @@
 	color: var(--wp--preset--color--ink);
 }
 
-.wc-block-mini-cart__title {
+.wp-block-woocommerce-mini-cart-title-block {
 	border-block-end: 1px solid var(--wp--preset--color--line);
 	font-family: var(--wp--preset--font-family--cairo);
 	font-size: 18px;
@@ -46,7 +46,7 @@
 }
 
 /* Product thumbnails sit on the media ground, like the product cards. */
-.wc-block-mini-cart__items .wc-block-cart-item__image img {
+.wp-block-woocommerce-mini-cart-items-block .wc-block-cart-item__image img {
 	aspect-ratio: 4 / 5;
 	background-color: var(--wp--preset--color--media);
 	border-radius: var(--wp--preset--border-radius--sm);
@@ -54,11 +54,11 @@
 }
 
 /* The short description repeats the product page; the drawer keeps the options only. */
-.wc-block-mini-cart__items .wc-block-components-product-metadata__description {
+.wp-block-woocommerce-mini-cart-items-block .wc-block-components-product-metadata__description {
 	display: none;
 }
 
-.wc-block-mini-cart__footer {
+.wp-block-woocommerce-mini-cart-footer-block {
 	background-color: var(--wp--preset--color--surface);
 	border-block-start: 1px solid var(--wp--preset--color--line);
 }

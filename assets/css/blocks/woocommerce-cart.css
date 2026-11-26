@@ -5,7 +5,7 @@
  * (.wc-block-components-*) and to block wrappers. A few rules have to reach
  * the blocks' own classes (.wc-block-cart-*, .wc-block-checkout-*), which
  * WooCommerce may rename: each one says why it is needed. They were checked
- * against WooCommerce 11.3; tools/check-cart-layout.mjs repeats that check.
+ * against WooCommerce 11.3.1; tools/check-woocommerce.mjs repeats that check.
  * Both blocks are CSS containers, so the layout changes with @container, not
  * .is-large.
  */
@@ -25,7 +25,7 @@
 }
 
 /* Section titles of the summary and the checkout steps speak in Cairo. */
-.wc-block-cart__totals-title,
+.wp-block-woocommerce-cart-order-summary-heading-block,
 .wc-block-components-checkout-step__title,
 .wc-block-components-checkout-order-summary__title-text,
 .wc-block-components-title {
@@ -89,13 +89,13 @@
    page. Let that column shrink: the name wraps, and the quantity stepper,
    which spans the next column too, keeps its 44px buttons. */
 @container (max-width: 519px) {
-	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-items__row {
+	body .wp-block-woocommerce-filled-cart-block table.wc-block-cart-items .wc-block-cart-items__row {
 		grid-template-columns: 60px minmax(0, 132px);
 	}
 
 	/* The stepper and the remove button sat on one line that could not
 	   wrap (166px); where there is no room the remove button goes below. */
-	body .wc-block-cart table.wc-block-cart-items .wc-block-cart-item__quantity {
+	body .wp-block-woocommerce-filled-cart-block table.wc-block-cart-items .wc-block-cart-item__quantity {
 		flex-wrap: wrap;
 		row-gap: 8px;
 	}
@@ -220,7 +220,6 @@ a.wc-block-components-product-name:hover {
 }
 
 .wc-block-components-text-input.has-error input,
-.wc-block-components-combobox .has-error input,
 .wc-blocks-components-select.has-error .wc-blocks-components-select__select {
 	border-color: var(--wp--preset--color--error);
 	box-shadow: inset 0 0 0 1px var(--wp--preset--color--error);

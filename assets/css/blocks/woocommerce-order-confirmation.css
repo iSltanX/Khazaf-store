@@ -4,11 +4,11 @@
  * Loaded for each order-confirmation block that carries these styles.
  */
 
-.wc-block-order-confirmation-status {
+.wp-block-woocommerce-order-confirmation-status {
 	margin-block-end: var(--wp--preset--spacing--40);
 }
 
-.wc-block-order-confirmation-status > :is(h1, h2, p) {
+.wp-block-woocommerce-order-confirmation-status > :is(h1, h2, p) {
 	margin-block: 0 var(--wp--preset--spacing--20);
 }
 
@@ -30,12 +30,12 @@
 }
 
 /* Totals: rows on hairlines, no boxed cells. */
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table {
 	border: 0;
 	border-collapse: collapse;
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(th, td) {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(th, td) {
 	border: 0;
 	border-block-end: 1px solid var(--wp--preset--color--line);
 	padding-block: 14px;
@@ -43,32 +43,32 @@
 	text-align: start;
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th {
 	border-block-end-color: var(--wp--preset--color--ink);
 	font-family: var(--wp--preset--font-family--cairo);
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th:last-child {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table thead th:last-child {
 	text-align: end;
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(td, tfoot th):last-child {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table :is(td, tfoot th):last-child {
 	font-family: var(--wp--preset--font-family--cairo);
 	font-weight: 700;
 	text-align: end;
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table tfoot tr:last-child :is(th, td) {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table tfoot tr:last-child :is(th, td) {
 	border-block-end: 0;
 	font-size: var(--wp--preset--font-size--large);
 }
 
-.wc-block-order-confirmation-totals table.wc-block-order-confirmation-totals__table a {
+.wp-block-woocommerce-order-confirmation-totals table.wc-block-order-confirmation-totals__table a {
 	color: var(--wp--preset--color--ink);
 }
 
 /* Shipping and billing addresses as Panels. */
-.wc-block-order-confirmation-address-wrapper :is(.wc-block-order-confirmation-shipping-address, .wc-block-order-confirmation-billing-address) {
+.wc-block-order-confirmation-address-wrapper :is(.wp-block-woocommerce-order-confirmation-shipping-address, .wp-block-woocommerce-order-confirmation-billing-address) {
 	background-color: var(--wp--preset--color--surface);
 	border: 1px solid var(--wp--preset--color--line);
 	border-radius: var(--wp--preset--border-radius--lg);

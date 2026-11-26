@@ -3,13 +3,13 @@
  * ground with the image radius, the active thumbnail outlined in ink.
  */
 
-.wc-block-product-gallery .wc-block-product-gallery-large-image,
+.wp-block-woocommerce-product-gallery .wp-block-woocommerce-product-gallery-large-image,
 .wc-block-product-gallery-thumbnails img {
 	background-color: var(--wp--preset--color--media);
 	border-radius: var(--wp--preset--border-radius--sm);
 }
 
-.wc-block-product-gallery .wc-block-product-gallery-large-image {
+.wp-block-woocommerce-product-gallery .wp-block-woocommerce-product-gallery-large-image {
 	overflow: hidden;
 }
 
@@ -24,7 +24,7 @@
 }
 
 /* Previous / next: round surface buttons with a 44px target. */
-.wc-block-product-gallery .wc-block-next-previous-buttons__button {
+.wp-block-woocommerce-product-gallery .wc-block-next-previous-buttons__button {
 	background-color: var(--wp--preset--color--surface);
 	border: 1px solid var(--wp--preset--color--line);
 	border-radius: var(--wp--preset--border-radius--pill);

@@ -377,7 +377,7 @@ input[type="radio"] {
 }
 
 /* The doubled class outranks WooCommerce's 50px thumbnail with physical margins. */
-.mizan-category-grid.wc-block-product-categories .wc-block-product-categories-list-item {
+.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -399,7 +399,7 @@ input[type="radio"] {
 	text-decoration: underline;
 }
 
-.mizan-category-grid.wc-block-product-categories .wc-block-product-categories-list-item__image {
+.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item__image {
 	aspect-ratio: 1;
 	background-color: var(--wp--preset--color--media);
 	border: 0;
@@ -426,19 +426,30 @@ input[type="radio"] {
    Mobile tab bar (patterns/mobile-tab-bar.php)
    Fixed to the bottom on phones and tablets; hidden on desktop by
    block visibility. The page gets room underneath so nothing hides.
+
+   --site-bottom-bar-height says how much of the bottom edge the bar takes,
+   home indicator included: 69px is a 56px tab with 6px of padding above and
+   below, and the 1px rule. Anything else fixed to the bottom of the screen
+   (a sticky add-to-cart bar, a cookie notice) can sit above the tab bar by
+   reading it: inset-block-end: var(--site-bottom-bar-height, 0px).
    ========================================================================== */
 
 .mizan-tabbar {
 	inset-block-end: 0;
 	inset-inline: 0;
-	padding-block-end: env(safe-area-inset-bottom);
+	padding-block-end: env(safe-area-inset-bottom, 0px);
 	position: fixed;
 	z-index: 50;
 }
 
 @media (max-width: 782px) {
+	:root:has(.mizan-tabbar) {
+		--site-bottom-bar-height: calc(69px + env(safe-area-inset-bottom, 0px));
+		scroll-padding-block-end: var(--site-bottom-bar-height);
+	}
+
 	body:has(.mizan-tabbar) {
-		padding-block-end: 64px;
+		padding-block-end: var(--site-bottom-bar-height);
 	}
 }
 
@@ -447,16 +458,34 @@ input[type="radio"] {
 	width: 100%;
 }
 
+/* Five tabs share the width of the screen equally, down to 320px: no gap
+   between them, and each may be narrower than its 56px height. */
+.mizan-tabbar__nav .wp-block-navigation__container {
+	gap: 0;
+}
+
+.mizan-tab {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
 .mizan-tab .wp-block-navigation-item__content {
 	align-items: center;
+	box-sizing: border-box;
 	display: flex;
 	flex-direction: column;
 	font-size: 11.5px;
 	gap: 2px;
 	justify-content: center;
-	min-height: 56px;
-	min-width: 56px;
-	padding: 6px 4px;
+	min-height: 68px;
+	padding: 6px 2px;
+	text-align: center;
+	width: 100%;
+}
+
+.mizan-tab .wp-block-navigation-item__label {
+	max-width: 100%;
+	overflow-wrap: anywhere;
 }
 
 .mizan-tab .wp-block-navigation-item__content:hover {
