@@ -1,157 +1,282 @@
-<p align="center">
-  <img src=".github/screenshot.png" width="720" alt="الصفحة الرئيسية لمتجر تجريبي بقالب ميزان">
-</p>
+<div dir="rtl">
 
 <h1 align="center">ميزان · Mizan Store</h1>
 
 <p align="center">
-  قالب كتل مجاني لمتاجر WooCommerce، صُمّم بالعربية أولًا:<br>
-  شروط الشحن ظاهرة، والضريبة قبل الدفع، والتركيز ظاهر في كل خطوة.
+  قالب كتلي مجاني لمتاجر WooCommerce، كُتب للعربية أولًا.<br>
+  يعرض ما يقوله متجرك كما هو: سعر واضح، وخصم بسعره السابق، وبلا تتبّع.
 </p>
 
 <p align="center">
   <a href="https://bysltan.com/themes/mizan">صفحة القالب</a> ·
+  <a href="#english">English</a> ·
   <a href="LICENSE">الرخصة: GPLv2 أو أحدث</a> ·
-  الإصدار 0.1.0
+  الإصدار 1.0.0
 </p>
 
-> [!NOTE]
-> هذا مستودع خاص. وهذا الملف ومجلدا `.github/` و`tools/` لا تدخل حزمة القالب، فهي مستبعدة بـ`export-ignore` في `.gitattributes`.
+<p align="center">
+  <img src=".github/screenshot.png" width="720" alt="الصفحة الرئيسية لمتجر العرض «مجلس» بقالب ميزان">
+</p>
 
-## المزايا
+<p align="center"><sub>متجر العرض «مجلس». نصوصه ومنتجاته من موقع العرض، لا من القالب.</sub></p>
 
-- **قالب كتل كامل:** كل قالب وجزء ونمط يُحرَّر من محرر الموقع، ولا صفحة إعدادات.
-- **قوالب WooCommerce:** المتجر، والبحث، والمنتج، والسلة، والدفع برأسه وتذييله، وتأكيد الطلب، و«قريبًا».
-- **أنماط جاهزة:** 23 نمطًا تظهر في المُدرِج، وتسعة أنماط مخفية تبني بها القوالب صفحاتها.
-- **ثلاث نسخ للأسلوب:** داكن ونيلي وحجر، ومعها أنماط كتل للعناوين والمجموعات والقوائم والفواصل والأزرار.
-- **عربي أولًا:** خصائص CSS منطقية في كل مكان، فلا ملف `rtl.css` ولا قلب مصطنع للصفحة، وترجمة عربية كاملة.
-- **خطّان محليّان:** القاهرة للعناوين والأسعار، والمراعي للقراءة، في ستة ملفات woff2 بلا خدمة خطوط خارجية.
-- **متاح للجميع:** روابط النص مسطّرة، والتركيز ظاهر، وكل شيء يعمل بلوحة المفاتيح.
-- **بلا تتبّع:** لا إحصاءات، ولا طلبات إلى مواقع أخرى، ولا استيراد لمحتوى تجريبي.
-- **يعمل بلا WooCommerce:** مدوّنة وصفحات كاملة، وتظهر أقسام المتجر حين تفعّله.
+## ما يفعله
 
-## المتطلبات
+- **قالب كتلي كامل.** كل قالب صفحة وجزء ونمط يُحرَّر من محرر الموقع. لا صفحة إعدادات، ولا منشئ صفحات.
+- **الاتجاه من أصل التصميم.** خصائص CSS منطقية في كل ملف، فلا ملف `rtl.css` ولا قلب للصفحة. يعمل بالعربية وبالإنجليزية من الشيفرة نفسها.
+- **خطّان في الحزمة.** القاهرة للعناوين والأسعار، والمراعي للقراءة، في ستة ملفات woff2. لا يُحمَّل خط من موقع آخر.
+- **قوالب WooCommerce.** المتجر والتصفية، والبحث، وصفحة المنتج، والسلة، وإتمام الطلب بترويسته وتذييله، وتأكيد الطلب، وصفحة «قريبًا».
+- **33 نمطًا.** 23 تُدرَج من المحرر، و10 تبني القوالب. تُعدّ بالأمر: `ls patterns/*.php | wc -l`، والمخفية: `grep -l "Inserter: no" patterns/*.php | wc -l`.
+- **أربع نسخ للأسلوب.** الأساسية، و«ليل» الداكنة، و«نيلي»، و«حجر».
+- **لا يتكلم باسم متجرك.** الترويسة والتذييل والصفحة الرئيسية تعرض ما في موقعك وحده: اسمه ووصفه وقوائمه وأقسامه ومنتجاته. شروط الشحن ومدة الإرجاع وأرقام السجل وآراء العملاء في أنماط تُدرجها وتكتبها أنت.
+- **الخصم بسعره السابق.** شارة الخصم لا تظهر في بطاقة منتج إلا بجوار سعر مشطوب.
+- **ترجمة عربية كاملة** في `languages/`، ومعها ملف `pot` للغات الأخرى.
+
+## ما لا يفعله
+
+- **لا يضيف وظائف.** شريط الشحن المجاني، وزر واتساب، وسطر السجل التجاري، ورمز الريال الجديد، والوضع الداكن للزائر في الإضافة المرافقة [Mizan Tools](https://bysltan.com/themes/mizan-tools). القالب للعرض وحده، كما يطلب دليل قوالب WordPress.org.
+- **لا يطبع وسوم SEO ولا إشعار ملفات الارتباط.** هذه عمل إضافات تختارها أنت.
+- **لا يتتبّع، ولا يتصل بموقع آخر، ولا يضع ملف ارتباط.** WooCommerce نفسه يضع ملفات ارتباط للسلة والجلسة ولميزة «إسناد الطلبات»، وتُطفأ الأخيرة من إعداداته.
+- **لا يحمل وسم accessibility-ready بعد.** بُني على WCAG 2.2 بالمستوى AA وفُحص بـaxe ولوحة المفاتيح. والوسم يُطلب بعد التجربة بقارئ شاشة على أجهزة حقيقية. والقيود المعروفة من كتل WooCommerce مكتوبة في قسم Accessibility من `readme.txt`.
+- **لا يستورد محتوى تجريبيًّا.**
+
+## المتطلبات والتثبيت
 
 | المتطلب | الإصدار |
 |---|---|
 | ووردبريس | 7.1 أو أحدث |
 | PHP | 7.4 أو أحدث |
-| WooCommerce | اختياري، وجُرّب مع 11.3 |
+| WooCommerce | اختياري. جُرّب مع 11.3.1 |
 
-## بنية المجلدات
+1. نزّل الحزمة من صفحة الإصدارات في هذا المستودع، أو ابنِها كما في «التغليف» أدناه.
+2. في لوحة ووردبريس: المظهر ← القوالب ← «إضافة قالب» ← «رفع قالب»، ثم فعّله.
+3. من الإعدادات ← قراءة اختر صفحة رئيسية ثابتة، فتظهر أقسام المتجر.
+4. من المظهر ← المحرر عدّل القوالب والأنماط، ومن «التنسيقات» اختر نسخة الأسلوب.
+
+## للمطوّرين
+
+### بنية المجلدات
 
 | المسار | ما فيه |
 |---|---|
-| `style.css` | ترويسة القالب، وقليل من الأنماط العامة |
-| `theme.json` | رموز التصميم: الألوان والخطوط والمسافات وأنماط الكتل |
-| `functions.php` | تحميل الأنماط والخطوط، وتسجيل أنماط الكتل وقسم الأنماط |
+| `style.css` | ترويسة القالب، وما لا يسعه `theme.json` من التنسيق |
+| `theme.json` | رموز التصميم: الألوان والخطوط والمسافات والحدود والظلال |
+| `functions.php` | تحميل التنسيق والخطوط، وتسجيل أنماط المكوّنات وقسم الأنماط |
 | `inc/admin-about.php` | صفحة «عن ميزان» تحت «المظهر»، تعريفية بلا إعدادات |
-| `templates/` | سبعة عشر قالبًا لووردبريس وWooCommerce |
-| `parts/` | الرأس والتذييل، ورأس الدفع وتذييله، والسلة الجانبية |
-| `patterns/` | 32 نمطًا، منها 9 مخفية |
+| `templates/` | 17 قالب صفحة لووردبريس وWooCommerce |
+| `parts/` | الترويسة والتذييل، وترويسة إتمام الطلب وتذييله، والسلة الجانبية |
+| `patterns/` | 33 نمطًا، منها 10 مخفية تبني القوالب |
 | `styles/` | نسخ الأسلوب: `dark` و`nili` و`hajar` |
-| `assets/css/blocks/` | أنماط خاصة بكتل بعينها، تُحمَّل حين تظهر الكتلة |
+| `assets/css/blocks/` | تنسيق خاص بمكوّن بعينه، يُحمَّل حين يظهر المكوّن |
 | `assets/fonts/` | القاهرة والمراعي، ومعهما رخصتاهما (SIL OFL 1.1) |
-| `assets/images/` | رسوم المنتجات الخطية: الدلّة والفنجان والمبخرة والسدو |
+| `assets/images/` | ثلاثة رسوم: الدلّة والمبخرة والسدو |
 | `languages/` | `mizan-store.pot` والترجمة العربية `ar.po` و`ar.mo` |
-| `screenshot.png` | لقطة الدليل، 1200×900 |
-| `readme.txt` | ملف القالب في دليل WordPress.org |
-| `tools/` | أدوات التطوير، خارج الحزمة |
-| `.github/` | صورة هذا الملف، خارج الحزمة |
+| `tools/` | أدوات التطوير. لا تدخل الحزمة |
+| `.github/` | صورة هذا الملف. لا تدخل الحزمة |
 
-## التغليف
+### الترجمة
 
-الحزمة تُبنى من آخر إيداع وحده، فأودِع كل تعديل قبلها.
+نصوص الشيفرة بالإنجليزية، ونطاقها `mizan-store`. بعد أي نص جديد، من جذر موقع ووردبريس فيه [WP-CLI](https://wp-cli.org/):
 
 ```bash
-mkdir -p /Volumes/iSltanXx/Projects/WordPress/almajlis/dist
+wp i18n make-pot wp-content/themes/mizan-store wp-content/themes/mizan-store/languages/mizan-store.pot --domain=mizan-store --exclude=tools
 ```
 
 ```bash
-git -C /Volumes/iSltanXx/Projects/WordPress/almajlis/wp-content/themes/mizan-store archive --format=zip --prefix=mizan-store/ -o /Volumes/iSltanXx/Projects/WordPress/almajlis/dist/mizan-store.zip HEAD
+msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/mizan-store/languages/ar.po wp-content/themes/mizan-store/languages/mizan-store.pot
 ```
 
-ثم تحقّق، وهذا الأمر يجب ألا يُخرج شيئًا:
+ترجم الجديد في `ar.po`، ثم:
 
 ```bash
-unzip -l /Volumes/iSltanXx/Projects/WordPress/almajlis/dist/mizan-store.zip | grep -E '/\.|README.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+wp i18n make-mo wp-content/themes/mizan-store/languages
 ```
 
-- البادئة `mizan-store/` تساوي اسم القالب في الدليل حرفيًا، والشرطة في آخرها لازمة.
-- ما يُستبعد من الحزمة محدّد في `.gitattributes` بـ`export-ignore`، ومنه `.github/` و`tools/` وهذا الملف.
+ووردبريس يحمّل `languages/ar.mo` من مجلد القالب. وحين تصدر حزمة لغة للقالب من translate.wordpress.org تحلّ محلّه.
 
-## الإصدار
+### الفحوص
 
-ارفع الرقم في هذه الأماكن كلها:
-
-1. `Version` في ترويسة `style.css`.
-2. `Stable tag` في `readme.txt`.
-3. سطر جديد في `== Changelog ==` في `readme.txt`.
-4. `Tested up to` في الملفين مع كل إصدار رئيسي من ووردبريس.
-
-ثم تحقّق من تطابقها، فالأداة تطبع القيمتين وتخرج بخطأ إن اختلفتا:
+قبل كل إصدار:
 
 ```bash
 php tools/check-versions.php
 ```
 
-ثم أودِع الإصدار، وضع عليه وسمًا مشروحًا، وادفعهما معًا:
+يطابق رقم الإصدار في كل مواضعه، ويخرج بخطأ إن اختلف واحد.
 
 ```bash
-git commit -am "Release 1.0.0"
+node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
+```
+
+يزور متجرًا يعمل، ويبحث عن كل فئة من WooCommerce يذكرها تنسيق القالب، ويسرد ما لم يجده. يُشغَّل بعد كل تحديث لـWooCommerce، من مجلد فيه [Playwright](https://playwright.dev/) (`npm install playwright`). ورأس الملف يشرح خياراته.
+
+ثم إضافة [Theme Check](https://wordpress.org/plugins/theme-check/) من المظهر ← Theme Check، والمطلوب صفر REQUIRED وصفر WARNING. ثم تصفّح المتجر بلوحة المفاتيح وحدها، بالعربية والإنجليزية، وبالنسخة الأساسية و«ليل».
+
+### التغليف
+
+الحزمة تُبنى من آخر التزام وحده، فأودِع كل تعديل قبلها. من جذر المستودع:
+
+```bash
+git archive --format=zip --prefix=mizan-store/ -o ../mizan-store.zip HEAD
+```
+
+ثم تحقّق، وهذا الأمر يجب ألا يُخرج شيئًا:
+
+```bash
+unzip -l ../mizan-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+```
+
+ما يُستبعد من الحزمة محدّد في `.gitattributes` بـ`export-ignore`: هذا الملف، و`tools/`، و`.github/`، وملفا تعليمات العمل.
+
+### الإصدار
+
+الرقم يُرفع في: `Version` في `style.css`، و`Stable tag` وسجل التغييرات في `readme.txt`، و`Project-Id-Version` في `languages/mizan-store.pot` و`languages/ar.po`، وسطر الإصدار في رأس هذا الملف. و`php tools/check-versions.php` يفحصها كلها.
+
+## الرخصة والاعتمادات
+
+Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط رخصة GNU العمومية، الإصدار الثاني أو أي إصدار لاحق ([LICENSE](LICENSE)).
+
+- الخطّان القاهرة والمراعي بترخيص SIL Open Font License 1.1، ورخصتاهما في `assets/fonts/`.
+- الرسوم والأيقونات من عمل سلطان، بترخيص GPLv2 أو أحدث.
+- التفاصيل في قسم Resources من `readme.txt`.
+
+صمّمه وطوّره [سلطان](https://bysltan.com/themes).
+
+</div>
+
+---
+
+<h1 align="center" id="english">Mizan Store</h1>
+
+<p align="center">
+  A free block theme for WooCommerce, written Arabic-first.<br>
+  It shows what your store says, as it is: a clear price, a discount beside its earlier price, no tracking.
+</p>
+
+<p align="center">
+  <a href="https://bysltan.com/themes/mizan?lang=en">Theme page</a> ·
+  <a href="LICENSE">License: GPLv2 or later</a> ·
+  Version 1.0.0
+</p>
+
+## What it does
+
+- **A full block theme.** Every template, template part and pattern is edited in the Site Editor. No settings page, no page builder.
+- **Direction is part of the design.** Logical CSS properties in every file, so there is no `rtl.css` and no mirrored page. Arabic and English run on the same code.
+- **Two bundled typefaces.** Cairo for headings and prices, Almarai for reading, in six woff2 files. No font is loaded from another site.
+- **WooCommerce templates.** Shop with filters, search, single product, cart, checkout with its own header and footer, order confirmation, and coming soon.
+- **33 patterns.** 23 to insert from the editor, 10 that build the templates. Count them: `ls patterns/*.php | wc -l`; the hidden ones: `grep -l "Inserter: no" patterns/*.php | wc -l`.
+- **Four style variations.** The default, Dark, Nili and Hajar.
+- **It does not speak for your store.** The header, footer and front page print only what your site holds: its title, tagline, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and write yourself.
+- **A discount comes with its earlier price.** A sale badge shows on a product card only beside a struck-through price.
+- **A complete Arabic translation** in `languages/`, with a `pot` file for other languages.
+
+## What it does not do
+
+- **It adds no features.** The free-shipping bar, WhatsApp button, business registration line, new riyal sign and visitor dark mode are in the companion plugin, [Mizan Tools](https://bysltan.com/themes/mizan-tools?lang=en). The theme is presentation only, as the WordPress.org theme guidelines ask.
+- **It prints no SEO tags and no cookie notice.** Those belong to plugins you choose.
+- **It does not track, contact another site, or set a cookie.** WooCommerce itself sets cookies for the cart, the session and its Order Attribution feature; the last can be turned off in its settings.
+- **It does not carry the accessibility-ready tag yet.** It was built against WCAG 2.2 level AA and checked with axe and by keyboard. The tag is requested after testing with screen readers on real devices. The known limits of the WooCommerce blocks are listed under Accessibility in `readme.txt`.
+- **It imports no demo content.**
+
+## Requirements and installation
+
+| Requirement | Version |
+|---|---|
+| WordPress | 7.1 or later |
+| PHP | 7.4 or later |
+| WooCommerce | Optional. Tested with 11.3.1 |
+
+1. Download the package from this repository's releases, or build it as described under Packaging.
+2. In WordPress: Appearance > Themes > Add Theme > Upload Theme, then activate it.
+3. In Settings > Reading choose a static front page, and the store sections appear.
+4. In Appearance > Editor edit the templates and patterns, and choose a style variation under Styles.
+
+## For developers
+
+### Folders
+
+| Path | What is in it |
+|---|---|
+| `style.css` | The theme header, and the styles `theme.json` cannot hold |
+| `theme.json` | Design tokens: colors, type, spacing, radii and shadows |
+| `functions.php` | Loads styles and fonts; registers block styles and the pattern category |
+| `inc/admin-about.php` | The "About Mizan" screen under Appearance; information only |
+| `templates/` | 17 templates for WordPress and WooCommerce |
+| `parts/` | Header, footer, checkout header and footer, mini-cart |
+| `patterns/` | 33 patterns, 10 of them hidden and used by the templates |
+| `styles/` | Style variations: `dark`, `nili`, `hajar` |
+| `assets/css/blocks/` | Styles for one block each, loaded when that block appears |
+| `assets/fonts/` | Cairo and Almarai with their licenses (SIL OFL 1.1) |
+| `assets/images/` | Three drawings: the dallah, the mabkhara and the sadu rug |
+| `languages/` | `mizan-store.pot` and the Arabic `ar.po` and `ar.mo` |
+| `tools/` | Development tools. Not in the package |
+| `.github/` | The image of this file. Not in the package |
+
+### Translation
+
+Source strings are in English, in the `mizan-store` text domain. After any new string, from the root of a WordPress site with [WP-CLI](https://wp-cli.org/):
+
+```bash
+wp i18n make-pot wp-content/themes/mizan-store wp-content/themes/mizan-store/languages/mizan-store.pot --domain=mizan-store --exclude=tools
 ```
 
 ```bash
-git tag -a v1.0.0 -m "Release 1.0.0"
+msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/mizan-store/languages/ar.po wp-content/themes/mizan-store/languages/mizan-store.pot
 ```
+
+Translate what is new in `ar.po`, then:
 
 ```bash
-git push --follow-tags
+wp i18n make-mo wp-content/themes/mizan-store/languages
 ```
 
-- **الوسم مشروح (`-a`)** لأنه يحمل كاتبه وتاريخه ورسالته، و`--follow-tags` لا يدفع إلا الوسوم المشروحة.
-- لا `git push --force` أبدًا.
+WordPress loads `languages/ar.mo` from the theme folder. Once a language pack for the theme exists on translate.wordpress.org, it replaces the bundled file.
 
-## الترجمة
+### Checks
 
-- نصوص القالب بالإنجليزية، ونطاقها `mizan-store`.
-- ووردبريس يحمّل `languages/ar.mo` من مجلد القالب تلقائيًا، وترجمات translate.wordpress.org تتقدّم عليه بعد قبول القالب.
-- شغّل الأوامر من جذر موقع «مجلس» في WordPress Studio:
+Before every release:
 
 ```bash
-cd /Volumes/iSltanXx/Projects/WordPress/almajlis
+php tools/check-versions.php
 ```
 
-1. حدّث قالب النصوص بعد أي نص جديد:
+It compares the version number in every place it is written and fails if one differs.
 
 ```bash
-studio wp i18n make-pot wp-content/themes/mizan-store wp-content/themes/mizan-store/languages/mizan-store.pot --domain=mizan-store --exclude=tools
+node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
 ```
 
-2. ترجم الجديد في `languages/ar.po` (Poedit أو Loco Translate).
-3. ولِّد `ar.mo`:
+It visits a running store, looks for every WooCommerce class the theme's CSS names, and lists the ones it did not find. Run it after each WooCommerce update, from a folder where [Playwright](https://playwright.dev/) is installed (`npm install playwright`). The top of the file explains its options.
+
+Then the [Theme Check](https://wordpress.org/plugins/theme-check/) plugin, under Appearance > Theme Check: zero REQUIRED and zero WARNING. Then walk the store with the keyboard alone, in Arabic and in English, in the default style and in Dark.
+
+### Packaging
+
+The package is built from the last commit only, so commit everything first. From the repository root:
 
 ```bash
-studio wp i18n make-mo wp-content/themes/mizan-store/languages
+git archive --format=zip --prefix=mizan-store/ -o ../mizan-store.zip HEAD
 ```
 
-> [!WARNING]
-> مزامنة Loco تترك نسخة `ar-backup-*.po~` وتولّد `ar.l10n.php`، وTheme Check يحذّر من الثاني. احذفهما قبل الإيداع، وأمر التحقق في «التغليف» يكشفهما إن بقيا.
-
-## الفحوص
-
-**Theme Check**، أداة فريق مراجعة القوالب في WordPress.org، والمطلوب صفر أخطاء REQUIRED وصفر WARNING:
+Then check it; this command must print nothing:
 
 ```bash
-studio wp eval-file design/mizan/seed/theme-check.php
+unzip -l ../mizan-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
 ```
 
-وقبل كل إصدار أيضًا:
+What stays out of the package is listed in `.gitattributes` with `export-ignore`: this file, `tools/`, `.github/`, and the two working-instruction files.
 
-- `php tools/check-versions.php` كما في «الإصدار».
-- أمر التحقق من الحزمة كما في «التغليف».
-- تصفّح المتجر بلوحة المفاتيح وحدها، بالعربية والإنجليزية، وبالفاتح والداكن.
+### Releasing
 
-## الرخصة
+The number is raised in: `Version` in `style.css`, `Stable tag` and the changelog in `readme.txt`, `Project-Id-Version` in `languages/mizan-store.pot` and `languages/ar.po`, and the version line at the top of this file. `php tools/check-versions.php` checks them all.
 
-Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع ميزان بشروط رخصة GNU العمومية، الإصدار الثاني أو أي إصدار لاحق (`LICENSE`). والخطّان بترخيص SIL Open Font License 1.1، والرسوم والأيقونات من عمل سلطان بترخيص GPLv2 أو أحدث، وتفاصيلها في قسم Resources في `readme.txt`.
+## License and credits
+
+Mizan Store WordPress Theme, Copyright 2026 Sultan. Distributed under the GNU General Public License, version 2 or any later version ([LICENSE](LICENSE)).
+
+- Cairo and Almarai are under the SIL Open Font License 1.1; their licenses are in `assets/fonts/`.
+- The drawings and icons are Sultan's work, under GPLv2 or later.
+- Details are in the Resources section of `readme.txt`.
+
+Designed and developed by [Sultan](https://bysltan.com/themes?lang=en).

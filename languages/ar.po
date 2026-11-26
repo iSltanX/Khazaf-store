@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mizan Store 0.1.0\n"
+"Project-Id-Version: Mizan Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mizan-store\n"
-"POT-Creation-Date: 2026-11-26T16:11:37+00:00\n"
+"POT-Creation-Date: 2026-11-26T16:18:46+00:00\n"
 "PO-Revision-Date: 2026-11-26 03:36+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -1340,4 +1340,3 @@ msgstr "نص على التمييز"
 msgctxt "Style variation name"
 msgid "Nili"
 msgstr "نيلي"
-
