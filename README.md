@@ -110,6 +110,12 @@ node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
 
 يزور متجرًا يعمل، ويبحث عن كل فئة من WooCommerce يذكرها تنسيق القالب، ويسرد ما لم يجده. يُشغَّل بعد كل تحديث لـWooCommerce، من مجلد فيه [Playwright](https://playwright.dev/) (`npm install playwright`). ورأس الملف يشرح خياراته.
 
+```bash
+node /path/to/mizan-store/tools/check-pages.mjs http://localhost:8881
+```
+
+يمشي في صفحات الموقع عند 320 و1280 بكسل، ويتحقق في كل صفحة من: عنوان h1 واحد، ولا خطأ PHP أو JavaScript، ولا فيض عن عرض الشاشة، ولا طلب إلى موقع آخر. يعمل مع WooCommerce وبدونه.
+
 ثم إضافة [Theme Check](https://wordpress.org/plugins/theme-check/) من المظهر ← Theme Check، والمطلوب صفر REQUIRED وصفر WARNING. ثم تصفّح المتجر بلوحة المفاتيح وحدها، بالعربية والإنجليزية، وبالنسخة الأساسية و«ليل».
 
 ### التغليف
@@ -248,6 +254,12 @@ node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
 ```
 
 It visits a running store, looks for every WooCommerce class the theme's CSS names, and lists the ones it did not find. Run it after each WooCommerce update, from a folder where [Playwright](https://playwright.dev/) is installed (`npm install playwright`). The top of the file explains its options.
+
+```bash
+node /path/to/mizan-store/tools/check-pages.mjs http://localhost:8881
+```
+
+It walks the site's pages at 320 and 1280 pixels and checks each for: one h1, no PHP or JavaScript error, no overflow past the screen, and no request to another site. It works with or without WooCommerce.
 
 Then the [Theme Check](https://wordpress.org/plugins/theme-check/) plugin, under Appearance > Theme Check: zero REQUIRED and zero WARNING. Then walk the store with the keyboard alone, in Arabic and in English, in the default style and in Dark.
 
