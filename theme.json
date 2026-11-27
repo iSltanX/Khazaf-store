@@ -484,7 +484,7 @@
 				}
 			},
 			"woocommerce/product-rating": {
-				"color": { "text": "var:preset|color|accent" },
+				"color": { "text": "var:preset|color|accent-ink" },
 				"elements": {
 					"link": {
 						"color": { "text": "var:preset|color|ink-2" },

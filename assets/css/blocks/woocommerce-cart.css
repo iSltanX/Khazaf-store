@@ -130,8 +130,8 @@ a.wc-block-components-product-name:hover {
 	color: var(--wp--preset--color--ink-2);
 }
 
+/* Its border color is the field color, set in style.css for every stepper. */
 .wc-block-components-quantity-selector {
-	border-color: var(--wp--preset--color--line-2);
 	border-radius: var(--wp--preset--border-radius--md);
 }
 
@@ -147,13 +147,21 @@ a.wc-block-components-product-name:hover {
 	padding-inline: 0;
 }
 
-/* The quantity on each summary thumbnail: an ink dot with the number. */
-.wc-block-components-order-summary-item__quantity {
-	background-color: var(--wp--preset--color--primary);
+/* The quantity on each summary thumbnail: an ink dot with the number.
+   WooCommerce paints the dot with currentColor and the number with a "base"
+   color this palette does not have (so white), under heavier selectors: on
+   the light variations the number was white on white. "body" outweighs them
+   whatever order the stylesheets load in. */
+body .wc-block-components-order-summary .wc-block-components-order-summary-item__quantity {
+	background: var(--wp--preset--color--primary);
 	border-color: var(--wp--preset--color--surface);
 	color: var(--wp--preset--color--on-primary);
 	font-family: var(--wp--preset--font-family--cairo);
 	font-weight: 700;
+}
+
+body .wc-block-components-order-summary .wc-block-components-order-summary-item__quantity span {
+	color: var(--wp--preset--color--on-primary);
 }
 
 /* ==========================================================================

@@ -16,8 +16,14 @@
 	background-color: var(--wp--preset--color--sunken);
 }
 
+/* WooCommerce writes the badge's text color inline when the page loads: the
+   first background it finds walking up from the badge. While the badge fades
+   in that is the page (2:1 on the saffron); with reduced motion it is the
+   badge itself, and the count disappears. on-accent is the palette's pair for
+   this background, 6:1 or more in every style variation, and only !important
+   outranks an inline style. */
 .wc-block-mini-cart__badge {
-	color: var(--wp--preset--color--on-accent);
+	color: var(--wp--preset--color--on-accent) !important;
 	font-family: var(--wp--preset--font-family--cairo);
 	font-weight: 700;
 }

@@ -1,12 +1,13 @@
 /**
  * Search block — the Mizan search field when the button sits inside:
- * a sunken well that lifts to the surface with the focus halo.
+ * a sunken well with the field border (3:1 against the page), lifting to the
+ * surface with the focus halo.
  */
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper {
 	align-items: center;
 	background-color: var(--wp--preset--color--sunken);
-	border: 1px solid transparent;
+	border: 1px solid var(--wp--preset--color--field);
 	border-radius: 10px;
 	min-height: 50px;
 	padding-block: 0;
@@ -15,7 +16,7 @@
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper:hover {
-	border-color: var(--wp--preset--color--line-2);
+	border-color: var(--wp--preset--color--ink-3);
 }
 
 .wp-block-search__button-inside .wp-block-search__inside-wrapper:focus-within {

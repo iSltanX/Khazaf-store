@@ -552,9 +552,18 @@ input[type="radio"] {
    ========================================================================== */
 
 .mizan-stars {
-	color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--accent-ink);
 	font-size: 15px;
 	line-height: 1;
+}
+
+/* Rating stars carry information, so they meet 3:1 (WCAG 1.4.11): the
+   accent-ink color against the page (theme.json), and the empty stars light
+   enough that the filled ones stand 3:1 against them too. */
+body .wc-block-components-product-rating__stars::before,
+body .wc-block-grid__product-rating .wc-block-grid__product-rating__stars::before,
+body .wp-block-woocommerce-product-review-rating .wc-block-product-review-rating__stars::before {
+	opacity: 0.35;
 }
 
 /* ==========================================================================
@@ -615,9 +624,22 @@ body {
 	background-color: var(--wp--preset--color--warning);
 }
 
-.wc-block-components-notice-banner .wc-forward {
-	color: var(--wp--preset--color--ink);
+/* "View cart" and its kin: WooCommerce sets them #2f2f2f !important at 70%
+   opacity, which all but vanishes on Dark's green tint (1.1:1). Ink at full
+   opacity, under a selector heavier than WooCommerce's. */
+body .wc-block-components-notice-banner > .wc-block-components-notice-banner__content .wc-forward {
+	color: var(--wp--preset--color--ink) !important;
+	opacity: 1;
 	text-decoration: underline;
+}
+
+/* Quantity steppers take the field border, like every other field: 3:1 or
+   more against the page in every style variation. WooCommerce draws them in
+   30% of the text color (about 2:1); the add-to-cart form draws it on the
+   wrapper around the stepper. */
+body .wc-block-components-quantity-selector,
+body .wc-block-add-to-cart-with-options__quantity-selector {
+	border-color: var(--wp--preset--color--field);
 }
 
 /* ==========================================================================
