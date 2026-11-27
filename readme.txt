@@ -1,5 +1,5 @@
 === Mizan Store ===
-Contributors: bysltan
+Contributors: bysltanx
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
