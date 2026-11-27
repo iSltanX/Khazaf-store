@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-<h1 align="center">ميزان · Mizan Store</h1>
+<h1 align="center">خزف · Khazaf Store</h1>
 
 <p align="center">
   قالب كتلي مجاني لمتاجر WooCommerce، كُتب للعربية أولًا.<br>
@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://bysltan.com/themes/mizan">صفحة القالب</a> ·
+  <a href="https://bysltan.com/themes/khazaf">صفحة القالب</a> ·
   <a href="#english">English</a> ·
   <a href="LICENSE">الرخصة: GPLv2 أو أحدث</a> ·
   الإصدار 1.0.0
 </p>
 
 <p align="center">
-  <img src=".github/screenshot.png" width="720" alt="الصفحة الرئيسية لمتجر العرض «مجلس» بقالب ميزان">
+  <img src=".github/screenshot.png" width="720" alt="الصفحة الرئيسية لمتجر العرض «مجلس» بقالب «خزف»">
 </p>
 
 <p align="center"><sub>متجر العرض «مجلس». نصوصه ومنتجاته من موقع العرض، لا من القالب.</sub></p>
@@ -25,7 +25,7 @@
 - **قالب كتلي كامل.** كل قالب صفحة وجزء ونمط يُحرَّر من محرر الموقع. لا صفحة إعدادات، ولا منشئ صفحات.
 - **الاتجاه من أصل التصميم.** خصائص CSS منطقية في كل ملف، فلا ملف `rtl.css` ولا قلب للصفحة. يعمل بالعربية وبالإنجليزية من الشيفرة نفسها.
 - **خطّان في الحزمة.** القاهرة للعناوين والأسعار، والمراعي للقراءة، في ستة ملفات woff2. لا يُحمَّل خط من موقع آخر.
-- **أرقام حقل الكمية كأرقام الأسعار.** المتصفح يرسم حقول الأرقام بأرقام نظام الزائر لا بأرقام الصفحة، فتظهر الكمية «٤» بجوار سعر مكتوب «140.00» إذا كان نظامه يكتب الأرقام الهندية. فمع القالب خط صغير، Mizan Digits، في ملفين، فيه أرقام المراعي على رموز تلك الأرقام، فتُقرأ الكمية «4» كالسعر بجوارها. بلا JavaScript.
+- **أرقام حقل الكمية كأرقام الأسعار.** المتصفح يرسم حقول الأرقام بأرقام نظام الزائر لا بأرقام الصفحة، فتظهر الكمية «٤» بجوار سعر مكتوب «140.00» إذا كان نظامه يكتب الأرقام الهندية. فمع القالب خط صغير، Khazaf Digits، في ملفين، فيه أرقام المراعي على رموز تلك الأرقام، فتُقرأ الكمية «4» كالسعر بجوارها. بلا JavaScript.
 - **قوالب WooCommerce.** المتجر والتصفية، والبحث، وصفحة المنتج، والسلة، وإتمام الطلب بترويسته وتذييله، وتأكيد الطلب، وصفحة «قريبًا».
 - **33 نمطًا.** 23 تُدرَج من المحرر، و10 تبني القوالب. تُعدّ بالأمر: `ls patterns/*.php | wc -l`، والمخفية: `grep -l "Inserter: no" patterns/*.php | wc -l`.
 - **أربع نسخ للأسلوب.** الأساسية، و«ليل» الداكنة، و«نيلي»، و«حجر».
@@ -35,7 +35,7 @@
 
 ## ما لا يفعله
 
-- **لا يضيف وظائف.** شريط الشحن المجاني، وزر واتساب، وسطر السجل التجاري، ورمز الريال الجديد، والوضع الداكن للزائر في الإضافة المرافقة [Mizan Tools](https://bysltan.com/themes/mizan-tools). القالب للعرض وحده، كما يطلب دليل قوالب WordPress.org.
+- **لا يضيف وظائف.** شريط الشحن المجاني، وزر واتساب، وسطر السجل التجاري، ورمز الريال الجديد، والوضع الداكن للزائر في الإضافة المرافقة [Khazaf Tools](https://bysltan.com/themes/khazaf-tools). القالب للعرض وحده، كما يطلب دليل قوالب WordPress.org.
 - **لا يطبع وسوم SEO ولا إشعار ملفات الارتباط.** هذه عمل إضافات تختارها أنت.
 - **لا يتتبّع، ولا يتصل بموقع آخر، ولا يضع ملف ارتباط.** WooCommerce نفسه يضع ملفات ارتباط للسلة والجلسة ولميزة «إسناد الطلبات»، وتُطفأ الأخيرة من إعداداته.
 - **لا يحمل وسم accessibility-ready بعد.** بُني على WCAG 2.2 بالمستوى AA وفُحص بـaxe ولوحة المفاتيح. والوسم يُطلب بعد التجربة بقارئ شاشة على أجهزة حقيقية. والقيود المعروفة من كتل WooCommerce مكتوبة في قسم Accessibility من `readme.txt`.
@@ -63,34 +63,34 @@
 | `style.css` | ترويسة القالب، وما لا يسعه `theme.json` من التنسيق |
 | `theme.json` | رموز التصميم: الألوان والخطوط والمسافات والحدود والظلال |
 | `functions.php` | تحميل التنسيق والخطوط، وتسجيل أنماط المكوّنات وقسم الأنماط |
-| `inc/admin-about.php` | صفحة «عن ميزان» تحت «المظهر»، تعريفية بلا إعدادات |
+| `inc/admin-about.php` | صفحة «عن خزف» تحت «المظهر»، تعريفية بلا إعدادات |
 | `templates/` | 17 قالب صفحة لووردبريس وWooCommerce |
 | `parts/` | الترويسة والتذييل، وترويسة إتمام الطلب وتذييله، والسلة الجانبية |
 | `patterns/` | 33 نمطًا، منها 10 مخفية تبني القوالب |
 | `styles/` | نسخ الأسلوب: `dark` و`nili` و`hajar` |
 | `assets/css/blocks/` | تنسيق خاص بمكوّن بعينه، يُحمَّل حين يظهر المكوّن |
-| `assets/fonts/` | القاهرة والمراعي وMizan Digits، ومع كلٍّ رخصته (SIL OFL 1.1) |
+| `assets/fonts/` | القاهرة والمراعي وKhazaf Digits، ومع كلٍّ رخصته (SIL OFL 1.1) |
 | `assets/images/` | ثلاثة رسوم: الدلّة والمبخرة والسدو |
-| `languages/` | `mizan-store.pot` والترجمة العربية `ar.po` و`ar.mo` |
+| `languages/` | `khazaf-store.pot` والترجمة العربية `ar.po` و`ar.mo` |
 | `tools/` | أدوات التطوير. لا تدخل الحزمة |
 | `.github/` | صورة هذا الملف. لا تدخل الحزمة |
 
 ### الترجمة
 
-نصوص الشيفرة بالإنجليزية، ونطاقها `mizan-store`. بعد أي نص جديد، من جذر موقع ووردبريس فيه [WP-CLI](https://wp-cli.org/):
+نصوص الشيفرة بالإنجليزية، ونطاقها `khazaf-store`. بعد أي نص جديد، من جذر موقع ووردبريس فيه [WP-CLI](https://wp-cli.org/):
 
 ```bash
-wp i18n make-pot wp-content/themes/mizan-store wp-content/themes/mizan-store/languages/mizan-store.pot --domain=mizan-store --exclude=tools
+wp i18n make-pot wp-content/themes/khazaf-store wp-content/themes/khazaf-store/languages/khazaf-store.pot --domain=khazaf-store --exclude=tools
 ```
 
 ```bash
-msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/mizan-store/languages/ar.po wp-content/themes/mizan-store/languages/mizan-store.pot
+msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/khazaf-store/languages/ar.po wp-content/themes/khazaf-store/languages/khazaf-store.pot
 ```
 
 ترجم الجديد في `ar.po`، ثم:
 
 ```bash
-wp i18n make-mo wp-content/themes/mizan-store/languages
+wp i18n make-mo wp-content/themes/khazaf-store/languages
 ```
 
 ووردبريس يحمّل `languages/ar.mo` من مجلد القالب. وحين تصدر حزمة لغة للقالب من translate.wordpress.org تحلّ محلّه.
@@ -106,13 +106,13 @@ php tools/check-versions.php
 يطابق رقم الإصدار في كل مواضعه، ويخرج بخطأ إن اختلف واحد.
 
 ```bash
-node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
+node /path/to/khazaf-store/tools/check-woocommerce.mjs http://localhost:8881
 ```
 
 يزور متجرًا يعمل، ويبحث عن كل فئة من WooCommerce يذكرها تنسيق القالب، ويسرد ما لم يجده. يُشغَّل بعد كل تحديث لـWooCommerce، من مجلد فيه [Playwright](https://playwright.dev/) (`npm install playwright`). ورأس الملف يشرح خياراته.
 
 ```bash
-node /path/to/mizan-store/tools/check-pages.mjs http://localhost:8881
+node /path/to/khazaf-store/tools/check-pages.mjs http://localhost:8881
 ```
 
 يمشي في صفحات الموقع عند 320 و1280 بكسل، ويتحقق في كل صفحة من: عنوان h1 واحد، ولا خطأ PHP أو JavaScript، ولا فيض عن عرض الشاشة، ولا طلب إلى موقع آخر. يعمل مع WooCommerce وبدونه.
@@ -124,27 +124,27 @@ node /path/to/mizan-store/tools/check-pages.mjs http://localhost:8881
 الحزمة تُبنى من آخر التزام وحده، فأودِع كل تعديل قبلها. من جذر المستودع:
 
 ```bash
-git archive --format=zip --prefix=mizan-store/ -o ../mizan-store.zip HEAD
+git archive --format=zip --prefix=khazaf-store/ -o ../khazaf-store.zip HEAD
 ```
 
 ثم تحقّق، وهذا الأمر يجب ألا يُخرج شيئًا:
 
 ```bash
-unzip -l ../mizan-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
 ```
 
 ما يُستبعد من الحزمة محدّد في `.gitattributes` بـ`export-ignore`: هذا الملف، و`tools/`، و`.github/`، وملفا تعليمات العمل.
 
 ### الإصدار
 
-الرقم يُرفع في: `Version` في `style.css`، و`Stable tag` وسجل التغييرات في `readme.txt`، و`Project-Id-Version` في `languages/mizan-store.pot` و`languages/ar.po`، وسطر الإصدار في رأس هذا الملف. و`php tools/check-versions.php` يفحصها كلها.
+الرقم يُرفع في: `Version` في `style.css`، و`Stable tag` وسجل التغييرات في `readme.txt`، و`Project-Id-Version` في `languages/khazaf-store.pot` و`languages/ar.po`، وسطر الإصدار في رأس هذا الملف. و`php tools/check-versions.php` يفحصها كلها.
 
 ## الرخصة والاعتمادات
 
-Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط رخصة GNU العمومية، الإصدار الثاني أو أي إصدار لاحق ([LICENSE](LICENSE)).
+Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط رخصة GNU العمومية، الإصدار الثاني أو أي إصدار لاحق ([LICENSE](LICENSE)).
 
 - الخطّان القاهرة والمراعي بترخيص SIL Open Font License 1.1، ورخصتاهما في `assets/fonts/`.
-- Mizan Digits جزء معدَّل من المراعي بالترخيص نفسه، غُيّر اسمه كما تشترط الرخصة. يبنيه `tools/build-digits-font.py`.
+- Khazaf Digits جزء معدَّل من المراعي بالترخيص نفسه، غُيّر اسمه كما تشترط الرخصة. يبنيه `tools/build-digits-font.py`.
 - الرسوم والأيقونات من عمل سلطان، بترخيص GPLv2 أو أحدث.
 - التفاصيل في قسم Resources من `readme.txt`.
 
@@ -154,7 +154,7 @@ Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط ر
 
 ---
 
-<h1 align="center" id="english">Mizan Store</h1>
+<h1 align="center" id="english">Khazaf Store</h1>
 
 <p align="center">
   A free block theme for WooCommerce, written Arabic-first.<br>
@@ -162,7 +162,7 @@ Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط ر
 </p>
 
 <p align="center">
-  <a href="https://bysltan.com/themes/mizan?lang=en">Theme page</a> ·
+  <a href="https://bysltan.com/themes/khazaf?lang=en">Theme page</a> ·
   <a href="LICENSE">License: GPLv2 or later</a> ·
   Version 1.0.0
 </p>
@@ -172,7 +172,7 @@ Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط ر
 - **A full block theme.** Every template, template part and pattern is edited in the Site Editor. No settings page, no page builder.
 - **Direction is part of the design.** Logical CSS properties in every file, so there is no `rtl.css` and no mirrored page. Arabic and English run on the same code.
 - **Two bundled typefaces.** Cairo for headings and prices, Almarai for reading, in six woff2 files. No font is loaded from another site.
-- **A quantity reads like the price beside it.** A browser draws number fields with the digits of the visitor's system, not the page's, so a quantity reads "٤" beside a price written "140.00" where the system writes Arabic-Indic digits. The theme carries a small font, Mizan Digits, in two files: Almarai's digits on those code points, so the quantity reads "4" like the price next to it. No JavaScript.
+- **A quantity reads like the price beside it.** A browser draws number fields with the digits of the visitor's system, not the page's, so a quantity reads "٤" beside a price written "140.00" where the system writes Arabic-Indic digits. The theme carries a small font, Khazaf Digits, in two files: Almarai's digits on those code points, so the quantity reads "4" like the price next to it. No JavaScript.
 - **WooCommerce templates.** Shop with filters, search, single product, cart, checkout with its own header and footer, order confirmation, and coming soon.
 - **33 patterns.** 23 to insert from the editor, 10 that build the templates. Count them: `ls patterns/*.php | wc -l`; the hidden ones: `grep -l "Inserter: no" patterns/*.php | wc -l`.
 - **Four style variations.** The default, Dark, Nili and Hajar.
@@ -182,7 +182,7 @@ Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط ر
 
 ## What it does not do
 
-- **It adds no features.** The free-shipping bar, WhatsApp button, business registration line, new riyal sign and visitor dark mode are in the companion plugin, [Mizan Tools](https://bysltan.com/themes/mizan-tools?lang=en). The theme is presentation only, as the WordPress.org theme guidelines ask.
+- **It adds no features.** The free-shipping bar, WhatsApp button, business registration line, new riyal sign and visitor dark mode are in the companion plugin, [Khazaf Tools](https://bysltan.com/themes/khazaf-tools?lang=en). The theme is presentation only, as the WordPress.org theme guidelines ask.
 - **It prints no SEO tags and no cookie notice.** Those belong to plugins you choose.
 - **It does not track, contact another site, or set a cookie.** WooCommerce itself sets cookies for the cart, the session and its Order Attribution feature; the last can be turned off in its settings.
 - **It does not carry the accessibility-ready tag yet.** It was built against WCAG 2.2 level AA and checked with axe and by keyboard. The tag is requested after testing with screen readers on real devices. The known limits of the WooCommerce blocks are listed under Accessibility in `readme.txt`.
@@ -210,34 +210,34 @@ Mizan Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط ر
 | `style.css` | The theme header, and the styles `theme.json` cannot hold |
 | `theme.json` | Design tokens: colors, type, spacing, radii and shadows |
 | `functions.php` | Loads styles and fonts; registers block styles and the pattern category |
-| `inc/admin-about.php` | The "About Mizan" screen under Appearance; information only |
+| `inc/admin-about.php` | The "About Khazaf" screen under Appearance; information only |
 | `templates/` | 17 templates for WordPress and WooCommerce |
 | `parts/` | Header, footer, checkout header and footer, mini-cart |
 | `patterns/` | 33 patterns, 10 of them hidden and used by the templates |
 | `styles/` | Style variations: `dark`, `nili`, `hajar` |
 | `assets/css/blocks/` | Styles for one block each, loaded when that block appears |
-| `assets/fonts/` | Cairo, Almarai and Mizan Digits, each with its license (SIL OFL 1.1) |
+| `assets/fonts/` | Cairo, Almarai and Khazaf Digits, each with its license (SIL OFL 1.1) |
 | `assets/images/` | Three drawings: the dallah, the mabkhara and the sadu rug |
-| `languages/` | `mizan-store.pot` and the Arabic `ar.po` and `ar.mo` |
+| `languages/` | `khazaf-store.pot` and the Arabic `ar.po` and `ar.mo` |
 | `tools/` | Development tools. Not in the package |
 | `.github/` | The image of this file. Not in the package |
 
 ### Translation
 
-Source strings are in English, in the `mizan-store` text domain. After any new string, from the root of a WordPress site with [WP-CLI](https://wp-cli.org/):
+Source strings are in English, in the `khazaf-store` text domain. After any new string, from the root of a WordPress site with [WP-CLI](https://wp-cli.org/):
 
 ```bash
-wp i18n make-pot wp-content/themes/mizan-store wp-content/themes/mizan-store/languages/mizan-store.pot --domain=mizan-store --exclude=tools
+wp i18n make-pot wp-content/themes/khazaf-store wp-content/themes/khazaf-store/languages/khazaf-store.pot --domain=khazaf-store --exclude=tools
 ```
 
 ```bash
-msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/mizan-store/languages/ar.po wp-content/themes/mizan-store/languages/mizan-store.pot
+msgmerge --update --no-wrap --no-fuzzy-matching wp-content/themes/khazaf-store/languages/ar.po wp-content/themes/khazaf-store/languages/khazaf-store.pot
 ```
 
 Translate what is new in `ar.po`, then:
 
 ```bash
-wp i18n make-mo wp-content/themes/mizan-store/languages
+wp i18n make-mo wp-content/themes/khazaf-store/languages
 ```
 
 WordPress loads `languages/ar.mo` from the theme folder. Once a language pack for the theme exists on translate.wordpress.org, it replaces the bundled file.
@@ -253,13 +253,13 @@ php tools/check-versions.php
 It compares the version number in every place it is written and fails if one differs.
 
 ```bash
-node /path/to/mizan-store/tools/check-woocommerce.mjs http://localhost:8881
+node /path/to/khazaf-store/tools/check-woocommerce.mjs http://localhost:8881
 ```
 
 It visits a running store, looks for every WooCommerce class the theme's CSS names, and lists the ones it did not find. Run it after each WooCommerce update, from a folder where [Playwright](https://playwright.dev/) is installed (`npm install playwright`). The top of the file explains its options.
 
 ```bash
-node /path/to/mizan-store/tools/check-pages.mjs http://localhost:8881
+node /path/to/khazaf-store/tools/check-pages.mjs http://localhost:8881
 ```
 
 It walks the site's pages at 320 and 1280 pixels and checks each for: one h1, no PHP or JavaScript error, no overflow past the screen, and no request to another site. It works with or without WooCommerce.
@@ -271,27 +271,27 @@ Then the [Theme Check](https://wordpress.org/plugins/theme-check/) plugin, under
 The package is built from the last commit only, so commit everything first. From the repository root:
 
 ```bash
-git archive --format=zip --prefix=mizan-store/ -o ../mizan-store.zip HEAD
+git archive --format=zip --prefix=khazaf-store/ -o ../khazaf-store.zip HEAD
 ```
 
 Then check it; this command must print nothing:
 
 ```bash
-unzip -l ../mizan-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
 ```
 
 What stays out of the package is listed in `.gitattributes` with `export-ignore`: this file, `tools/`, `.github/`, and the two working-instruction files.
 
 ### Releasing
 
-The number is raised in: `Version` in `style.css`, `Stable tag` and the changelog in `readme.txt`, `Project-Id-Version` in `languages/mizan-store.pot` and `languages/ar.po`, and the version line at the top of this file. `php tools/check-versions.php` checks them all.
+The number is raised in: `Version` in `style.css`, `Stable tag` and the changelog in `readme.txt`, `Project-Id-Version` in `languages/khazaf-store.pot` and `languages/ar.po`, and the version line at the top of this file. `php tools/check-versions.php` checks them all.
 
 ## License and credits
 
-Mizan Store WordPress Theme, Copyright 2026 Sultan. Distributed under the GNU General Public License, version 2 or any later version ([LICENSE](LICENSE)).
+Khazaf Store WordPress Theme, Copyright 2026 Sultan. Distributed under the GNU General Public License, version 2 or any later version ([LICENSE](LICENSE)).
 
 - Cairo and Almarai are under the SIL Open Font License 1.1; their licenses are in `assets/fonts/`.
-- Mizan Digits is a modified subset of Almarai under the same license, renamed as the license asks. `tools/build-digits-font.py` builds it.
+- Khazaf Digits is a modified subset of Almarai under the same license, renamed as the license asks. `tools/build-digits-font.py` builds it.
 - The drawings and icons are Sultan's work, under GPLv2 or later.
 - Details are in the Resources section of `readme.txt`.
 

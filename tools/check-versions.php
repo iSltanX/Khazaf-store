@@ -5,7 +5,7 @@
  *
  *   style.css                    Version
  *   readme.txt                   Stable tag, and the newest changelog entry
- *   languages/mizan-store.pot    Project-Id-Version
+ *   languages/khazaf-store.pot    Project-Id-Version
  *   languages/ar.po              Project-Id-Version
  *   README.md                    the version line of each language
  *
@@ -13,7 +13,7 @@
  * Exit code 0 when every place agrees, 1 when one differs or is missing.
  * Development tool only: it is left out of the theme zip.
  *
- * @package mizan-store
+ * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
@@ -22,7 +22,7 @@ if ( 'cli' !== PHP_SAPI ) {
 	exit( 1 );
 }
 
-$mizan_store_theme_dir = dirname( __DIR__ );
+$khazaf_store_theme_dir = dirname( __DIR__ );
 
 /**
  * Reads the first match of a pattern in a file.
@@ -31,7 +31,7 @@ $mizan_store_theme_dir = dirname( __DIR__ );
  * @param string $pattern Regular expression with the version in its first group.
  * @return string The version, or an empty string when the file or the match is missing.
  */
-function mizan_store_read_version( $file, $pattern ) {
+function khazaf_store_read_version( $file, $pattern ) {
 	$path = dirname( __DIR__ ) . '/' . $file;
 
 	if ( ! is_readable( $path ) ) {
@@ -41,30 +41,30 @@ function mizan_store_read_version( $file, $pattern ) {
 	return preg_match( $pattern, (string) file_get_contents( $path ), $match ) ? trim( $match[1] ) : '';
 }
 
-$mizan_store_places = array(
-	'style.css Version'                 => mizan_store_read_version( 'style.css', '/^[ \t\/*#@]*Version:(.*)$/mi' ),
-	'readme.txt Stable tag'             => mizan_store_read_version( 'readme.txt', '/^Stable tag:(.*)$/mi' ),
-	'readme.txt newest changelog entry' => mizan_store_read_version( 'readme.txt', '/^== Changelog ==\s+= ([0-9][^ =]*) =/m' ),
-	'languages/mizan-store.pot'         => mizan_store_read_version( 'languages/mizan-store.pot', '/^"Project-Id-Version: Mizan Store ([^\\\\"]+)/m' ),
-	'languages/ar.po'                   => mizan_store_read_version( 'languages/ar.po', '/^"Project-Id-Version: Mizan Store ([^\\\\"]+)/m' ),
-	'README.md (Arabic)'                => mizan_store_read_version( 'README.md', '/الإصدار ([0-9][0-9.]*[0-9])\s*$/mu' ),
-	'README.md (English)'               => mizan_store_read_version( 'README.md', '/^\s*Version ([0-9][0-9.]*[0-9])\s*$/m' ),
+$khazaf_store_places = array(
+	'style.css Version'                 => khazaf_store_read_version( 'style.css', '/^[ \t\/*#@]*Version:(.*)$/mi' ),
+	'readme.txt Stable tag'             => khazaf_store_read_version( 'readme.txt', '/^Stable tag:(.*)$/mi' ),
+	'readme.txt newest changelog entry' => khazaf_store_read_version( 'readme.txt', '/^== Changelog ==\s+= ([0-9][^ =]*) =/m' ),
+	'languages/khazaf-store.pot'         => khazaf_store_read_version( 'languages/khazaf-store.pot', '/^"Project-Id-Version: Khazaf Store ([^\\\\"]+)/m' ),
+	'languages/ar.po'                   => khazaf_store_read_version( 'languages/ar.po', '/^"Project-Id-Version: Khazaf Store ([^\\\\"]+)/m' ),
+	'README.md (Arabic)'                => khazaf_store_read_version( 'README.md', '/الإصدار ([0-9][0-9.]*[0-9])\s*$/mu' ),
+	'README.md (English)'               => khazaf_store_read_version( 'README.md', '/^\s*Version ([0-9][0-9.]*[0-9])\s*$/m' ),
 );
 
-$mizan_store_expected = $mizan_store_places['style.css Version'];
-$mizan_store_failed   = '' === $mizan_store_expected;
+$khazaf_store_expected = $khazaf_store_places['style.css Version'];
+$khazaf_store_failed   = '' === $khazaf_store_expected;
 
-foreach ( $mizan_store_places as $mizan_store_place => $mizan_store_found ) {
-	$mizan_store_ok     = '' !== $mizan_store_found && $mizan_store_found === $mizan_store_expected;
-	$mizan_store_failed = $mizan_store_failed || ! $mizan_store_ok;
+foreach ( $khazaf_store_places as $khazaf_store_place => $khazaf_store_found ) {
+	$khazaf_store_ok     = '' !== $khazaf_store_found && $khazaf_store_found === $khazaf_store_expected;
+	$khazaf_store_failed = $khazaf_store_failed || ! $khazaf_store_ok;
 
-	echo str_pad( $mizan_store_place . ':', 38 ) . ( '' !== $mizan_store_found ? $mizan_store_found : '(missing)' ) . ( $mizan_store_ok ? '' : '   <-- differs' ) . PHP_EOL;
+	echo str_pad( $khazaf_store_place . ':', 38 ) . ( '' !== $khazaf_store_found ? $khazaf_store_found : '(missing)' ) . ( $khazaf_store_ok ? '' : '   <-- differs' ) . PHP_EOL;
 }
 
-if ( $mizan_store_failed ) {
+if ( $khazaf_store_failed ) {
 	echo 'Mismatch: write the same version in every place before packaging.' . PHP_EOL;
 	exit( 1 );
 }
 
-echo 'OK: the version is ' . $mizan_store_expected . ' everywhere.' . PHP_EOL;
+echo 'OK: the version is ' . $khazaf_store_expected . ' everywhere.' . PHP_EOL;
 exit( 0 );

@@ -16,7 +16,7 @@
  *
  * Usage, from a folder where Playwright is installed (npm install playwright):
  *
- *   node /path/to/mizan-store/tools/check-pages.mjs <site-url> [more paths…]
+ *   node /path/to/khazaf-store/tools/check-pages.mjs <site-url> [more paths…]
  *
  * Exit code 0 when every page passed; 1 otherwise.
  */

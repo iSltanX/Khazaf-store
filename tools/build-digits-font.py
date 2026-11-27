@@ -1,5 +1,5 @@
 """
-Builds assets/fonts/mizan-digits/: the ten digits of Almarai, placed on the
+Builds assets/fonts/khazaf-digits/: the ten digits of Almarai, placed on the
 Arabic-Indic digit code points (U+0660 to U+0669), with its period and comma
 on the Arabic decimal and thousands separators (U+066B and U+066C).
 
@@ -27,9 +27,9 @@ from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = os.path.join(ROOT, 'assets', 'fonts', 'almarai')
-TARGET = os.path.join(ROOT, 'assets', 'fonts', 'mizan-digits')
+TARGET = os.path.join(ROOT, 'assets', 'fonts', 'khazaf-digits')
 
-FAMILY = 'Mizan Digits'
+FAMILY = 'Khazaf Digits'
 STYLES = {'400': 'Regular', '700': 'Bold'}
 NOTE = 'The ten digits, the period and the comma of Almarai, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators. Modified by Sultan, 2026.'
 
@@ -76,7 +76,7 @@ for weight, style in STYLES.items():
         names.setName(NOTE, 10, platform, encoding, language)
 
     font.flavor = 'woff2'
-    target = os.path.join(TARGET, 'mizan-digits-%s.woff2' % weight)
+    target = os.path.join(TARGET, 'khazaf-digits-%s.woff2' % weight)
     font.save(target)
     print('%s  %d bytes  %s' % (os.path.relpath(target, ROOT), os.path.getsize(target), sorted(TTFont(target).getBestCmap().items())[:2]))
 
@@ -84,5 +84,5 @@ for weight, style in STYLES.items():
 with open(os.path.join(SOURCE, 'OFL.txt'), encoding='utf-8') as handle:
     license_text = handle.read()
 with open(os.path.join(TARGET, 'OFL.txt'), 'w', encoding='utf-8') as handle:
-    handle.write('Mizan Digits: ' + NOTE + '\n' + license_text)
-print('assets/fonts/mizan-digits/OFL.txt')
+    handle.write('Khazaf Digits: ' + NOTE + '\n' + license_text)
+print('assets/fonts/khazaf-digits/OFL.txt')

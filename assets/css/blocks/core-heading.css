@@ -1,17 +1,17 @@
 /**
- * Heading block — "Line" style: the section head of Mizan.
+ * Heading block — "Line" style: the section head of Khazaf.
  * The heading text, then a saffron nuqta and a hairline that runs to the end
  * of the row. Meant for plain-text headings. The comments and reviews titles
  * take the same style (functions.php loads this file for their blocks too).
  */
 
-.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title) {
+.is-style-khazaf-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title) {
 	align-items: center;
 	display: flex;
 }
 
 /* The nuqta sits where the line starts. */
-.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::before {
+.is-style-khazaf-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::before {
 	background-color: var(--wp--preset--color--accent);
 	border-radius: 1px;
 	content: "";
@@ -23,7 +23,7 @@
 	width: 7px;
 }
 
-.is-style-mizan-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::after {
+.is-style-khazaf-line:is(.wp-block-heading, .wp-block-comments-title, .wp-block-woocommerce-product-reviews-title)::after {
 	background-color: var(--wp--preset--color--line-2);
 	content: "";
 	flex: 1 1 40px;

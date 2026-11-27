@@ -3,23 +3,23 @@
  * hairline, the review form built from the theme's fields and button.
  */
 
-.mizan-reviews .wp-block-woocommerce-product-review-template {
+.khazaf-reviews .wp-block-woocommerce-product-review-template {
 	list-style: none;
 	margin: var(--wp--preset--spacing--30) 0 0;
 	padding: 0;
 }
 
-.mizan-reviews .mizan-review {
+.khazaf-reviews .khazaf-review {
 	border-block-end: 1px solid var(--wp--preset--color--line);
 	padding-block: var(--wp--preset--spacing--40);
 }
 
-.mizan-reviews .wp-block-woocommerce-product-review-content > :last-child {
+.khazaf-reviews .wp-block-woocommerce-product-review-content > :last-child {
 	margin-block-end: 0;
 }
 
 /* Replies to a review hang on a thin line, like threaded comments. */
-.mizan-reviews .wp-block-woocommerce-product-review-template li > ol {
+.khazaf-reviews .wp-block-woocommerce-product-review-template li > ol {
 	border-inline-start: 1px solid var(--wp--preset--color--line-2);
 	list-style: none;
 	margin-block: 0;
@@ -27,26 +27,26 @@
 	padding-inline-start: var(--wp--preset--spacing--40);
 }
 
-.mizan-review-form {
+.khazaf-review-form {
 	margin-block-start: var(--wp--preset--spacing--60);
 }
 
-.mizan-review-form .comment-reply-title {
+.khazaf-review-form .comment-reply-title {
 	font-family: var(--wp--preset--font-family--cairo);
 	font-size: var(--wp--preset--font-size--x-large);
 	font-weight: 700;
 }
 
-.mizan-review-form .comment-form {
+.khazaf-review-form .comment-form {
 	display: grid;
 	gap: var(--wp--preset--spacing--30);
 }
 
-.mizan-review-form .comment-form > p {
+.khazaf-review-form .comment-form > p {
 	margin: 0;
 }
 
-.mizan-review-form label {
+.khazaf-review-form label {
 	display: block;
 	font-family: var(--wp--preset--font-family--cairo);
 	font-size: var(--wp--preset--font-size--small);
@@ -54,18 +54,18 @@
 	margin-block-end: 6px;
 }
 
-.mizan-review-form :is(input:not([type="checkbox"], [type="submit"], [type="radio"]), textarea) {
+.khazaf-review-form :is(input:not([type="checkbox"], [type="submit"], [type="radio"]), textarea) {
 	box-sizing: border-box;
 	width: 100%;
 }
 
-.mizan-review-form .comment-form-cookies-consent {
+.khazaf-review-form .comment-form-cookies-consent {
 	align-items: flex-start;
 	display: flex;
 	gap: var(--wp--preset--spacing--20);
 }
 
-.mizan-review-form .comment-form-cookies-consent label {
+.khazaf-review-form .comment-form-cookies-consent label {
 	color: var(--wp--preset--color--ink-2);
 	font-family: inherit;
 	font-weight: 400;

@@ -1,4 +1,4 @@
-=== Mizan Store ===
+=== Khazaf Store ===
 Contributors: bysltanx
 Requires at least: 7.1
 Tested up to: 7.1
@@ -11,7 +11,7 @@ A calm, honest block theme for WooCommerce, designed Arabic-first with full RTL 
 
 == Description ==
 
-Mizan Store is a block theme for online stores. It was designed in Arabic first and works just as well in left-to-right languages.
+Khazaf Store is a block theme for online stores. It was designed in Arabic first and works just as well in left-to-right languages.
 
 The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
 
@@ -46,7 +46,7 @@ To add your own headline, shipping terms, a story or customer quotes, edit Appea
 
 = Where do I write my shipping terms and my registration numbers? =
 
-In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. For a commercial registration and VAT number in the footer, the companion plugin Mizan Tools has a Business Trust Line block.
+In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. For a commercial registration and VAT number in the footer, the companion plugin Khazaf Tools has a Business Trust Line block.
 
 = How do I show "VAT included" under the price? =
 
@@ -88,7 +88,7 @@ WooCommerce disables an option only when no variation exists for it, not when th
 
 = Why does the quantity field show Western digits on a device that writes Arabic-Indic digits? =
 
-A browser draws number fields with the digits of the visitor's device, so a quantity would read "٤" beside a price written "140.00". The theme draws number fields with a small bundled font, Mizan Digits, that gives those digits the shape of the digits in your prices. To keep the device's digits, add this in Appearance > Editor > Styles > Additional CSS: `body input[type="number"] { font-family: inherit; }`
+A browser draws number fields with the digits of the visitor's device, so a quantity would read "٤" beside a price written "140.00". The theme draws number fields with a small bundled font, Khazaf Digits, that gives those digits the shape of the digits in your prices. To keep the device's digits, add this in Appearance > Editor > Styles > Additional CSS: `body input[type="number"] { font-family: inherit; }`
 
 == Accessibility ==
 
@@ -134,8 +134,8 @@ First release.
 
 == Copyright ==
 
-Mizan Store WordPress Theme, Copyright 2026 Sultan (https://bysltan.com/themes)
-Mizan Store is distributed under the terms of the GNU GPL v2 or later.
+Khazaf Store WordPress Theme, Copyright 2026 Sultan (https://bysltan.com/themes)
+Khazaf Store is distributed under the terms of the GNU GPL v2 or later.
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -167,23 +167,23 @@ License URI: https://openfontlicense.org/
 Source: https://fonts.google.com/specimen/Almarai
 Files: assets/fonts/almarai/ (Arabic and Latin subsets, weights 400 and 700)
 
-Mizan Digits
+Khazaf Digits
 A modified subset of Almarai: its ten digits, period and comma, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators, and renamed as the license asks. Used for number fields.
 Copyright 2018 Boutros International
 Copyright 2019 The Almarai Project Authors
 Modified by Sultan, 2026
 License: SIL Open Font License, Version 1.1
 License URI: https://openfontlicense.org/
-Files: assets/fonts/mizan-digits/ (weights 400 and 700)
+Files: assets/fonts/khazaf-digits/ (weights 400 and 700)
 
 Product drawings (dallah, mabkhara, sadu)
-Copyright 2026 Sultan, created for Mizan Store
+Copyright 2026 Sultan, created for Khazaf Store
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Files: assets/images/*.svg
 
 Line icons in patterns and CSS (truck, return, card, chat, lock, chevrons, arrows, tab bar)
-Copyright 2026 Sultan, drawn for Mizan Store
+Copyright 2026 Sultan, drawn for Khazaf Store
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 

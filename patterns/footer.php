@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Footer
- * Slug: mizan-store/footer
+ * Slug: khazaf-store/footer
  * Categories: footer
  * Block Types: core/template-part/footer
  * Keywords: footer, links, categories, policies
@@ -11,7 +11,7 @@
  * Links come from the site's own pages, so the footer works in any store
  * and never points to a page that does not exist.
  *
- * @package mizan-store
+ * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$mizan_store_link = static function ( $label, $url ) {
+$khazaf_store_link = static function ( $label, $url ) {
 	return '<!-- wp:navigation-link ' . wp_json_encode(
 		array(
 			'label' => $label,
@@ -31,55 +31,55 @@ $mizan_store_link = static function ( $label, $url ) {
 	) . ' /-->';
 };
 
-$mizan_store_page_link = static function ( $page_id ) use ( $mizan_store_link ) {
+$khazaf_store_page_link = static function ( $page_id ) use ( $khazaf_store_link ) {
 	$page_id = (int) $page_id;
 	if ( ! $page_id || 'publish' !== get_post_status( $page_id ) ) {
 		return '';
 	}
-	return $mizan_store_link( get_the_title( $page_id ), get_permalink( $page_id ) );
+	return $khazaf_store_link( get_the_title( $page_id ), get_permalink( $page_id ) );
 };
 
 // Help: the shopper's own pages.
-$mizan_store_help_links = array();
+$khazaf_store_help_links = array();
 if ( function_exists( 'wc_get_page_id' ) ) {
-	$mizan_store_help_links[] = $mizan_store_page_link( wc_get_page_id( 'myaccount' ) );
+	$khazaf_store_help_links[] = $khazaf_store_page_link( wc_get_page_id( 'myaccount' ) );
 	if ( 'publish' === get_post_status( wc_get_page_id( 'myaccount' ) ) ) {
-		$mizan_store_help_links[] = $mizan_store_link( __( 'Track your order', 'mizan-store' ), wc_get_endpoint_url( 'orders', '', wc_get_page_permalink( 'myaccount' ) ) );
+		$khazaf_store_help_links[] = $khazaf_store_link( __( 'Track your order', 'khazaf-store' ), wc_get_endpoint_url( 'orders', '', wc_get_page_permalink( 'myaccount' ) ) );
 	}
-	$mizan_store_help_links[] = $mizan_store_page_link( wc_get_page_id( 'cart' ) );
+	$khazaf_store_help_links[] = $khazaf_store_page_link( wc_get_page_id( 'cart' ) );
 }
-$mizan_store_help_links[] = $mizan_store_page_link( get_option( 'page_for_posts' ) );
-$mizan_store_help_links   = array_filter( $mizan_store_help_links );
+$khazaf_store_help_links[] = $khazaf_store_page_link( get_option( 'page_for_posts' ) );
+$khazaf_store_help_links   = array_filter( $khazaf_store_help_links );
 
 // Policies: returns, terms and privacy, when the store has them.
-$mizan_store_policy_links = array_filter(
+$khazaf_store_policy_links = array_filter(
 	array(
-		$mizan_store_page_link( get_option( 'woocommerce_refund_returns_page_id' ) ),
-		$mizan_store_page_link( get_option( 'woocommerce_terms_page_id' ) ),
-		$mizan_store_page_link( get_option( 'wp_page_for_privacy_policy' ) ),
+		$khazaf_store_page_link( get_option( 'woocommerce_refund_returns_page_id' ) ),
+		$khazaf_store_page_link( get_option( 'woocommerce_terms_page_id' ) ),
+		$khazaf_store_page_link( get_option( 'wp_page_for_privacy_policy' ) ),
 	)
 );
 
 // Shop: the top-level product categories in their set order, or blog categories without WooCommerce.
-$mizan_store_shop_taxonomy = taxonomy_exists( 'product_cat' ) ? 'product_cat' : 'category';
-$mizan_store_shop_terms    = get_terms(
+$khazaf_store_shop_taxonomy = taxonomy_exists( 'product_cat' ) ? 'product_cat' : 'category';
+$khazaf_store_shop_terms    = get_terms(
 	array(
-		'taxonomy'   => $mizan_store_shop_taxonomy,
+		'taxonomy'   => $khazaf_store_shop_taxonomy,
 		'parent'     => 0,
 		'hide_empty' => false,
 		'number'     => 6,
-		'exclude'    => array( (int) get_option( 'product_cat' === $mizan_store_shop_taxonomy ? 'default_product_cat' : 'default_category' ) ),
+		'exclude'    => array( (int) get_option( 'product_cat' === $khazaf_store_shop_taxonomy ? 'default_product_cat' : 'default_category' ) ),
 	)
 );
-$mizan_store_shop_links    = array();
-if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
-	foreach ( $mizan_store_shop_terms as $mizan_store_shop_term ) {
-		$mizan_store_shop_links[] = $mizan_store_link( $mizan_store_shop_term->name, get_term_link( $mizan_store_shop_term ) );
+$khazaf_store_shop_links    = array();
+if ( ! is_wp_error( $khazaf_store_shop_terms ) ) {
+	foreach ( $khazaf_store_shop_terms as $khazaf_store_shop_term ) {
+		$khazaf_store_shop_links[] = $khazaf_store_link( $khazaf_store_shop_term->name, get_term_link( $khazaf_store_shop_term ) );
 	}
 }
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Footer', 'block name', 'mizan-store' ); ?>"},"className":"mizan-footer","backgroundColor":"paper","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group mizan-footer has-paper-background-color has-background"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"56px"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Footer', 'block name', 'khazaf-store' ); ?>"},"className":"khazaf-footer","backgroundColor":"paper","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group khazaf-footer has-paper-background-color has-background"><!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"56px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:56px"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"34%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
 <div class="wp-block-column" style="flex-basis:34%"><!-- wp:site-title {"level":0,"style":{"typography":{"fontSize":"28px"}}} /-->
@@ -97,38 +97,38 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <!-- /wp:social-links --></div>
 <!-- /wp:column -->
 
-<?php if ( $mizan_store_shop_links ) : ?>
+<?php if ( $khazaf_store_shop_links ) : ?>
 <!-- wp:column {"style":{"spacing":{"blockGap":"14px"}}} -->
 <div class="wp-block-column"><!-- wp:heading {"fontSize":"medium"} -->
-<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Shop', 'mizan-store' ); ?></h2>
+<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Shop', 'khazaf-store' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Shop', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-	<?php echo implode( "\n\n", $mizan_store_shop_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Shop', 'khazaf-store' ); ?>","overlayMenu":"never","className":"khazaf-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
+	<?php echo implode( "\n\n", $khazaf_store_shop_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?>
 
-<?php if ( $mizan_store_help_links ) : ?>
+<?php if ( $khazaf_store_help_links ) : ?>
 <!-- wp:column {"style":{"spacing":{"blockGap":"14px"}}} -->
 <div class="wp-block-column"><!-- wp:heading {"fontSize":"medium"} -->
-<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Help', 'mizan-store' ); ?></h2>
+<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Help', 'khazaf-store' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Help', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-	<?php echo implode( "\n\n", $mizan_store_help_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Help', 'khazaf-store' ); ?>","overlayMenu":"never","className":"khazaf-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
+	<?php echo implode( "\n\n", $khazaf_store_help_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?>
 
-<?php if ( $mizan_store_policy_links ) : ?>
+<?php if ( $khazaf_store_policy_links ) : ?>
 <!-- wp:column {"style":{"spacing":{"blockGap":"14px"}}} -->
 <div class="wp-block-column"><!-- wp:heading {"fontSize":"medium"} -->
-<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Policies', 'mizan-store' ); ?></h2>
+<h2 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Policies', 'khazaf-store' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Policies', 'mizan-store' ); ?>","overlayMenu":"never","className":"mizan-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
-	<?php echo implode( "\n\n", $mizan_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
+<!-- wp:navigation {"ariaLabel":"<?php echo esc_attr__( 'Policies', 'khazaf-store' ); ?>","overlayMenu":"never","className":"khazaf-footer__list","style":{"spacing":{"blockGap":"10px"}},"fontSize":"small","layout":{"type":"flex","orientation":"vertical"}} -->
+	<?php echo implode( "\n\n", $khazaf_store_policy_links ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup built with wp_json_encode above. ?>
 <!-- /wp:navigation --></div>
 <!-- /wp:column -->
 <?php endif; ?></div>
@@ -138,8 +138,8 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <!-- wp:group {"style":{"border":{"top":{"color":"var:preset|color|line","width":"1px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="border-top-color:var(--wp--preset--color--line);border-top-width:1px"><!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"22px","bottom":"30px"},"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group alignwide" style="padding-top:22px;padding-bottom:30px"><!-- wp:group {"textColor":"ink-3","style":{"spacing":{"blockGap":"8px 22px"}},"fontSize":"x-small","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group has-ink-3-color has-text-color has-x-small-font-size"><!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"mizan-store/copyright"}}}} -->
-<p><?php echo esc_html( mizan_store_copyright_line() ); ?></p>
+<div class="wp-block-group has-ink-3-color has-text-color has-x-small-font-size"><!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"khazaf-store/copyright"}}}} -->
+<p><?php echo esc_html( khazaf_store_copyright_line() ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -148,8 +148,8 @@ if ( ! is_wp_error( $mizan_store_shop_terms ) ) {
 <?php
 printf(
 	/* translators: %s: Theme author name, linked to the author's website. */
-	esc_html__( 'Designed and developed by %s', 'mizan-store' ),
-	'<a href="' . esc_url( 'https://bysltan.com/themes' ) . '">' . esc_html__( 'Sultan', 'mizan-store' ) . '</a>'
+	esc_html__( 'Designed and developed by %s', 'khazaf-store' ),
+	'<a href="' . esc_url( 'https://bysltan.com/themes' ) . '">' . esc_html__( 'Sultan', 'khazaf-store' ) . '</a>'
 );
 ?>
 </p>

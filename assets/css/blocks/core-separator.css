@@ -2,14 +2,14 @@
  * Separator block — "Nuqta" style: a hairline with a saffron diamond at its center.
  */
 
-.wp-block-separator.is-style-mizan-nuqta {
+.wp-block-separator.is-style-khazaf-nuqta {
 	background-color: var(--wp--preset--color--line);
 	border: 0;
 	height: 1px;
 	overflow: visible;
 }
 
-.wp-block-separator.is-style-mizan-nuqta::after {
+.wp-block-separator.is-style-khazaf-nuqta::after {
 	background-color: var(--wp--preset--color--accent);
 	border-radius: 1px;
 	content: "";

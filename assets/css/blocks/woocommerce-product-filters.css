@@ -7,17 +7,17 @@
 
 /* Checkboxes get the field border, so the box itself can be seen (3:1 on the
    page color in every style). WooCommerce reads this variable. */
-.mizan-filters {
+.khazaf-filters {
 	--wc-product-filter-checkbox-list-option-element-border: var(--wp--preset--color--field);
 }
 
-.mizan-filters .mizan-filters__title {
+.khazaf-filters .khazaf-filters__title {
 	border-block-end: 1px solid var(--wp--preset--color--ink);
 	margin: 0;
 	padding-block-end: 14px;
 }
 
-.mizan-filters :is(
+.khazaf-filters :is(
 	.wp-block-woocommerce-product-filter-price,
 	.wp-block-woocommerce-product-filter-taxonomy,
 	.wp-block-woocommerce-product-filter-attribute,
@@ -29,16 +29,16 @@
 	padding-block: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
 }
 
-.mizan-filters .mizan-filter__title {
+.khazaf-filters .khazaf-filter__title {
 	margin-block: 0 var(--wp--preset--spacing--20);
 }
 
 /* Active filters on top, with "Clear all" as a quiet text button. */
-.mizan-filters .wp-block-woocommerce-product-filter-active {
+.khazaf-filters .wp-block-woocommerce-product-filter-active {
 	padding-block-start: var(--wp--preset--spacing--30);
 }
 
-.mizan-filters .wc-block-product-filter-clear-button .wp-element-button {
+.khazaf-filters .wc-block-product-filter-clear-button .wp-element-button {
 	background: transparent;
 	border: 0;
 	color: var(--wp--preset--color--ink);

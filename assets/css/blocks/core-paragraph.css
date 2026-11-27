@@ -3,7 +3,7 @@
  * Used for eyebrows and the announcement bar.
  */
 
-.wp-block-paragraph.is-style-mizan-nuqta::before {
+.wp-block-paragraph.is-style-khazaf-nuqta::before {
 	background-color: var(--wp--preset--color--accent);
 	border-radius: 1px;
 	content: "";

@@ -17,7 +17,7 @@
  *
  * Usage, from a folder where Playwright is installed (npm install playwright):
  *
- *   node /path/to/mizan-store/tools/check-woocommerce.mjs <store-url> [--order-url=<url>]
+ *   node /path/to/khazaf-store/tools/check-woocommerce.mjs <store-url> [--order-url=<url>]
  *
  * The store needs at least one simple product in stock. Nothing is bought: a
  * product is added to the cart of a throwaway browser session, and the

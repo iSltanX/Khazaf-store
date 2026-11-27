@@ -5,13 +5,13 @@
  * Ruled: faint horizontal rules every 48px, like a ledger page.
  */
 
-.wp-block-group.is-style-mizan-panel {
+.wp-block-group.is-style-khazaf-panel {
 	background-color: var(--wp--preset--color--surface);
 	border: 1px solid var(--wp--preset--color--line);
 	border-radius: var(--wp--preset--border-radius--lg);
 	padding: var(--wp--preset--spacing--40);
 }
 
-.wp-block-group.is-style-mizan-ruled {
+.wp-block-group.is-style-khazaf-ruled {
 	background-image: repeating-linear-gradient(to bottom, transparent 0 47px, var(--wp--preset--color--line) 47px 48px);
 }

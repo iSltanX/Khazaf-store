@@ -1,16 +1,16 @@
 /*
-Theme Name: Mizan Store
-Theme URI: https://bysltan.com/themes/mizan
+Theme Name: Khazaf Store
+Theme URI: https://bysltan.com/themes/khazaf
 Author: Sultan
 Author URI: https://bysltan.com/themes
-Description: Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce.
+Description: Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce.
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
 Version: 1.0.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: mizan-store
+Text Domain: khazaf-store
 Tags: e-commerce, grid-layout, one-column, wide-blocks, block-patterns, block-styles, custom-colors, editor-style, featured-images, full-site-editing, full-width-template, rtl-language-support, style-variations, template-editing, threaded-comments, translation-ready
 */
 
@@ -122,7 +122,7 @@ input[type="radio"] {
 
 /* The product search takes the free space between logo and actions, and is
    the first to give way when the row runs out of room. */
-.mizan-header__main > .mizan-header__search {
+.khazaf-header__main > .khazaf-header__search {
 	flex: 1 6 auto;
 	max-width: 620px;
 	min-width: 0;
@@ -130,17 +130,17 @@ input[type="radio"] {
 
 /* A long store name wraps onto a second line instead of pushing the account
    and the cart off the screen: the brand may shrink, the actions never do. */
-.mizan-header__brand {
+.khazaf-header__brand {
 	flex: 0 1 auto;
 	min-width: 0;
 }
 
-.mizan-header__brand > .wp-block-navigation,
-.mizan-header__actions {
+.khazaf-header__brand > .wp-block-navigation,
+.khazaf-header__actions {
 	flex: none;
 }
 
-.mizan-header__brand .wp-block-site-title {
+.khazaf-header__brand .wp-block-site-title {
 	line-height: 1.25;
 	min-width: 0;
 	overflow-wrap: anywhere;
@@ -149,19 +149,19 @@ input[type="radio"] {
 /* On phones the row tightens, so a short name and its nuqta stay on one line
    down to 320px. */
 @media (max-width: 480px) {
-	.mizan-header .mizan-header__main {
+	.khazaf-header .khazaf-header__main {
 		gap: 12px;
 	}
 }
 
 /* On phones the search gets its own row, shaped as a pill. */
-.mizan-header__search-row .wp-block-search__inside-wrapper {
+.khazaf-header__search-row .wp-block-search__inside-wrapper {
 	border-radius: 999px;
 	min-height: 48px;
 }
 
 /* Checkout header: "Back to cart" with a chevron pointing back. */
-.mizan-back-link a {
+.khazaf-back-link a {
 	align-items: center;
 	color: var(--wp--preset--color--ink);
 	display: inline-flex;
@@ -170,11 +170,11 @@ input[type="radio"] {
 	text-decoration: none;
 }
 
-.mizan-back-link a:hover {
+.khazaf-back-link a:hover {
 	text-decoration: underline;
 }
 
-.mizan-back-link a::before {
+.khazaf-back-link a::before {
 	background-color: currentColor;
 	content: "";
 	height: 18px;
@@ -184,11 +184,11 @@ input[type="radio"] {
 }
 
 /* The chevron points to the start: right in RTL, left in LTR. */
-.mizan-back-link a:dir(ltr)::before {
+.khazaf-back-link a:dir(ltr)::before {
 	transform: scaleX(-1);
 }
 
-.mizan-secure-note .mizan-icon {
+.khazaf-secure-note .khazaf-icon {
 	flex: none;
 }
 
@@ -198,15 +198,15 @@ input[type="radio"] {
    hairlines follow the grid in four, two or one columns.
    ========================================================================== */
 
-.mizan-trust__grid {
+.khazaf-trust__grid {
 	background-color: var(--wp--preset--color--line);
 }
 
-.mizan-trust__item {
+.khazaf-trust__item {
 	background-color: var(--wp--preset--color--paper);
 }
 
-.mizan-trust .mizan-icon {
+.khazaf-trust .khazaf-icon {
 	color: var(--wp--preset--color--ink);
 	flex: none;
 	margin-block-start: 2px;
@@ -216,29 +216,29 @@ input[type="radio"] {
    Footer (parts/footer.html → patterns/footer.php)
    ========================================================================== */
 
-.mizan-footer__list a {
+.khazaf-footer__list a {
 	color: var(--wp--preset--color--ink);
 	text-decoration: none;
 }
 
-.mizan-footer__list a:hover {
+.khazaf-footer__list a:hover {
 	text-decoration: underline;
 }
 
 /* Social icons in ink, not brand colors, so they follow the style variation. */
-.mizan-footer .wp-block-social-links.is-style-logos-only .wp-social-link {
+.khazaf-footer .wp-block-social-links.is-style-logos-only .wp-social-link {
 	color: var(--wp--preset--color--ink);
 }
 
 /* ==========================================================================
-   Section head (mizan_store_section_head_markup): "Line" heading + "View all"
+   Section head (khazaf_store_section_head_markup): "Line" heading + "View all"
    ========================================================================== */
 
-.mizan-section-head > .wp-block-heading {
+.khazaf-section-head > .wp-block-heading {
 	margin: 0;
 }
 
-.mizan-more-link a {
+.khazaf-more-link a {
 	align-items: center;
 	color: var(--wp--preset--color--ink);
 	display: inline-flex;
@@ -251,13 +251,13 @@ input[type="radio"] {
 	white-space: nowrap;
 }
 
-.mizan-more-link a:hover {
+.khazaf-more-link a:hover {
 	text-decoration: underline;
 	text-underline-offset: 6px;
 }
 
 /* Arrow toward the end of the line: left in RTL, right in LTR. */
-.mizan-more-link a::after {
+.khazaf-more-link a::after {
 	background-color: currentColor;
 	content: "";
 	flex: none;
@@ -267,42 +267,42 @@ input[type="radio"] {
 	width: 18px;
 }
 
-.mizan-more-link a:dir(ltr)::after {
+.khazaf-more-link a:dir(ltr)::after {
 	transform: scaleX(-1);
 }
 
 /* ==========================================================================
-   Product card (mizan_store_product_card_markup)
+   Product card (khazaf_store_product_card_markup)
    ========================================================================== */
 
-.mizan-card__media {
+.khazaf-card__media {
 	background-color: var(--wp--preset--color--media);
 	border-radius: var(--wp--preset--border-radius--sm);
 	overflow: hidden;
 }
 
-.mizan-card__media img {
+.khazaf-card__media img {
 	transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.wc-block-product:hover .mizan-card__media img {
+.wc-block-product:hover .khazaf-card__media img {
 	transform: scale(1.04);
 }
 
-.mizan-card__brand {
+.khazaf-card__brand {
 	color: var(--wp--preset--color--ink-3);
 	font-size: var(--wp--preset--font-size--x-small);
 	line-height: 1.4;
 	margin-block-start: var(--wp--preset--spacing--20);
 }
 
-.mizan-card__brand a {
+.khazaf-card__brand a {
 	color: inherit;
 	text-decoration: none;
 }
 
 /* Product names read in Almarai, two lines at most. */
-.mizan-card__title {
+.khazaf-card__title {
 	-webkit-box-orient: vertical;
 	display: -webkit-box;
 	font-family: var(--wp--preset--font-family--almarai);
@@ -316,28 +316,28 @@ input[type="radio"] {
 	overflow: hidden;
 }
 
-.mizan-card__title a {
+.khazaf-card__title a {
 	text-decoration: none;
 }
 
-.mizan-card__title a:hover {
+.khazaf-card__title a:hover {
 	text-decoration: underline;
 }
 
-.mizan-card__rating,
-.mizan-card__price {
+.khazaf-card__rating,
+.khazaf-card__price {
 	margin-block-start: 6px;
 }
 
-.mizan-card__price {
+.khazaf-card__price {
 	font-size: 18px;
 }
 
-.mizan-card__button {
+.khazaf-card__button {
 	margin-block-start: var(--wp--preset--spacing--20);
 }
 
-.mizan-card__button .wp-element-button {
+.khazaf-card__button .wp-element-button {
 	font-size: var(--wp--preset--font-size--small);
 	padding-block: 12px;
 }
@@ -345,7 +345,7 @@ input[type="radio"] {
 /* A discount badge is shown only beside the price it came down from. A
    variable product lists a price range with no earlier price, so its badge
    would announce a saving the shopper cannot check. */
-.wc-block-product:not(:has(.mizan-card__price del)) .mizan-card__media .wc-block-components-product-sale-badge {
+.wc-block-product:not(:has(.khazaf-card__price del)) .khazaf-card__media .wc-block-components-product-sale-badge {
 	display: none;
 }
 
@@ -366,7 +366,7 @@ input[type="radio"] {
    The main categories as tiles; subcategories stay on the category pages.
    ========================================================================== */
 
-.mizan-category-grid .wc-block-product-categories-list--depth-0 {
+.khazaf-category-grid .wc-block-product-categories-list--depth-0 {
 	display: grid;
 	gap: var(--wp--preset--spacing--40);
 	grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr));
@@ -375,12 +375,12 @@ input[type="radio"] {
 	padding: 0;
 }
 
-.mizan-category-grid .wc-block-product-categories-list--depth-1 {
+.khazaf-category-grid .wc-block-product-categories-list--depth-1 {
 	display: none;
 }
 
 /* The doubled class outranks WooCommerce's 50px thumbnail with physical margins. */
-.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item {
+.khazaf-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item {
 	display: flex;
 	flex-direction: column;
 	gap: 4px;
@@ -388,7 +388,7 @@ input[type="radio"] {
 	padding: 0;
 }
 
-.mizan-category-grid .wc-block-product-categories-list-item > a {
+.khazaf-category-grid .wc-block-product-categories-list-item > a {
 	color: var(--wp--preset--color--ink);
 	display: flex;
 	flex-direction: column;
@@ -398,11 +398,11 @@ input[type="radio"] {
 	text-decoration: none;
 }
 
-.mizan-category-grid .wc-block-product-categories-list-item > a:hover {
+.khazaf-category-grid .wc-block-product-categories-list-item > a:hover {
 	text-decoration: underline;
 }
 
-.mizan-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item__image {
+.khazaf-category-grid.wp-block-woocommerce-product-categories .wc-block-product-categories-list-item__image {
 	aspect-ratio: 1;
 	background-color: var(--wp--preset--color--media);
 	border: 0;
@@ -414,13 +414,13 @@ input[type="radio"] {
 	width: 100%;
 }
 
-.mizan-category-grid .wc-block-product-categories-list-item__image img {
+.khazaf-category-grid .wc-block-product-categories-list-item__image img {
 	height: 100%;
 	object-fit: contain;
 	width: 100%;
 }
 
-.mizan-category-grid .wc-block-product-categories-list-item-count {
+.khazaf-category-grid .wc-block-product-categories-list-item-count {
 	color: var(--wp--preset--color--ink-3);
 	font-size: var(--wp--preset--font-size--x-small);
 }
@@ -437,7 +437,7 @@ input[type="radio"] {
    reading it: inset-block-end: var(--site-bottom-bar-height, 0px).
    ========================================================================== */
 
-.mizan-tabbar {
+.khazaf-tabbar {
 	inset-block-end: 0;
 	inset-inline: 0;
 	padding-block-end: env(safe-area-inset-bottom, 0px);
@@ -446,33 +446,33 @@ input[type="radio"] {
 }
 
 @media (max-width: 782px) {
-	:root:has(.mizan-tabbar) {
+	:root:has(.khazaf-tabbar) {
 		--site-bottom-bar-height: calc(69px + env(safe-area-inset-bottom, 0px));
 		scroll-padding-block-end: var(--site-bottom-bar-height);
 	}
 
-	body:has(.mizan-tabbar) {
+	body:has(.khazaf-tabbar) {
 		padding-block-end: var(--site-bottom-bar-height);
 	}
 }
 
-.mizan-tabbar__nav,
-.mizan-tabbar__nav .wp-block-navigation__container {
+.khazaf-tabbar__nav,
+.khazaf-tabbar__nav .wp-block-navigation__container {
 	width: 100%;
 }
 
 /* Five tabs share the width of the screen equally, down to 320px: no gap
    between them, and each may be narrower than its 56px height. */
-.mizan-tabbar__nav .wp-block-navigation__container {
+.khazaf-tabbar__nav .wp-block-navigation__container {
 	gap: 0;
 }
 
-.mizan-tab {
+.khazaf-tab {
 	flex: 1 1 0;
 	min-width: 0;
 }
 
-.mizan-tab .wp-block-navigation-item__content {
+.khazaf-tab .wp-block-navigation-item__content {
 	align-items: center;
 	box-sizing: border-box;
 	display: flex;
@@ -486,49 +486,49 @@ input[type="radio"] {
 	width: 100%;
 }
 
-.mizan-tab .wp-block-navigation-item__label {
+.khazaf-tab .wp-block-navigation-item__label {
 	max-width: 100%;
 	overflow-wrap: anywhere;
 }
 
-.mizan-tab .wp-block-navigation-item__content:hover {
+.khazaf-tab .wp-block-navigation-item__content:hover {
 	text-decoration: none;
 }
 
-.mizan-tab .wp-block-navigation-item__content::before {
+.khazaf-tab .wp-block-navigation-item__content::before {
 	background-color: currentColor;
 	content: "";
 	height: 24px;
-	-webkit-mask: var(--mizan-tab-icon) center / contain no-repeat;
-	mask: var(--mizan-tab-icon) center / contain no-repeat;
+	-webkit-mask: var(--khazaf-tab-icon) center / contain no-repeat;
+	mask: var(--khazaf-tab-icon) center / contain no-repeat;
 	width: 24px;
 }
 
-.mizan-tab--home {
-	--mizan-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M4 10.5L12 4l8 6.5V20h-5.5v-6h-5v6H4V10.5Z'/%3E%3C/svg%3E");
+.khazaf-tab--home {
+	--khazaf-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M4 10.5L12 4l8 6.5V20h-5.5v-6h-5v6H4V10.5Z'/%3E%3C/svg%3E");
 }
 
-.mizan-tab--shop {
-	--mizan-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13v7M13 16.5h7'/%3E%3C/svg%3E");
+.khazaf-tab--shop {
+	--khazaf-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13v7M13 16.5h7'/%3E%3C/svg%3E");
 }
 
-.mizan-tab--search {
-	--mizan-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M10.5 18a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15ZM21 21l-5.2-5.2'/%3E%3C/svg%3E");
+.khazaf-tab--search {
+	--khazaf-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M10.5 18a7.5 7.5 0 1 0 0-15 7.5 7.5 0 0 0 0 15ZM21 21l-5.2-5.2'/%3E%3C/svg%3E");
 }
 
-.mizan-tab--cart {
-	--mizan-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12.5H6L5 8ZM9 8V6.5a3 3 0 0 1 6 0V8'/%3E%3C/svg%3E");
+.khazaf-tab--cart {
+	--khazaf-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12.5H6L5 8ZM9 8V6.5a3 3 0 0 1 6 0V8'/%3E%3C/svg%3E");
 }
 
-.mizan-tab--account {
-	--mizan-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0'/%3E%3C/svg%3E");
+.khazaf-tab--account {
+	--khazaf-tab-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0'/%3E%3C/svg%3E");
 }
 
 /* ==========================================================================
    Brands row (patterns/brands-row.php): each maker as a ruled chip
    ========================================================================== */
 
-.mizan-brands .wp-block-term-name a {
+.khazaf-brands .wp-block-term-name a {
 	align-items: center;
 	border: 1px solid var(--wp--preset--color--line-2);
 	border-radius: var(--wp--preset--border-radius--pill);
@@ -543,7 +543,7 @@ input[type="radio"] {
 	transition: border-color var(--wp--custom--transition);
 }
 
-.mizan-brands .wp-block-term-name a:hover {
+.khazaf-brands .wp-block-term-name a:hover {
 	border-color: var(--wp--preset--color--ink);
 }
 
@@ -551,7 +551,7 @@ input[type="radio"] {
    Testimonials (patterns/testimonials.php)
    ========================================================================== */
 
-.mizan-stars {
+.khazaf-stars {
 	color: var(--wp--preset--color--accent-ink);
 	font-size: 15px;
 	line-height: 1;
@@ -774,35 +774,35 @@ address {
    ========================================================================== */
 
 /* Post cards: the image on the media ground, a slow zoom on hover. */
-.mizan-post-card__media {
+.khazaf-post-card__media {
 	background-color: var(--wp--preset--color--media);
 	border-radius: var(--wp--preset--border-radius--sm);
 	overflow: hidden;
 }
 
-.mizan-post-card__media img {
+.khazaf-post-card__media img {
 	transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.mizan-post-card:hover .mizan-post-card__media img {
+.khazaf-post-card:hover .khazaf-post-card__media img {
 	transform: scale(1.03);
 }
 
 /* Date · author: a middle dot between the meta items, silent for screen readers. */
-.mizan-entry__meta > * + *::before {
+.khazaf-entry__meta > * + *::before {
 	color: var(--wp--preset--color--ink-3);
 	content: "·";
 	content: "·" / "";
 	margin-inline-end: var(--wp--preset--spacing--20);
 }
 
-.mizan-entry__meta a {
+.khazaf-entry__meta a {
 	color: inherit;
 }
 
 /* A short measure that starts at the start of the line, also inside a
    constrained layout (whose auto margins would center it). */
-.mizan-measure.mizan-measure {
+.khazaf-measure.khazaf-measure {
 	margin-inline-end: auto !important;
 	margin-inline-start: 0 !important;
 	max-width: 560px;
@@ -815,33 +815,33 @@ address {
 /* A browser draws a number field with the digits of the visitor's system,
    not the page's: where the system writes Arabic-Indic digits, a quantity of
    4 reads "٤" beside prices written "140.00". No CSS property changes that,
-   but the font can. Mizan Digits holds the ten digits of Almarai on the
+   but the font can. Khazaf Digits holds the ten digits of Almarai on the
    Arabic-Indic code points, its period and comma on the Arabic separators,
    and nothing else, so a number field reads like the prices around it. A
    browser fetches it only when it has such a digit to draw. Built by
    tools/build-digits-font.py. */
 @font-face {
 	font-display: block;
-	font-family: "Mizan Digits";
+	font-family: "Khazaf Digits";
 	font-style: normal;
 	font-weight: 400;
-	src: url("assets/fonts/mizan-digits/mizan-digits-400.woff2") format("woff2");
+	src: url("assets/fonts/khazaf-digits/khazaf-digits-400.woff2") format("woff2");
 	unicode-range: U+0660-0669, U+066B-066C;
 }
 
 @font-face {
 	font-display: block;
-	font-family: "Mizan Digits";
+	font-family: "Khazaf Digits";
 	font-style: normal;
 	font-weight: 700;
-	src: url("assets/fonts/mizan-digits/mizan-digits-700.woff2") format("woff2");
+	src: url("assets/fonts/khazaf-digits/khazaf-digits-700.woff2") format("woff2");
 	unicode-range: U+0660-0669, U+066B-066C;
 }
 
 /* The second font is the one the page already uses: functions.php passes it
-   in --mizan-store-body-font, since "inherit" cannot sit in a font list. */
+   in --khazaf-store-body-font, since "inherit" cannot sit in a font list. */
 input[type="number"] {
-	font-family: "Mizan Digits", var(--mizan-store-body-font, var(--wp--preset--font-family--almarai));
+	font-family: "Khazaf Digits", var(--khazaf-store-body-font, var(--wp--preset--font-family--almarai));
 }
 
 /* ==========================================================================

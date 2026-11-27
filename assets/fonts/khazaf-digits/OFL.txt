@@ -1,4 +1,4 @@
-Mizan Digits: The ten digits, the period and the comma of Almarai, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators. Modified by Sultan, 2026.
+Khazaf Digits: The ten digits, the period and the comma of Almarai, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators. Modified by Sultan, 2026.
 Copyright 2019 The Almarai Project Authors (https://github.com/JuergenWillrodt/Almarai)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

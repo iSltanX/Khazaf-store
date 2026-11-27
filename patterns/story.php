@@ -1,13 +1,13 @@
 <?php
 /**
  * Title: Craft story
- * Slug: mizan-store/story
- * Categories: mizan-store, about, featured
+ * Slug: khazaf-store/story
+ * Categories: khazaf-store, about, featured
  * Keywords: story, craft, makers, about, collection
  * Description: A picture beside a short story about how a collection is made, with three facts and a link to the collection.
  * Viewport width: 1440
  *
- * @package mizan-store
+ * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
@@ -17,45 +17,45 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 ?>
-<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Craft story', 'block name', 'mizan-store' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Craft story', 'block name', 'khazaf-store' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|70"}}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"50%","style":{"spacing":{"blockGap":"var:preset|spacing|30"}}} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:paragraph {"className":"is-style-mizan-nuqta","textColor":"ink-2","fontSize":"x-small","fontFamily":"cairo","style":{"typography":{"fontWeight":"700"}}} -->
-<p class="is-style-mizan-nuqta has-ink-2-color has-text-color has-cairo-font-family has-x-small-font-size" style="font-weight:700"><?php esc_html_e( 'A short line above the heading', 'mizan-store' ); ?></p>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:paragraph {"className":"is-style-khazaf-nuqta","textColor":"ink-2","fontSize":"x-small","fontFamily":"cairo","style":{"typography":{"fontWeight":"700"}}} -->
+<p class="is-style-khazaf-nuqta has-ink-2-color has-text-color has-cairo-font-family has-x-small-font-size" style="font-weight:700"><?php esc_html_e( 'A short line above the heading', 'khazaf-store' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"fontSize":"xxx-large"} -->
-<h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Write the heading of your story here', 'mizan-store' ); ?></h2>
+<h2 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Write the heading of your story here', 'khazaf-store' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"ink-2"} -->
-<p class="has-ink-2-color has-text-color"><?php esc_html_e( 'Tell how your products are made and what sets them apart.', 'mizan-store' ); ?></p>
+<p class="has-ink-2-color has-text-color"><?php esc_html_e( 'Tell how your products are made and what sets them apart.', 'khazaf-store' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:list {"className":"is-style-mizan-nuqta"} -->
-<ul class="wp-block-list is-style-mizan-nuqta"><!-- wp:list-item -->
-<li><?php esc_html_e( 'A fact about your materials.', 'mizan-store' ); ?></li>
+<!-- wp:list {"className":"is-style-khazaf-nuqta"} -->
+<ul class="wp-block-list is-style-khazaf-nuqta"><!-- wp:list-item -->
+<li><?php esc_html_e( 'A fact about your materials.', 'khazaf-store' ); ?></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><?php esc_html_e( 'A fact about how you make it.', 'mizan-store' ); ?></li>
+<li><?php esc_html_e( 'A fact about how you make it.', 'khazaf-store' ); ?></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><?php esc_html_e( 'A fact about the time it takes.', 'mizan-store' ); ?></li>
+<li><?php esc_html_e( 'A fact about the time it takes.', 'khazaf-store' ); ?></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( mizan_store_shop_url() ); ?>"><?php esc_html_e( 'Explore the collection', 'mizan-store' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( khazaf_store_shop_url() ); ?>"><?php esc_html_e( 'Explore the collection', 'khazaf-store' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:image {"aspectRatio":"3/2","scale":"cover","sizeSlug":"full","linkDestination":"none","style":{"border":{"radius":"var:preset|border-radius|sm"}}} -->
-<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/sadu.svg' ) ); ?>" alt="<?php echo esc_attr__( 'A drawing of a Sadu rug', 'mizan-store' ); ?>" style="border-radius:var(--wp--preset--border-radius--sm);aspect-ratio:3/2;object-fit:cover"/></figure>
+<figure class="wp-block-image size-full has-custom-border"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/sadu.svg' ) ); ?>" alt="<?php echo esc_attr__( 'A drawing of a Sadu rug', 'khazaf-store' ); ?>" style="border-radius:var(--wp--preset--border-radius--sm);aspect-ratio:3/2;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

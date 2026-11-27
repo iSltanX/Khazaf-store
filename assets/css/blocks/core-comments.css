@@ -5,18 +5,18 @@
  */
 
 /* One hairline under each comment; the line is the separator, not a card. */
-.mizan-comments .mizan-comment {
+.khazaf-comments .khazaf-comment {
 	border-block-end: 1px solid var(--wp--preset--color--line);
 	padding-block: var(--wp--preset--spacing--40);
 }
 
-.mizan-comments .mizan-comment__body {
+.khazaf-comments .khazaf-comment__body {
 	min-width: 0;
 }
 
 /* Replies: indented under their parent, with a line marking the thread.
    The comment template prints replies as a plain nested ol. */
-.mizan-comments .wp-block-comment-template li > ol {
+.khazaf-comments .wp-block-comment-template li > ol {
 	border-inline-start: 1px solid var(--wp--preset--color--line-2);
 	list-style: none;
 	margin-block: 0;
@@ -24,27 +24,27 @@
 	padding-inline-start: var(--wp--preset--spacing--40);
 }
 
-.mizan-comments .wp-block-comment-author-name a,
-.mizan-comments .wp-block-comment-date a {
+.khazaf-comments .wp-block-comment-author-name a,
+.khazaf-comments .wp-block-comment-date a {
 	color: inherit;
 	text-decoration: none;
 }
 
-.mizan-comments .wp-block-comment-author-name a:hover,
-.mizan-comments .wp-block-comment-date a:hover {
+.khazaf-comments .wp-block-comment-author-name a:hover,
+.khazaf-comments .wp-block-comment-date a:hover {
 	text-decoration: underline;
 }
 
-.mizan-comments .wp-block-comment-content > :first-child {
+.khazaf-comments .wp-block-comment-content > :first-child {
 	margin-block-start: 0;
 }
 
-.mizan-comments .wp-block-comment-content > :last-child {
+.khazaf-comments .wp-block-comment-content > :last-child {
 	margin-block-end: 0;
 }
 
 /* Comments held for moderation say so in the theme's warning colors. */
-.mizan-comments .comment-awaiting-moderation {
+.khazaf-comments .comment-awaiting-moderation {
 	background-color: var(--wp--preset--color--warning-soft);
 	border-radius: var(--wp--preset--border-radius--xs);
 	color: var(--wp--preset--color--warning);
@@ -53,7 +53,7 @@
 	padding: 2px 8px;
 }
 
-.mizan-comment__actions a {
+.khazaf-comment__actions a {
 	align-items: center;
 	display: inline-flex;
 	font-family: var(--wp--preset--font-family--cairo);
@@ -65,36 +65,36 @@
    Reply form
    ========================================================================== */
 
-.mizan-comments .comment-respond {
+.khazaf-comments .comment-respond {
 	margin-block-start: var(--wp--preset--spacing--60);
 }
 
-.mizan-comments .comment-reply-title {
+.khazaf-comments .comment-reply-title {
 	font-size: var(--wp--preset--font-size--x-large);
 	margin-block: 0 var(--wp--preset--spacing--20);
 }
 
-.mizan-comments .comment-reply-title small {
+.khazaf-comments .comment-reply-title small {
 	font-size: var(--wp--preset--font-size--small);
 	margin-inline-start: var(--wp--preset--spacing--20);
 }
 
-.mizan-comments .comment-form {
+.khazaf-comments .comment-form {
 	display: grid;
 	gap: var(--wp--preset--spacing--30);
 }
 
-.mizan-comments .comment-form > p {
+.khazaf-comments .comment-form > p {
 	margin: 0;
 }
 
-.mizan-comments .comment-notes,
-.mizan-comments .logged-in-as {
+.khazaf-comments .comment-notes,
+.khazaf-comments .logged-in-as {
 	color: var(--wp--preset--color--ink-2);
 	font-size: var(--wp--preset--font-size--small);
 }
 
-.mizan-comments .comment-form label {
+.khazaf-comments .comment-form label {
 	display: block;
 	font-family: var(--wp--preset--font-family--cairo);
 	font-size: var(--wp--preset--font-size--small);
@@ -102,31 +102,31 @@
 	margin-block-end: 6px;
 }
 
-.mizan-comments .comment-form :is(input:not([type="checkbox"], [type="submit"]), textarea) {
+.khazaf-comments .comment-form :is(input:not([type="checkbox"], [type="submit"]), textarea) {
 	box-sizing: border-box;
 	width: 100%;
 }
 
-.mizan-comments .comment-form-cookies-consent {
+.khazaf-comments .comment-form-cookies-consent {
 	align-items: flex-start;
 	display: flex;
 	gap: var(--wp--preset--spacing--20);
 }
 
-.mizan-comments .comment-form-cookies-consent input {
+.khazaf-comments .comment-form-cookies-consent input {
 	flex: none;
 	height: 20px;
 	margin: 3px 0 0;
 	width: 20px;
 }
 
-.mizan-comments .comment-form-cookies-consent label {
+.khazaf-comments .comment-form-cookies-consent label {
 	color: var(--wp--preset--color--ink-2);
 	font-family: inherit;
 	font-weight: 400;
 	margin: 0;
 }
 
-.mizan-comments .form-submit {
+.khazaf-comments .form-submit {
 	margin-block-start: var(--wp--preset--spacing--10);
 }

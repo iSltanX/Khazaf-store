@@ -1,12 +1,12 @@
 <?php
 /**
- * Mizan Store functions and definitions.
+ * Khazaf Store functions and definitions.
  *
  * Presentation only: styles, block styles and the pattern category.
  * Store features (riyal symbol, free-shipping bar, dark-mode toggle…)
- * live in the optional Mizan Tools plugin.
+ * live in the optional Khazaf Tools plugin.
  *
- * @package mizan-store
+ * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>
  * @license GPL-2.0-or-later
  */
@@ -15,27 +15,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-if ( ! function_exists( 'mizan_store_setup' ) ) :
+if ( ! function_exists( 'khazaf_store_setup' ) ) :
 	/**
 	 * Sets up theme support and the editor stylesheet.
 	 *
 	 * @return void
 	 */
-	function mizan_store_setup() {
+	function khazaf_store_setup() {
 		add_editor_style( 'style.css' );
 	}
 endif;
-add_action( 'after_setup_theme', 'mizan_store_setup' );
+add_action( 'after_setup_theme', 'khazaf_store_setup' );
 
-if ( ! function_exists( 'mizan_store_enqueue_styles' ) ) :
+if ( ! function_exists( 'khazaf_store_enqueue_styles' ) ) :
 	/**
 	 * Enqueues the theme stylesheet on the front end.
 	 *
 	 * @return void
 	 */
-	function mizan_store_enqueue_styles() {
+	function khazaf_store_enqueue_styles() {
 		wp_enqueue_style(
-			'mizan-store-style',
+			'khazaf-store-style',
 			get_parent_theme_file_uri( 'style.css' ),
 			array(),
 			wp_get_theme( get_template() )->get( 'Version' )
@@ -50,13 +50,13 @@ if ( ! function_exists( 'mizan_store_enqueue_styles' ) ) :
 		$body_font = wp_get_global_styles( array( 'typography', 'fontFamily' ) );
 
 		if ( is_string( $body_font ) && '' !== trim( $body_font ) && ! preg_match( '/[;{}<>\\\\]/', $body_font ) ) {
-			wp_add_inline_style( 'mizan-store-style', ':root{--mizan-store-body-font:' . wp_strip_all_tags( $body_font ) . '}' );
+			wp_add_inline_style( 'khazaf-store-style', ':root{--khazaf-store-body-font:' . wp_strip_all_tags( $body_font ) . '}' );
 		}
 	}
 endif;
-add_action( 'wp_enqueue_scripts', 'mizan_store_enqueue_styles' );
+add_action( 'wp_enqueue_scripts', 'khazaf_store_enqueue_styles' );
 
-if ( ! function_exists( 'mizan_store_preload_fonts' ) ) :
+if ( ! function_exists( 'khazaf_store_preload_fonts' ) ) :
 	/**
 	 * Preloads the theme's font files for the script of the site language, so
 	 * the first paint already uses Cairo and Almarai instead of swapping them
@@ -70,7 +70,7 @@ if ( ! function_exists( 'mizan_store_preload_fonts' ) ) :
 	 * @param array $resources Resources to preload.
 	 * @return array
 	 */
-	function mizan_store_preload_fonts( $resources ) {
+	function khazaf_store_preload_fonts( $resources ) {
 		$subsets       = array( 'latin' );
 		$arabic_script = array( 'ar', 'ary', 'arq', 'azb', 'bal', 'ckb', 'fa', 'haz', 'ps', 'sd', 'skr', 'ug', 'ur' );
 
@@ -92,9 +92,9 @@ if ( ! function_exists( 'mizan_store_preload_fonts' ) ) :
 		return $resources;
 	}
 endif;
-add_filter( 'wp_preload_resources', 'mizan_store_preload_fonts' );
+add_filter( 'wp_preload_resources', 'khazaf_store_preload_fonts' );
 
-if ( ! function_exists( 'mizan_store_enqueue_block_styles' ) ) :
+if ( ! function_exists( 'khazaf_store_enqueue_block_styles' ) ) :
 	/**
 	 * Loads each block's stylesheet only on pages where that block appears,
 	 * in the editor as well as on the front end.
@@ -105,7 +105,7 @@ if ( ! function_exists( 'mizan_store_enqueue_block_styles' ) ) :
 	 *
 	 * @return void
 	 */
-	function mizan_store_enqueue_block_styles() {
+	function khazaf_store_enqueue_block_styles() {
 		$blocks = array(
 			'core/button'                            => 'core/button',
 			'core/comments'                          => 'core/comments',
@@ -155,7 +155,7 @@ if ( ! function_exists( 'mizan_store_enqueue_block_styles' ) ) :
 			wp_enqueue_block_style(
 				$block_name,
 				array(
-					'handle' => 'mizan-store-' . $slug,
+					'handle' => 'khazaf-store-' . $slug,
 					'src'    => get_parent_theme_file_uri( $file ),
 					'path'   => get_parent_theme_file_path( $file ),
 					'ver'    => $version,
@@ -164,9 +164,9 @@ if ( ! function_exists( 'mizan_store_enqueue_block_styles' ) ) :
 		}
 	}
 endif;
-add_action( 'init', 'mizan_store_enqueue_block_styles' );
+add_action( 'init', 'khazaf_store_enqueue_block_styles' );
 
-if ( ! function_exists( 'mizan_store_mini_cart_part_area' ) ) :
+if ( ! function_exists( 'khazaf_store_mini_cart_part_area' ) ) :
 	/**
 	 * Files the Mini-Cart template part under WooCommerce's own "mini-cart"
 	 * area, but only while WooCommerce is active.
@@ -178,7 +178,7 @@ if ( ! function_exists( 'mizan_store_mini_cart_part_area' ) ) :
 	 * @param WP_Theme_JSON_Data $theme_json The theme's theme.json data.
 	 * @return WP_Theme_JSON_Data
 	 */
-	function mizan_store_mini_cart_part_area( $theme_json ) {
+	function khazaf_store_mini_cart_part_area( $theme_json ) {
 		if ( ! class_exists( 'WooCommerce' ) ) {
 			return $theme_json;
 		}
@@ -194,7 +194,7 @@ if ( ! function_exists( 'mizan_store_mini_cart_part_area' ) ) :
 
 		$parts[] = array(
 			'name'  => 'mini-cart',
-			'title' => _x( 'Mini-Cart', 'Template part name', 'mizan-store' ),
+			'title' => _x( 'Mini-Cart', 'Template part name', 'khazaf-store' ),
 			'area'  => 'mini-cart',
 		);
 
@@ -206,32 +206,32 @@ if ( ! function_exists( 'mizan_store_mini_cart_part_area' ) ) :
 		);
 	}
 endif;
-add_filter( 'wp_theme_json_data_theme', 'mizan_store_mini_cart_part_area' );
+add_filter( 'wp_theme_json_data_theme', 'khazaf_store_mini_cart_part_area' );
 
-if ( ! function_exists( 'mizan_store_register_block_styles' ) ) :
+if ( ! function_exists( 'khazaf_store_register_block_styles' ) ) :
 	/**
 	 * Registers the theme's block style variations.
 	 * Their CSS lives in the matching assets/css/blocks/ file.
 	 *
 	 * @return void
 	 */
-	function mizan_store_register_block_styles() {
+	function khazaf_store_register_block_styles() {
 		$styles = array(
 			'core/heading'   => array(
-				'mizan-line' => _x( 'Line', 'block style', 'mizan-store' ),
+				'khazaf-line' => _x( 'Line', 'block style', 'khazaf-store' ),
 			),
 			'core/group'     => array(
-				'mizan-panel' => _x( 'Panel', 'block style', 'mizan-store' ),
-				'mizan-ruled' => _x( 'Ruled', 'block style', 'mizan-store' ),
+				'khazaf-panel' => _x( 'Panel', 'block style', 'khazaf-store' ),
+				'khazaf-ruled' => _x( 'Ruled', 'block style', 'khazaf-store' ),
 			),
 			'core/list'      => array(
-				'mizan-nuqta' => _x( 'Nuqta bullets', 'block style', 'mizan-store' ),
+				'khazaf-nuqta' => _x( 'Nuqta bullets', 'block style', 'khazaf-store' ),
 			),
 			'core/paragraph' => array(
-				'mizan-nuqta' => _x( 'Nuqta', 'block style', 'mizan-store' ),
+				'khazaf-nuqta' => _x( 'Nuqta', 'block style', 'khazaf-store' ),
 			),
 			'core/separator' => array(
-				'mizan-nuqta' => _x( 'Nuqta', 'block style', 'mizan-store' ),
+				'khazaf-nuqta' => _x( 'Nuqta', 'block style', 'khazaf-store' ),
 			),
 		);
 
@@ -248,23 +248,23 @@ if ( ! function_exists( 'mizan_store_register_block_styles' ) ) :
 		}
 	}
 endif;
-add_action( 'init', 'mizan_store_register_block_styles' );
+add_action( 'init', 'khazaf_store_register_block_styles' );
 
-if ( ! function_exists( 'mizan_store_block_attrs' ) ) :
+if ( ! function_exists( 'khazaf_store_block_attrs' ) ) :
 	/**
 	 * Encodes block attributes for a block comment inside a pattern file.
 	 *
 	 * @param array $attrs Block attributes.
 	 * @return string JSON safe to place in a block delimiter.
 	 */
-	function mizan_store_block_attrs( array $attrs ) {
+	function khazaf_store_block_attrs( array $attrs ) {
 		return wp_json_encode( $attrs, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP );
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_section_head_markup' ) ) :
+if ( ! function_exists( 'khazaf_store_section_head_markup' ) ) :
 	/**
-	 * Block markup for the Mizan section head: a "Line" heading and an optional
+	 * Block markup for the Khazaf section head: a "Line" heading and an optional
 	 * "View all" link at the end of the row. Used by the theme's patterns.
 	 *
 	 * @param string $title     Heading text, already translated.
@@ -272,16 +272,16 @@ if ( ! function_exists( 'mizan_store_section_head_markup' ) ) :
 	 * @param string $link_url  Link URL.
 	 * @return string Block markup.
 	 */
-	function mizan_store_section_head_markup( $title, $link_text = '', $link_url = '' ) {
-		$markup  = '<!-- wp:group {"align":"wide","className":"mizan-section-head","style":{"spacing":{"blockGap":"var:preset|spacing|40","margin":{"bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->' . "\n";
-		$markup .= '<div class="wp-block-group alignwide mizan-section-head" style="margin-bottom:var(--wp--preset--spacing--50)">';
-		$markup .= '<!-- wp:heading {"className":"is-style-mizan-line","style":{"layout":{"selfStretch":"fill","flexSize":null}}} -->' . "\n";
-		$markup .= '<h2 class="wp-block-heading is-style-mizan-line">' . esc_html( $title ) . '</h2>' . "\n";
+	function khazaf_store_section_head_markup( $title, $link_text = '', $link_url = '' ) {
+		$markup  = '<!-- wp:group {"align":"wide","className":"khazaf-section-head","style":{"spacing":{"blockGap":"var:preset|spacing|40","margin":{"bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->' . "\n";
+		$markup .= '<div class="wp-block-group alignwide khazaf-section-head" style="margin-bottom:var(--wp--preset--spacing--50)">';
+		$markup .= '<!-- wp:heading {"className":"is-style-khazaf-line","style":{"layout":{"selfStretch":"fill","flexSize":null}}} -->' . "\n";
+		$markup .= '<h2 class="wp-block-heading is-style-khazaf-line">' . esc_html( $title ) . '</h2>' . "\n";
 		$markup .= '<!-- /wp:heading -->';
 
 		if ( $link_text && $link_url ) {
-			$markup .= "\n\n" . '<!-- wp:paragraph {"className":"mizan-more-link"} -->' . "\n";
-			$markup .= '<p class="mizan-more-link"><a href="' . esc_url( $link_url ) . '">' . esc_html( $link_text ) . '</a></p>' . "\n";
+			$markup .= "\n\n" . '<!-- wp:paragraph {"className":"khazaf-more-link"} -->' . "\n";
+			$markup .= '<p class="khazaf-more-link"><a href="' . esc_url( $link_url ) . '">' . esc_html( $link_text ) . '</a></p>' . "\n";
 			$markup .= '<!-- /wp:paragraph -->';
 		}
 
@@ -290,7 +290,7 @@ if ( ! function_exists( 'mizan_store_section_head_markup' ) ) :
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_product_card_markup' ) ) :
+if ( ! function_exists( 'khazaf_store_product_card_markup' ) ) :
 	/**
 	 * Block markup for one product card, for use inside woocommerce/product-template:
 	 * image on the media ground with the discount badge, brand, name, rating,
@@ -298,41 +298,41 @@ if ( ! function_exists( 'mizan_store_product_card_markup' ) ) :
 	 *
 	 * @return string Block markup.
 	 */
-	function mizan_store_product_card_markup() {
-		$badge = mizan_store_block_attrs(
+	function khazaf_store_product_card_markup() {
+		$badge = khazaf_store_block_attrs(
 			array(
 				'badgeContent' => 'percentage',
 				/* translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space. */
-				'prefix'       => __( 'Save ', 'mizan-store' ),
+				'prefix'       => __( 'Save ', 'khazaf-store' ),
 			)
 		);
 
 		return implode(
 			"\n\n",
 			array(
-				'<!-- wp:woocommerce/product-image {"showSaleBadge":false,"isDescendentOfQueryLoop":true,"aspectRatio":"4/5","scale":"contain","className":"mizan-card__media"} -->' . "\n" .
+				'<!-- wp:woocommerce/product-image {"showSaleBadge":false,"isDescendentOfQueryLoop":true,"aspectRatio":"4/5","scale":"contain","className":"khazaf-card__media"} -->' . "\n" .
 				'<!-- wp:woocommerce/product-sale-badge ' . $badge . ' /-->' . "\n" .
 				'<!-- /wp:woocommerce/product-image -->',
-				'<!-- wp:post-terms {"term":"product_brand","className":"mizan-card__brand"} /-->',
-				'<!-- wp:post-title {"level":3,"isLink":true,"className":"mizan-card__title","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->',
-				'<!-- wp:woocommerce/product-rating {"isDescendentOfQueryLoop":true,"className":"mizan-card__rating"} /-->',
-				'<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"className":"mizan-card__price"} /-->',
-				'<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"width":100,"className":"mizan-card__button"} /-->',
+				'<!-- wp:post-terms {"term":"product_brand","className":"khazaf-card__brand"} /-->',
+				'<!-- wp:post-title {"level":3,"isLink":true,"className":"khazaf-card__title","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->',
+				'<!-- wp:woocommerce/product-rating {"isDescendentOfQueryLoop":true,"className":"khazaf-card__rating"} /-->',
+				'<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"className":"khazaf-card__price"} /-->',
+				'<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"width":100,"className":"khazaf-card__button"} /-->',
 			)
 		);
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_product_collection_markup' ) ) :
+if ( ! function_exists( 'khazaf_store_product_collection_markup' ) ) :
 	/**
-	 * Block markup for a WooCommerce Product Collection of Mizan product cards.
+	 * Block markup for a WooCommerce Product Collection of Khazaf product cards.
 	 *
 	 * @param string $collection Collection name: featured, new-arrivals, best-sellers or related.
 	 * @param int    $query_id   Unique query ID within the page.
 	 * @param int    $per_page   Number of products.
 	 * @return string Block markup.
 	 */
-	function mizan_store_product_collection_markup( $collection, $query_id, $per_page = 4 ) {
+	function khazaf_store_product_collection_markup( $collection, $query_id, $per_page = 4 ) {
 		$query = array(
 			'perPage'                       => $per_page,
 			'pages'                         => 1,
@@ -382,52 +382,52 @@ if ( ! function_exists( 'mizan_store_product_collection_markup' ) ) :
 			'hideControls'         => $hide,
 			'queryContextIncludes' => array( 'collection' ),
 			'align'                => 'wide',
-			'className'            => 'mizan-products',
+			'className'            => 'khazaf-products',
 		);
 
-		return '<!-- wp:woocommerce/product-collection ' . mizan_store_block_attrs( $attrs ) . ' -->' . "\n"
-			. '<div class="wp-block-woocommerce-product-collection alignwide mizan-products"><!-- wp:woocommerce/product-template -->' . "\n"
-			. mizan_store_product_card_markup() . "\n"
+		return '<!-- wp:woocommerce/product-collection ' . khazaf_store_block_attrs( $attrs ) . ' -->' . "\n"
+			. '<div class="wp-block-woocommerce-product-collection alignwide khazaf-products"><!-- wp:woocommerce/product-template -->' . "\n"
+			. khazaf_store_product_card_markup() . "\n"
 			. '<!-- /wp:woocommerce/product-template -->' . "\n\n"
 			. '<!-- wp:woocommerce/product-collection-no-results -->' . "\n"
 			. '<!-- wp:paragraph {"textColor":"ink-2"} -->' . "\n"
-			. '<p class="has-ink-2-color has-text-color">' . esc_html__( 'New pieces are on their way. Check back soon.', 'mizan-store' ) . '</p>' . "\n"
+			. '<p class="has-ink-2-color has-text-color">' . esc_html__( 'New pieces are on their way. Check back soon.', 'khazaf-store' ) . '</p>' . "\n"
 			. '<!-- /wp:paragraph -->' . "\n"
 			. '<!-- /wp:woocommerce/product-collection-no-results --></div>' . "\n"
 			. '<!-- /wp:woocommerce/product-collection -->';
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_shop_url' ) ) :
+if ( ! function_exists( 'khazaf_store_shop_url' ) ) :
 	/**
 	 * The shop page URL, or the home page when WooCommerce is not active.
 	 *
 	 * @return string URL.
 	 */
-	function mizan_store_shop_url() {
+	function khazaf_store_shop_url() {
 		return function_exists( 'wc_get_page_permalink' ) ? wc_get_page_permalink( 'shop' ) : home_url( '/' );
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_register_pattern_category' ) ) :
+if ( ! function_exists( 'khazaf_store_register_pattern_category' ) ) :
 	/**
 	 * Registers the theme's pattern category.
 	 *
 	 * @return void
 	 */
-	function mizan_store_register_pattern_category() {
+	function khazaf_store_register_pattern_category() {
 		register_block_pattern_category(
-			'mizan-store',
+			'khazaf-store',
 			array(
-				'label'       => _x( 'Mizan Store', 'pattern category', 'mizan-store' ),
-				'description' => __( 'Sections and pages designed for Mizan Store.', 'mizan-store' ),
+				'label'       => _x( 'Khazaf Store', 'pattern category', 'khazaf-store' ),
+				'description' => __( 'Sections and pages designed for Khazaf Store.', 'khazaf-store' ),
 			)
 		);
 	}
 endif;
-add_action( 'init', 'mizan_store_register_pattern_category' );
+add_action( 'init', 'khazaf_store_register_pattern_category' );
 
-if ( ! function_exists( 'mizan_store_register_block_bindings' ) ) :
+if ( ! function_exists( 'khazaf_store_register_block_bindings' ) ) :
 	/**
 	 * Registers the copyright line as a block bindings source.
 	 *
@@ -438,31 +438,31 @@ if ( ! function_exists( 'mizan_store_register_block_bindings' ) ) :
 	 *
 	 * @return void
 	 */
-	function mizan_store_register_block_bindings() {
+	function khazaf_store_register_block_bindings() {
 		register_block_bindings_source(
-			'mizan-store/copyright',
+			'khazaf-store/copyright',
 			array(
-				'label'              => _x( 'Copyright line', 'Label for the block binding placeholder in the editor', 'mizan-store' ),
-				'get_value_callback' => 'mizan_store_copyright_line',
+				'label'              => _x( 'Copyright line', 'Label for the block binding placeholder in the editor', 'khazaf-store' ),
+				'get_value_callback' => 'khazaf_store_copyright_line',
 			)
 		);
 	}
 endif;
-add_action( 'init', 'mizan_store_register_block_bindings' );
+add_action( 'init', 'khazaf_store_register_block_bindings' );
 
-if ( ! function_exists( 'mizan_store_copyright_line' ) ) :
+if ( ! function_exists( 'khazaf_store_copyright_line' ) ) :
 	/**
 	 * The copyright line: the sign, the current year in the site's time zone,
 	 * and the site title.
 	 *
 	 * @return string
 	 */
-	function mizan_store_copyright_line() {
+	function khazaf_store_copyright_line() {
 		return '© ' . wp_date( 'Y' ) . ' ' . get_bloginfo( 'name' );
 	}
 endif;
 
-if ( ! function_exists( 'mizan_store_breadcrumb_label' ) ) :
+if ( ! function_exists( 'khazaf_store_breadcrumb_label' ) ) :
 	/**
 	 * Gives the WooCommerce breadcrumb a translatable accessible name.
 	 *
@@ -472,14 +472,14 @@ if ( ! function_exists( 'mizan_store_breadcrumb_label' ) ) :
 	 * @param array $defaults Breadcrumb arguments.
 	 * @return array
 	 */
-	function mizan_store_breadcrumb_label( $defaults ) {
-		$defaults['wrap_before'] = '<nav class="woocommerce-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'mizan-store' ) . '">';
+	function khazaf_store_breadcrumb_label( $defaults ) {
+		$defaults['wrap_before'] = '<nav class="woocommerce-breadcrumb" aria-label="' . esc_attr__( 'Breadcrumb', 'khazaf-store' ) . '">';
 		return $defaults;
 	}
 endif;
-add_filter( 'woocommerce_breadcrumb_defaults', 'mizan_store_breadcrumb_label' );
+add_filter( 'woocommerce_breadcrumb_defaults', 'khazaf_store_breadcrumb_label' );
 
-// The "About Mizan" screen under Appearance.
+// The "About Khazaf" screen under Appearance.
 if ( is_admin() ) {
 	require_once get_parent_theme_file_path( 'inc/admin-about.php' );
 }

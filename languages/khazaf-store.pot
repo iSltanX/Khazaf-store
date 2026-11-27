@@ -2,31 +2,31 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mizan Store 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mizan-store\n"
+"Project-Id-Version: Khazaf Store 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-26T19:33:16+00:00\n"
+"POT-Creation-Date: 2026-11-27T19:24:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
-"X-Domain: mizan-store\n"
+"X-Domain: khazaf-store\n"
 
 #. Theme Name of the theme
 #: style.css
-msgid "Mizan Store"
+msgid "Khazaf Store"
 msgstr ""
 
 #. Theme URI of the theme
 #: style.css
-msgid "https://bysltan.com/themes/mizan"
+msgid "https://bysltan.com/themes/khazaf"
 msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
+msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
 msgstr ""
 
 #. Author of the theme
@@ -41,74 +41,74 @@ msgstr ""
 msgid "https://bysltan.com/themes"
 msgstr ""
 
-#: functions.php:185
+#: functions.php:197
 msgctxt "Template part name"
 msgid "Mini-Cart"
 msgstr ""
 
-#: functions.php:209
+#: functions.php:221
 msgctxt "block style"
 msgid "Line"
 msgstr ""
 
-#: functions.php:212
+#: functions.php:224
 msgctxt "block style"
 msgid "Panel"
 msgstr ""
 
-#: functions.php:213
+#: functions.php:225
 msgctxt "block style"
 msgid "Ruled"
 msgstr ""
 
-#: functions.php:216
+#: functions.php:228
 msgctxt "block style"
 msgid "Nuqta bullets"
 msgstr ""
 
-#: functions.php:219
-#: functions.php:222
+#: functions.php:231
+#: functions.php:234
 msgctxt "block style"
 msgid "Nuqta"
 msgstr ""
 
 #. translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space.
-#: functions.php:294
+#: functions.php:306
 #: patterns/featured-product.php:59
 #: patterns/hidden-single-product.php:28
 msgid "Save "
 msgstr ""
 
-#: functions.php:382
+#: functions.php:394
 msgid "New pieces are on their way. Check back soon."
 msgstr ""
 
-#: functions.php:410
+#: functions.php:422
 msgctxt "pattern category"
-msgid "Mizan Store"
+msgid "Khazaf Store"
 msgstr ""
 
-#: functions.php:411
-msgid "Sections and pages designed for Mizan Store."
+#: functions.php:423
+msgid "Sections and pages designed for Khazaf Store."
 msgstr ""
 
-#: functions.php:433
+#: functions.php:445
 msgctxt "Label for the block binding placeholder in the editor"
 msgid "Copyright line"
 msgstr ""
 
-#: functions.php:464
+#: functions.php:476
 msgid "Breadcrumb"
 msgstr ""
 
 #: inc/admin-about.php:23
 #: inc/admin-about.php:24
 #: inc/admin-about.php:47
-msgid "About Mizan"
+msgid "About Khazaf"
 msgstr ""
 
 #: inc/admin-about.php:41
-msgid "Mizan Store page"
+msgid "Khazaf Store page"
 msgstr ""
 
 #: inc/admin-about.php:42
@@ -120,7 +120,7 @@ msgid "Sultan on GitHub"
 msgstr ""
 
 #: inc/admin-about.php:49
-msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support."
+msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support."
 msgstr ""
 
 #. translators: %s: Theme version number.
@@ -162,7 +162,7 @@ msgstr ""
 
 #: patterns/best-sellers.php
 msgctxt "Pattern description"
-msgid "A section head and the four best-selling products as Mizan product cards."
+msgid "A section head and the four best-selling products as Khazaf product cards."
 msgstr ""
 
 #: patterns/best-sellers.php:20
@@ -362,7 +362,7 @@ msgstr ""
 
 #: patterns/featured-products.php
 msgctxt "Pattern description"
-msgid "A section head and four featured products as Mizan product cards."
+msgid "A section head and four featured products as Khazaf product cards."
 msgstr ""
 
 #: patterns/featured-products.php:20
@@ -734,7 +734,7 @@ msgstr ""
 
 #: patterns/new-arrivals.php
 msgctxt "Pattern description"
-msgid "A section head and the four newest products as Mizan product cards."
+msgid "A section head and the four newest products as Khazaf product cards."
 msgstr ""
 
 #: patterns/new-arrivals.php:20

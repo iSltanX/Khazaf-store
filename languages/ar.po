@@ -1,10 +1,10 @@
-# Arabic translation of Mizan Store. Copyright (C) 2026 Sultan
+# Arabic translation of Khazaf Store. Copyright (C) 2026 Sultan
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mizan Store 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mizan-store\n"
-"POT-Creation-Date: 2026-11-26T19:33:16+00:00\n"
+"Project-Id-Version: Khazaf Store 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
+"POT-Creation-Date: 2026-11-27T19:24:11+00:00\n"
 "PO-Revision-Date: 2026-11-26 03:36+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -14,23 +14,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
 "X-Generator: Loco https://localise.biz/\n"
-"X-Domain: mizan-store\n"
+"X-Domain: khazaf-store\n"
 "X-Loco-Version: 2.8.10; wp-7.1.5; php-8.4.27\n"
 
 #. Theme Name of the theme
 #: style.css
-msgid "Mizan Store"
-msgstr "ميزان"
+msgid "Khazaf Store"
+msgstr "خزف"
 
 #. Theme URI of the theme
 #: style.css
-msgid "https://bysltan.com/themes/mizan"
-msgstr "https://bysltan.com/themes/mizan"
+msgid "https://bysltan.com/themes/khazaf"
+msgstr "https://bysltan.com/themes/khazaf"
 
 #. Description of the theme
 #: style.css
-msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
-msgstr "ميزان قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا. يجمع خط القاهرة للعناوين والأسعار وخط المراعي للقراءة، ويُبقي الأسعار والإجماليات سهلة القراءة، ويضع خطًّا تحت الروابط النصية، ويُبقي مؤشر التركيز ظاهرًا. معه نسخة الأسلوب «ليل» الداكنة ونسختان لونيتان: «نيلي» و«حجر». ويعمل القالب مع WooCommerce وبدونه."
+msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
+msgstr "«خزف» قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا. يجمع خط القاهرة للعناوين والأسعار وخط المراعي للقراءة، ويُبقي الأسعار والإجماليات سهلة القراءة، ويضع خطًّا تحت الروابط النصية، ويُبقي مؤشر التركيز ظاهرًا. معه نسخة الأسلوب «ليل» الداكنة ونسختان لونيتان: «نيلي» و«حجر». ويعمل القالب مع WooCommerce وبدونه."
 
 #. Author of the theme
 #: style.css inc/admin-about.php:66 patterns/footer.php:152
@@ -42,70 +42,70 @@ msgstr "سلطان"
 msgid "https://bysltan.com/themes"
 msgstr "https://bysltan.com/themes"
 
-#: functions.php:185
+#: functions.php:197
 msgctxt "Template part name"
 msgid "Mini-Cart"
 msgstr "السلة الجانبية"
 
-#: functions.php:209
+#: functions.php:221
 msgctxt "block style"
 msgid "Line"
 msgstr "سطر"
 
-#: functions.php:212
+#: functions.php:224
 msgctxt "block style"
 msgid "Panel"
 msgstr "لوحة"
 
-#: functions.php:213
+#: functions.php:225
 msgctxt "block style"
 msgid "Ruled"
 msgstr "مسطّر"
 
-#: functions.php:216
+#: functions.php:228
 msgctxt "block style"
 msgid "Nuqta bullets"
 msgstr "تعداد بالنقطة"
 
-#: functions.php:219 functions.php:222
+#: functions.php:231 functions.php:234
 msgctxt "block style"
 msgid "Nuqta"
 msgstr "نقطة"
 
 #. translators: Prefix before the discount percentage, e.g. "Save 13%". Keep the trailing space.
-#: functions.php:294 patterns/featured-product.php:59
+#: functions.php:306 patterns/featured-product.php:59
 #: patterns/hidden-single-product.php:28
 msgid "Save "
 msgstr "وفّر "
 
-#: functions.php:382
+#: functions.php:394
 msgid "New pieces are on their way. Check back soon."
 msgstr "قطع جديدة في الطريق. عُد إلينا قريبًا."
 
-#: functions.php:410
+#: functions.php:422
 msgctxt "pattern category"
-msgid "Mizan Store"
-msgstr "ميزان"
+msgid "Khazaf Store"
+msgstr "خزف"
 
-#: functions.php:411
-msgid "Sections and pages designed for Mizan Store."
-msgstr "أقسام وصفحات صُمّمت لقالب ميزان."
+#: functions.php:423
+msgid "Sections and pages designed for Khazaf Store."
+msgstr "أقسام وصفحات صُمّمت لقالب «خزف»."
 
-#: functions.php:433
+#: functions.php:445
 msgctxt "Label for the block binding placeholder in the editor"
 msgid "Copyright line"
 msgstr "سطر حقوق النشر"
 
-#: functions.php:464
+#: functions.php:476
 msgid "Breadcrumb"
 msgstr "مسار التنقّل"
 
 #: inc/admin-about.php:23 inc/admin-about.php:24 inc/admin-about.php:47
-msgid "About Mizan"
-msgstr "عن ميزان"
+msgid "About Khazaf"
+msgstr "عن خزف"
 
 #: inc/admin-about.php:41
-msgid "Mizan Store page"
+msgid "Khazaf Store page"
 msgstr "صفحة القالب"
 
 #: inc/admin-about.php:42
@@ -117,8 +117,8 @@ msgid "Sultan on GitHub"
 msgstr "سلطان على GitHub"
 
 #: inc/admin-about.php:49
-msgid "Mizan Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support."
-msgstr "ميزان قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا."
+msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support."
+msgstr "«خزف» قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا."
 
 #. translators: %s: Theme version number.
 #: inc/admin-about.php:55
@@ -158,8 +158,8 @@ msgstr "الأكثر مبيعًا"
 
 #: patterns/best-sellers.php
 msgctxt "Pattern description"
-msgid "A section head and the four best-selling products as Mizan product cards."
-msgstr "رأس قسم وأكثر أربعة منتجات مبيعًا في بطاقات منتج ميزان."
+msgid "A section head and the four best-selling products as Khazaf product cards."
+msgstr "رأس قسم وأكثر أربعة منتجات مبيعًا في بطاقات منتج «خزف»."
 
 #: patterns/best-sellers.php:20
 msgctxt "block name"
@@ -355,8 +355,8 @@ msgstr "منتجات مختارة"
 
 #: patterns/featured-products.php
 msgctxt "Pattern description"
-msgid "A section head and four featured products as Mizan product cards."
-msgstr "رأس قسم وأربعة منتجات مختارة في بطاقات منتج ميزان."
+msgid "A section head and four featured products as Khazaf product cards."
+msgstr "رأس قسم وأربعة منتجات مختارة في بطاقات منتج «خزف»."
 
 #: patterns/featured-products.php:20
 msgctxt "block name"
@@ -713,8 +713,8 @@ msgstr "وصل حديثًا"
 
 #: patterns/new-arrivals.php
 msgctxt "Pattern description"
-msgid "A section head and the four newest products as Mizan product cards."
-msgstr "رأس قسم وأحدث أربعة منتجات في بطاقات منتج ميزان."
+msgid "A section head and the four newest products as Khazaf product cards."
+msgstr "رأس قسم وأحدث أربعة منتجات في بطاقات منتج «خزف»."
 
 #: patterns/new-arrivals.php:20
 msgctxt "block name"
