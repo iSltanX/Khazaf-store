@@ -40,6 +40,18 @@ if ( ! function_exists( 'mizan_store_enqueue_styles' ) ) :
 			array(),
 			wp_get_theme( get_template() )->get( 'Version' )
 		);
+
+		/*
+		 * Number fields are drawn with the theme's digits first, then with the
+		 * font of the page ("Number fields" in style.css). A stylesheet cannot
+		 * name "the inherited font" inside a list of fonts, so the font chosen
+		 * for the site in Styles is handed to it in a custom property.
+		 */
+		$body_font = wp_get_global_styles( array( 'typography', 'fontFamily' ) );
+
+		if ( is_string( $body_font ) && '' !== trim( $body_font ) && ! preg_match( '/[;{}<>\\\\]/', $body_font ) ) {
+			wp_add_inline_style( 'mizan-store-style', ':root{--mizan-store-body-font:' . wp_strip_all_tags( $body_font ) . '}' );
+		}
 	}
 endif;
 add_action( 'wp_enqueue_scripts', 'mizan_store_enqueue_styles' );

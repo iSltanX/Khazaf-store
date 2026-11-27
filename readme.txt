@@ -86,6 +86,10 @@ The theme sets none and stores nothing in the browser. WooCommerce does: cookies
 
 WooCommerce disables an option only when no variation exists for it, not when the variation is sold out; the theme strikes through the options WooCommerce disables. If you turn on WooCommerce > Settings > Products > Inventory > "Hide out of stock items from the catalog", sold-out options are removed from the product page.
 
+= Why does the quantity field show Western digits on a device that writes Arabic-Indic digits? =
+
+A browser draws number fields with the digits of the visitor's device, so a quantity would read "٤" beside a price written "140.00". The theme draws number fields with a small bundled font, Mizan Digits, that gives those digits the shape of the digits in your prices. To keep the device's digits, add this in Appearance > Editor > Styles > Additional CSS: `body input[type="number"] { font-family: inherit; }`
+
 == Accessibility ==
 
 The theme was built against WCAG 2.2 level AA and checked with axe-core and by keyboard in Chromium, Firefox and WebKit, in Arabic and in English. It does not carry the accessibility-ready tag yet: that tag is requested after testing with screen readers on real devices.
@@ -125,6 +129,7 @@ First release.
 * Styles for the cart, checkout, order confirmation, notices, option buttons, product gallery, reviews and the account pages, in every style variation.
 * Defaults that speak for no store: the front page opens with the site title and tagline, and store terms live in patterns with placeholder text.
 * The footer's copyright year is read on every page view, so it stays current after the footer is edited.
+* Number fields read like the prices around them: where a visitor's device writes Arabic-Indic digits, a quantity still shows Western digits, through a small bundled font and no JavaScript.
 * A complete Arabic translation (ar.po and ar.mo) and a POT file.
 
 == Copyright ==
@@ -161,6 +166,15 @@ License: SIL Open Font License, Version 1.1
 License URI: https://openfontlicense.org/
 Source: https://fonts.google.com/specimen/Almarai
 Files: assets/fonts/almarai/ (Arabic and Latin subsets, weights 400 and 700)
+
+Mizan Digits
+A modified subset of Almarai: its ten digits, period and comma, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators, and renamed as the license asks. Used for number fields.
+Copyright 2018 Boutros International
+Copyright 2019 The Almarai Project Authors
+Modified by Sultan, 2026
+License: SIL Open Font License, Version 1.1
+License URI: https://openfontlicense.org/
+Files: assets/fonts/mizan-digits/ (weights 400 and 700)
 
 Product drawings (dallah, mabkhara, sadu)
 Copyright 2026 Sultan, created for Mizan Store

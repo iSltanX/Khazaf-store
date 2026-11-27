@@ -787,6 +787,42 @@ address {
 }
 
 /* ==========================================================================
+   Number fields
+   ========================================================================== */
+
+/* A browser draws a number field with the digits of the visitor's system,
+   not the page's: where the system writes Arabic-Indic digits, a quantity of
+   4 reads "٤" beside prices written "140.00". No CSS property changes that,
+   but the font can. Mizan Digits holds the ten digits of Almarai on the
+   Arabic-Indic code points, its period and comma on the Arabic separators,
+   and nothing else, so a number field reads like the prices around it. A
+   browser fetches it only when it has such a digit to draw. Built by
+   tools/build-digits-font.py. */
+@font-face {
+	font-display: block;
+	font-family: "Mizan Digits";
+	font-style: normal;
+	font-weight: 400;
+	src: url("assets/fonts/mizan-digits/mizan-digits-400.woff2") format("woff2");
+	unicode-range: U+0660-0669, U+066B-066C;
+}
+
+@font-face {
+	font-display: block;
+	font-family: "Mizan Digits";
+	font-style: normal;
+	font-weight: 700;
+	src: url("assets/fonts/mizan-digits/mizan-digits-700.woff2") format("woff2");
+	unicode-range: U+0660-0669, U+066B-066C;
+}
+
+/* The second font is the one the page already uses: functions.php passes it
+   in --mizan-store-body-font, since "inherit" cannot sit in a font list. */
+input[type="number"] {
+	font-family: "Mizan Digits", var(--mizan-store-body-font, var(--wp--preset--font-family--almarai));
+}
+
+/* ==========================================================================
    Content the theme did not shape
    ========================================================================== */
 
