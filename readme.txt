@@ -7,13 +7,13 @@ Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A block theme for WooCommerce, designed Arabic-first with full RTL support and visible focus. Every number a shopper sees comes from your store.
+A block theme for WooCommerce stores, designed Arabic-first with full right-to-left support, its Arabic typefaces bundled and a Dark style variation.
 
 == Description ==
 
 Khazaf Store is a block theme for online stores. It was designed in Arabic first and works just as well in left-to-right languages.
 
-The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
+Thin lines organize the content instead of boxes and shadows, and saffron marks the sale badge, ratings and the cart count.
 
 * Cairo for headings, prices and buttons, Almarai for reading, and Khazaf Digits, a small font made from Almarai's digits, for number fields. All three are bundled; no font is loaded from another site.
 * Prices are set in the text color, sale prices included; a regular price beside a sale price is struck through in a quieter tone. On the theme's product cards and on the product page, a discount badge shows beside that struck-through price, and is hidden where there is none.
@@ -82,7 +82,7 @@ No. Titles and descriptions for search engines, social sharing tags and cookie n
 
 = Does my store set cookies? =
 
-The theme sets none and stores nothing in the browser. WooCommerce does: cookies for the cart and the session, and, from the first visit, cookies named sbjs_* for its Order Attribution feature, which tells you where your orders come from and sends nothing outside your site. You can turn that feature off in WooCommerce > Settings > Advanced > Features.
+The theme sets none and stores nothing in the browser. WooCommerce does: cookies for the cart and the session, and, from the first visit, cookies named sbjs_* for its Order Attribution feature, which records where your orders come from. You can turn that feature off in WooCommerce > Settings > Advanced > Features.
 
 = Sold-out options are not marked on the product page. Why? =
 
@@ -99,7 +99,7 @@ The theme was built against WCAG 2.2 level AA and checked with axe-core and by k
 What the theme does:
 
 * Links inside text are underlined, and focused controls show a visible indicator, in the default style and its three variations.
-* Text and controls meet the AA contrast ratios in the default style and its three variations.
+* Text meets the AA contrast ratio, and field borders reach 3:1, in the default style and its three variations.
 * Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
 * Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
 * The templates give the page's title the h1, and the sections inside it h2 and below. "Page (no title)" prints no title, for pages whose content starts with their own heading. Landmarks for the header, main content and footer, and a skip link from WordPress.

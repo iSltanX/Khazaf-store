@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T12:13:30+00:00\n"
+"POT-Creation-Date: 2026-11-28T13:46:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: khazaf-store\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "Khazaf Store is a block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. Every number a shopper sees comes from your store. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two more variations are included. The theme works with or without WooCommerce."
+msgid "Khazaf Store is a block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, shows a sale badge only beside a struck-through regular price, underlines text links and keeps focus visible. A Dark style and two more variations are included. The theme works with or without WooCommerce."
 msgstr ""
 
 #. Author of the theme
