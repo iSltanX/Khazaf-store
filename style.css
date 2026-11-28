@@ -345,6 +345,15 @@ input[type="radio"] {
 	display: none;
 }
 
+/* A product section with no card in it is hidden whole, its heading and
+   "View all" link too: Best sellers before the store's first sale, and
+   You may also like beside a product with nothing related. On the site
+   only, so the section can still be selected in the Site Editor. */
+.wp-site-blocks .khazaf-best-sellers:not(:has(.wc-block-product)),
+.wp-site-blocks .khazaf-related:not(:has(.wc-block-product)) {
+	display: none;
+}
+
 /* The note the store owner sets after prices in WooCommerce (for example
    "incl. VAT"): a quiet line of its own under the price, in the reading face,
    not part of the number. */

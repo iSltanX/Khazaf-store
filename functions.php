@@ -363,6 +363,8 @@ if ( ! function_exists( 'khazaf_store_product_collection_markup' ) ) :
 			$hide              = array( 'inherit', 'featured', 'filterable' );
 		} elseif ( 'best-sellers' === $collection ) {
 			$query['orderBy'] = 'popularity';
+			// Read by khazaf_store_sold_only_query(): no product that has not sold.
+			$query['khazafStoreSoldOnly'] = true;
 		} elseif ( 'related' === $collection ) {
 			$query['orderBy'] = 'title';
 			$hide             = array( 'inherit' );
@@ -397,6 +399,39 @@ if ( ! function_exists( 'khazaf_store_product_collection_markup' ) ) :
 			. '<!-- /wp:woocommerce/product-collection -->';
 	}
 endif;
+
+if ( ! function_exists( 'khazaf_store_sold_only_query' ) ) :
+	/**
+	 * Keeps products that have not sold out of the theme's Best sellers.
+	 *
+	 * WooCommerce orders that collection by sales but does not require any,
+	 * so a store with few orders filled it with products nobody bought. Only
+	 * a Product Collection whose query carries the theme's khazafStoreSoldOnly
+	 * flag, set in khazaf_store_product_collection_markup(), is changed.
+	 *
+	 * @param array    $query Query vars built for the collection's product template.
+	 * @param WP_Block $block The product template block.
+	 * @return array
+	 */
+	function khazaf_store_sold_only_query( $query, $block ) {
+		if ( empty( $block->context['query']['khazafStoreSoldOnly'] ) ) {
+			return $query;
+		}
+
+		$sold = array(
+			'key'     => 'total_sales',
+			'value'   => 0,
+			'compare' => '>',
+			'type'    => 'NUMERIC',
+		);
+
+		// phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- one indexed key, four products.
+		$query['meta_query'] = empty( $query['meta_query'] ) ? array( $sold ) : array( 'relation' => 'AND', $query['meta_query'], $sold );
+
+		return $query;
+	}
+endif;
+add_filter( 'query_loop_block_query_vars', 'khazaf_store_sold_only_query', 20, 2 );
 
 if ( ! function_exists( 'khazaf_store_shop_url' ) ) :
 	/**

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:41:49+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:42:53+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -78,25 +78,25 @@ msgstr "نقطة"
 msgid "Save "
 msgstr "وفّر "
 
-#: functions.php:394
+#: functions.php:396
 msgid "No products here right now."
 msgstr "لا منتجات في هذا القسم الآن."
 
-#: functions.php:422
+#: functions.php:457
 msgctxt "pattern category"
 msgid "Khazaf Store"
 msgstr "خزف"
 
-#: functions.php:423
+#: functions.php:458
 msgid "Sections and pages designed for Khazaf Store."
 msgstr "أقسام وصفحات صُمّمت لقالب «خزف»."
 
-#: functions.php:445
+#: functions.php:480
 msgctxt "Label for the block binding placeholder in the editor"
 msgid "Copyright line"
 msgstr "سطر حقوق النشر"
 
-#: functions.php:476
+#: functions.php:511
 msgid "Breadcrumb"
 msgstr "مسار التنقّل"
 
@@ -158,8 +158,8 @@ msgstr "الأكثر مبيعًا"
 
 #: patterns/best-sellers.php
 msgctxt "Pattern description"
-msgid "A section head and the four best-selling products as Khazaf product cards."
-msgstr "رأس قسم وأكثر أربعة منتجات مبيعًا في بطاقات منتج «خزف»."
+msgid "A section head and up to four of the best-selling products as Khazaf product cards. Products that have not sold yet stay out, and the whole section is hidden on the site until one has."
+msgstr "رأس قسم وما يصل إلى أربعة من أكثر المنتجات مبيعًا في بطاقات منتج «خزف». لا يدخله منتج لم يُبع بعد، ويُخفى القسم كله في الموقع حتى يُباع منتج."
 
 #: patterns/best-sellers.php:20
 msgctxt "block name"
@@ -167,8 +167,8 @@ msgid "Best sellers"
 msgstr "الأكثر مبيعًا"
 
 #: patterns/best-sellers.php:24
-msgid "Most loved"
-msgstr "الأكثر طلبًا"
+msgid "Best sellers"
+msgstr "الأكثر مبيعًا"
 
 #: patterns/best-sellers.php:24 patterns/featured-products.php:24
 #: patterns/new-arrivals.php:24

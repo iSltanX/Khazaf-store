@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T11:41:49+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:42:53+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: khazaf-store\n"
@@ -79,25 +79,25 @@ msgstr ""
 msgid "Save "
 msgstr ""
 
-#: functions.php:394
+#: functions.php:396
 msgid "No products here right now."
 msgstr ""
 
-#: functions.php:422
+#: functions.php:457
 msgctxt "pattern category"
 msgid "Khazaf Store"
 msgstr ""
 
-#: functions.php:423
+#: functions.php:458
 msgid "Sections and pages designed for Khazaf Store."
 msgstr ""
 
-#: functions.php:445
+#: functions.php:480
 msgctxt "Label for the block binding placeholder in the editor"
 msgid "Copyright line"
 msgstr ""
 
-#: functions.php:476
+#: functions.php:511
 msgid "Breadcrumb"
 msgstr ""
 
@@ -161,7 +161,7 @@ msgstr ""
 
 #: patterns/best-sellers.php
 msgctxt "Pattern description"
-msgid "A section head and the four best-selling products as Khazaf product cards."
+msgid "A section head and up to four of the best-selling products as Khazaf product cards. Products that have not sold yet stay out, and the whole section is hidden on the site until one has."
 msgstr ""
 
 #: patterns/best-sellers.php:20
@@ -170,7 +170,7 @@ msgid "Best sellers"
 msgstr ""
 
 #: patterns/best-sellers.php:24
-msgid "Most loved"
+msgid "Best sellers"
 msgstr ""
 
 #: patterns/best-sellers.php:24
