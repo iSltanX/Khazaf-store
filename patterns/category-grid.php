@@ -20,7 +20,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr_x( 'Shop by category', 'block name', 'khazaf-store' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
 <?php
-echo khazaf_store_section_head_markup( __( 'Shop by category', 'khazaf-store' ), __( 'All products', 'khazaf-store' ), khazaf_store_shop_url() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside the helper.
+// Without WooCommerce the grid lists the blog's categories, with no link to a shop.
+if ( class_exists( 'WooCommerce' ) ) {
+	echo khazaf_store_section_head_markup( __( 'Shop by category', 'khazaf-store' ), __( 'All products', 'khazaf-store' ), khazaf_store_shop_url() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside the helper.
+} else {
+	echo khazaf_store_section_head_markup( __( 'Categories', 'khazaf-store' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside the helper.
+}
 ?>
 
 <?php if ( class_exists( 'WooCommerce' ) ) : ?>

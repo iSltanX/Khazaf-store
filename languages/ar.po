@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:42:53+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:44:17+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -209,13 +209,17 @@ msgctxt "block name"
 msgid "Shop by category"
 msgstr "تسوّق حسب القسم"
 
-#: patterns/category-grid.php:23
+#: patterns/category-grid.php:25
 msgid "Shop by category"
 msgstr "تسوّق حسب القسم"
 
-#: patterns/category-grid.php:23
+#: patterns/category-grid.php:25
 msgid "All products"
 msgstr "كل المنتجات"
+
+#: patterns/category-grid.php:27
+msgid "Categories"
+msgstr "التصنيفات"
 
 #: patterns/checkout-footer.php
 msgctxt "Pattern title"
@@ -407,31 +411,40 @@ msgctxt "Pattern description"
 msgid "Logo, product search, account and cart, with the store sections below."
 msgstr "الشعار، والبحث في المنتجات، والحساب، والسلة، وتحتها أقسام المتجر."
 
-#: patterns/header.php:21
-msgctxt "block name"
-msgid "Header"
-msgstr "الترويسة"
-
-#: patterns/header.php:24
-msgid "Mobile menu"
-msgstr "قائمة الجوال"
-
-#: patterns/header.php:29 patterns/header.php:45
+#: patterns/header.php:22
 msgid "Search products"
 msgstr "ابحث في المنتجات"
 
-#: patterns/header.php:29 patterns/header.php:45 patterns/hidden-404.php:21
+#: patterns/header.php:22 patterns/hidden-404.php:19
+msgid "Search this site"
+msgstr "ابحث في الموقع"
+
+#: patterns/header.php:24 patterns/hidden-404.php:21
 #: patterns/hidden-no-results.php:21
 msgid "Search products…"
 msgstr "ابحث في المنتجات…"
 
-#: patterns/header.php:29 patterns/header.php:45 patterns/hidden-404.php:22
+#: patterns/header.php:24 patterns/hidden-404.php:21
+#: patterns/hidden-no-results.php:21
+msgid "Search this site…"
+msgstr "ابحث في الموقع…"
+
+#: patterns/header.php:25 patterns/hidden-404.php:22
 #: patterns/hidden-no-results.php:22 patterns/hidden-search.php:22
 #: patterns/mobile-tab-bar.php:36 patterns/mobile-tab-bar.php:48
 msgid "Search"
 msgstr "البحث"
 
-#: patterns/header.php:41
+#: patterns/header.php:35
+msgctxt "block name"
+msgid "Header"
+msgstr "الترويسة"
+
+#: patterns/header.php:38
+msgid "Mobile menu"
+msgstr "قائمة الجوال"
+
+#: patterns/header.php:55
 msgid "Store sections"
 msgstr "أقسام المتجر"
 
@@ -481,8 +494,8 @@ msgstr "الصفحة غير موجودة"
 
 #: patterns/hidden-404.php
 msgctxt "Pattern description"
-msgid "The content of the 404 template: a short explanation, product search and ways back."
-msgstr "محتوى قالب 404: شرح قصير، والبحث في المنتجات، وطرق للعودة."
+msgid "The content of the 404 template: a short explanation, a search field and ways back."
+msgstr "محتوى قالب 404: شرح قصير، وحقل بحث، وطرق للعودة."
 
 #: patterns/hidden-404.php:19
 msgid "Search the store"
@@ -496,11 +509,11 @@ msgstr "الصفحة غير موجودة"
 msgid "Its link may have changed, or it was removed. Try a search, or start again from one of these:"
 msgstr "ربما تغيّر رابطها أو حُذفت. جرّب البحث، أو ابدأ من هنا:"
 
-#: patterns/hidden-404.php:47
+#: patterns/hidden-404.php:49
 msgid "Visit the shop"
 msgstr "زُر المتجر"
 
-#: patterns/hidden-404.php:51
+#: patterns/hidden-404.php:53 patterns/hidden-404.php:57
 msgid "Back to the home page"
 msgstr "العودة إلى الصفحة الرئيسية"
 

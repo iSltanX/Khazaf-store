@@ -3,7 +3,7 @@
  * Title: Page not found
  * Slug: khazaf-store/hidden-404
  * Inserter: no
- * Description: The content of the 404 template: a short explanation, product search and ways back.
+ * Description: The content of the 404 template: a short explanation, a search field and ways back.
  *
  * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>
@@ -16,9 +16,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $khazaf_store_search = khazaf_store_block_attrs(
 	array(
-		'label'          => __( 'Search the store', 'khazaf-store' ),
+		'label'          => class_exists( 'WooCommerce' ) ? __( 'Search the store', 'khazaf-store' ) : __( 'Search this site', 'khazaf-store' ),
 		'showLabel'      => false,
-		'placeholder'    => __( 'Search products…', 'khazaf-store' ),
+		'placeholder'    => class_exists( 'WooCommerce' ) ? __( 'Search products…', 'khazaf-store' ) : __( 'Search this site…', 'khazaf-store' ),
 		'buttonText'     => __( 'Search', 'khazaf-store' ),
 		'buttonPosition' => 'button-inside',
 		'buttonUseIcon'  => true,
@@ -43,13 +43,21 @@ $khazaf_store_search = khazaf_store_block_attrs(
 <!-- wp:search <?php echo $khazaf_store_search; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON for a block delimiter. ?> /-->
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
-<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-buttons">
+<?php if ( class_exists( 'WooCommerce' ) ) : ?>
+<!-- wp:button -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( khazaf_store_shop_url() ); ?>"><?php esc_html_e( 'Visit the shop', 'khazaf-store' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to the home page', 'khazaf-store' ); ?></a></div>
-<!-- /wp:button --></div>
+<!-- /wp:button -->
+<?php else : ?>
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to the home page', 'khazaf-store' ); ?></a></div>
+<!-- /wp:button -->
+<?php endif; ?>
+</div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 <?php if ( class_exists( 'WooCommerce' ) ) : ?>

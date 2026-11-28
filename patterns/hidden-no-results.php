@@ -18,7 +18,7 @@ $khazaf_store_search = khazaf_store_block_attrs(
 	array(
 		'label'          => __( 'Search again', 'khazaf-store' ),
 		'showLabel'      => false,
-		'placeholder'    => __( 'Search products…', 'khazaf-store' ),
+		'placeholder'    => class_exists( 'WooCommerce' ) ? __( 'Search products…', 'khazaf-store' ) : __( 'Search this site…', 'khazaf-store' ),
 		'buttonText'     => __( 'Search', 'khazaf-store' ),
 		'buttonPosition' => 'button-inside',
 		'buttonUseIcon'  => true,
