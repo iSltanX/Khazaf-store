@@ -49,6 +49,8 @@
 | PHP | 7.4 أو أحدث |
 | WooCommerce | اختياري. جُرّب مع 11.3.1 |
 
+نسبة شارة الخصم تحتاج WooCommerce 11.3 أو أحدث.
+
 1. نزّل الحزمة من صفحة الإصدارات في هذا المستودع، أو ابنِها كما في «التغليف» أدناه.
 2. في لوحة ووردبريس: المظهر ← القوالب ← «إضافة قالب» ← «رفع قالب»، ثم فعّله.
 3. من الإعدادات ← قراءة اختر صفحة رئيسية ثابتة، فتظهر أقسام المتجر.
@@ -195,6 +197,8 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 | WordPress | 7.1 or later |
 | PHP | 7.4 or later |
 | WooCommerce | Optional. Tested with 11.3.1 |
+
+The percentage sale badge needs WooCommerce 11.3 or later.
 
 1. Download the package from this repository's releases, or build it as described under Packaging.
 2. In WordPress: Appearance > Themes > Add Theme > Upload Theme, then activate it.

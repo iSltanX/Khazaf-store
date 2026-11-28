@@ -32,7 +32,7 @@ Designed and developed by Sultan (https://bysltan.com/themes).
 
 = Does the theme require WooCommerce? =
 
-No. Without WooCommerce it is a complete blog and pages theme. With WooCommerce it styles the shop, product, cart and checkout blocks.
+No. Without WooCommerce it is a complete blog and pages theme. With WooCommerce it styles the shop, product, cart and checkout blocks. The percentage sale badge needs WooCommerce 11.3 or later.
 
 = How do I switch to the dark style? =
 
