@@ -50,7 +50,7 @@ In patterns you insert, never in the theme's defaults. The Announcement bar hold
 
 = How do I show "VAT included" under the price? =
 
-That text comes from WooCommerce: WooCommerce > Settings > Tax > Price display suffix. The theme styles it, small and quiet, under the product price. The theme does not write it for you, because it would be untrue in a store whose prices do not include tax.
+That text comes from WooCommerce: WooCommerce > Settings > Tax > Price display suffix. The theme styles it, small and quiet, under the product price. The theme does not write it for you, because not every store's prices include tax.
 
 = Which page templates are included? =
 
