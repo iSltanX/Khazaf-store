@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-27T19:24:11+00:00\n"
-"PO-Revision-Date: 2026-11-26 03:36+0000\n"
+"POT-Creation-Date: 2026-11-28T11:38:34+00:00\n"
+"PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
 "Language: ar\n"
@@ -244,19 +244,15 @@ msgstr "ترويسة صفحة إتمام الطلب"
 
 #: patterns/checkout-header.php
 msgctxt "Pattern description"
-msgid "A quiet header for checkout: the logo, a secure checkout note and a link back to the cart."
-msgstr "ترويسة هادئة لصفحة إتمام الطلب: الشعار، وملاحظة الدفع الآمن، ورابط العودة إلى السلة."
+msgid "A quiet header for checkout: the store name and a link back to the cart."
+msgstr "ترويسة هادئة لصفحة إتمام الطلب: اسم المتجر، ورابط العودة إلى السلة."
 
 #: patterns/checkout-header.php:22
 msgctxt "block name"
 msgid "Checkout header"
 msgstr "ترويسة صفحة إتمام الطلب"
 
-#: patterns/checkout-header.php:33
-msgid "Secure checkout"
-msgstr "دفع آمن"
-
-#: patterns/checkout-header.php:39
+#: patterns/checkout-header.php:27
 msgid "Back to cart"
 msgstr "العودة إلى السلة"
 

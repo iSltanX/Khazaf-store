@@ -188,10 +188,6 @@ input[type="radio"] {
 	transform: scaleX(-1);
 }
 
-.khazaf-secure-note .khazaf-icon {
-	flex: none;
-}
-
 /* ==========================================================================
    Trust strip (patterns/trust-strip.php)
    The grid's 1px gap shows the line color between the promises, so the

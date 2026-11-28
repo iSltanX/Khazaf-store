@@ -182,7 +182,7 @@ License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Files: assets/images/*.svg
 
-Line icons in patterns and CSS (truck, return, card, chat, lock, chevrons, arrows, tab bar)
+Line icons in patterns and CSS (truck, return, card, chat, chevrons, arrows, tab bar)
 Copyright 2026 Sultan, drawn for Khazaf Store
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
