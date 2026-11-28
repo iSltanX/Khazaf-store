@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:44:17+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:47:38+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -29,8 +29,8 @@ msgstr "https://bysltan.com/themes/khazaf"
 
 #. Description of the theme
 #: style.css
-msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two color variations are included. The theme works with or without WooCommerce."
-msgstr "«خزف» قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا. يجمع خط القاهرة للعناوين والأسعار وخط المراعي للقراءة، ويُبقي الأسعار والإجماليات سهلة القراءة، ويضع خطًّا تحت الروابط النصية، ويُبقي مؤشر التركيز ظاهرًا. معه نسخة الأسلوب «ليل» الداكنة ونسختان لونيتان: «نيلي» و«حجر». ويعمل القالب مع WooCommerce وبدونه."
+msgid "Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. It pairs Cairo for headings and prices with Almarai for reading, keeps prices and totals easy to read, underlines text links and keeps focus visible. A Dark style and two more variations are included. The theme works with or without WooCommerce."
+msgstr "«خزف» قالب مكوّنات هادئ وصادق لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا. يجمع خط القاهرة للعناوين والأسعار وخط المراعي للقراءة، ويُبقي الأسعار والإجماليات سهلة القراءة، ويضع خطًّا تحت الروابط النصية، ويُبقي مؤشر التركيز ظاهرًا. معه نسخة الأسلوب «ليل» الداكنة ونسختان أخريان: «نيلي» و«حجر». ويعمل القالب مع WooCommerce وبدونه."
 
 #. Author of the theme
 #: style.css inc/admin-about.php:66 patterns/footer.php:152

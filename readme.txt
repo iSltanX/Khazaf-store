@@ -18,7 +18,7 @@ The design follows one idea: the dot (nuqta) balances the letter, and the line b
 * Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading. Both are bundled; no font is loaded from another site.
 * Prices stay in ink, never red. A discount badge shows only beside a price that has its price before the discount.
 * Text links are underlined, focus is always visible, and every control works with the keyboard.
-* A Dark style and two color variations, Nili and Hajar.
+* A Dark style and two more variations, Nili and Hajar.
 * Block styles: Line headings, Panel and Ruled groups, Nuqta lists, paragraphs and separators.
 * 33 patterns: 23 you insert from the editor, and 10 that build the templates.
 
@@ -96,8 +96,8 @@ The theme was built against WCAG 2.2 level AA and checked with axe-core and by k
 
 What the theme does:
 
-* Links inside text are underlined, and every focused control has a visible indicator, in all four style variations.
-* Text and controls meet the AA contrast ratios in all four style variations.
+* Links inside text are underlined, and every focused control has a visible indicator, in the default style and its three variations.
+* Text and controls meet the AA contrast ratios in the default style and its three variations.
 * Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
 * Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
 * One h1 on every template, landmarks for the header, main content and footer, and a skip link from WordPress.
@@ -121,7 +121,7 @@ These belong to WooCommerce and WordPress and are fixed there. The theme does no
 = 1.0.0 =
 First release.
 
-* Design tokens in theme.json, bundled Cairo and Almarai fonts, a Dark style, the Nili and Hajar color variations, and block styles for headings, groups, lists, paragraphs and separators.
+* Design tokens in theme.json, bundled Cairo and Almarai fonts, a Dark style, the Nili and Hajar variations, and block styles for headings, groups, lists, paragraphs and separators.
 * Header, footer, checkout header, checkout footer and mini-cart template parts.
 * 33 patterns: 23 to insert (hero, announcement bar, trust strip, categories, product collections, product spotlight, craft story, makers, testimonials, FAQ, newsletter invitation, About and Help pages, posts grid, comments, product catalog with filters, mobile tab bar, header, footer, checkout header and checkout footer) and 10 that build the templates.
 * WordPress templates: front page, blog, index, single post, page, Page (no title), Full width, archive, search and 404.

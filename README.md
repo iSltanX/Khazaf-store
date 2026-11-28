@@ -28,7 +28,7 @@
 - **أرقام حقل الكمية كأرقام الأسعار.** المتصفح يرسم حقول الأرقام بأرقام نظام الزائر لا بأرقام الصفحة، فتظهر الكمية «٤» بجوار سعر مكتوب «140.00» إذا كان نظامه يكتب الأرقام الهندية. فمع القالب خط صغير، Khazaf Digits، في ملفين، فيه أرقام المراعي على رموز تلك الأرقام، فتُقرأ الكمية «4» كالسعر بجوارها. بلا JavaScript.
 - **قوالب WooCommerce.** المتجر والتصفية، والبحث، وصفحة المنتج، والسلة، وإتمام الطلب بترويسته وتذييله، وتأكيد الطلب، وصفحة «قريبًا».
 - **33 نمطًا.** 23 تُدرَج من المحرر، و10 تبني القوالب. تُعدّ بالأمر: `ls patterns/*.php | wc -l`، والمخفية: `grep -l "Inserter: no" patterns/*.php | wc -l`.
-- **أربع نسخ للأسلوب.** الأساسية، و«ليل» الداكنة، و«نيلي»، و«حجر».
+- **ثلاث نسخ للأسلوب إلى جانب الأصل.** «ليل» الداكنة، و«نيلي»، و«حجر». تُعدّ بالأمر: `ls styles/*.json | wc -l`.
 - **لا يتكلم باسم متجرك.** الترويسة والتذييل والصفحة الرئيسية تعرض ما في موقعك وحده: اسمه ووصفه وقوائمه وأقسامه ومنتجاته. شروط الشحن ومدة الإرجاع وأرقام السجل وآراء العملاء في أنماط تُدرجها وتكتبها أنت.
 - **الخصم بسعره السابق.** شارة الخصم لا تظهر في بطاقة منتج إلا بجوار سعر مشطوب.
 - **ترجمة عربية كاملة** في `languages/`، ومعها ملف `pot` للغات الأخرى.
@@ -175,7 +175,7 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 - **A quantity reads like the price beside it.** A browser draws number fields with the digits of the visitor's system, not the page's, so a quantity reads "٤" beside a price written "140.00" where the system writes Arabic-Indic digits. The theme carries a small font, Khazaf Digits, in two files: Almarai's digits on those code points, so the quantity reads "4" like the price next to it. No JavaScript.
 - **WooCommerce templates.** Shop with filters, search, single product, cart, checkout with its own header and footer, order confirmation, and coming soon.
 - **33 patterns.** 23 to insert from the editor, 10 that build the templates. Count them: `ls patterns/*.php | wc -l`; the hidden ones: `grep -l "Inserter: no" patterns/*.php | wc -l`.
-- **Four style variations.** The default, Dark, Nili and Hajar.
+- **Three style variations besides the default.** Dark, Nili and Hajar. Count them: `ls styles/*.json | wc -l`.
 - **It does not speak for your store.** The header, footer and front page print only what your site holds: its title, tagline, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and write yourself.
 - **A discount comes with its earlier price.** A sale badge shows on a product card only beside a struck-through price.
 - **A complete Arabic translation** in `languages/`, with a `pot` file for other languages.
