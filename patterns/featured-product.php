@@ -80,7 +80,7 @@ $khazaf_store_badge     = array(
 
 <!-- wp:woocommerce/product-rating {"isDescendentOfQueryLoop":true} /-->
 
-<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"fontSize":"xx-large"} /-->
+<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"fontSize":"xx-large","className":"khazaf-card__price"} /-->
 
 <!-- wp:post-excerpt {"excerptLength":30,"__woocommerceNamespace":"woocommerce/product-collection/product-summary"} /-->
 
