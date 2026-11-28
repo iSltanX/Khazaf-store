@@ -48,7 +48,7 @@ To add your own headline, shipping terms, a story or customer quotes, open the s
 
 = Where do I write my shipping terms and my registration numbers? =
 
-In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. For a commercial registration and VAT number in the footer, the companion plugin Khazaf Tools has a Business Trust Line block.
+In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. A commercial registration and VAT number can go in a paragraph you add to the footer in the Site Editor.
 
 = How do I show "VAT included" under the price? =
 
