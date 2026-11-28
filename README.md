@@ -29,8 +29,8 @@
 - **قوالب WooCommerce.** المتجر والتصفية، والبحث، وصفحة المنتج، والسلة، وإتمام الطلب بترويسته وتذييله، وتأكيد الطلب، وصفحة «قريبًا».
 - **33 نمطًا.** 23 تُدرَج من المحرر، و10 تبني القوالب. تُعدّ بالأمر: `ls patterns/*.php | wc -l`، والمخفية: `grep -l "Inserter: no" patterns/*.php | wc -l`.
 - **ثلاث نسخ للأسلوب إلى جانب الأصل.** «ليل» الداكنة، و«نيلي»، و«حجر». تُعدّ بالأمر: `ls styles/*.json | wc -l`.
-- **لا يكتب باسم متجرك شرطًا ولا رقمًا ولا رأيًا.** الترويسة والتذييل والصفحة الرئيسية تعرض ما في موقعك: اسمه ووصفه وشعاره وقوائمه وأقسامه ومنتجاته. شروط الشحن ومدة الإرجاع وأرقام السجل وآراء العملاء في أنماط تُدرجها وتكتبها أنت.
-- **الخصم بجوار السعر قبل الخصم.** شارة الخصم لا تظهر في البطاقات وصفحة المنتج إلا بجوار السعر قبل الخصم مشطوبًا.
+- **الترويسة والتذييل والصفحة الرئيسية من بيانات موقعك.** تعرض اسمه ووصفه وشعاره وقوائمه وأقسامه ومنتجاته. وشروط الشحن ومدة الإرجاع وأرقام السجل وآراء العملاء تكتبها أنت في أنماط تُدرجها.
+- **شارة الخصم بجوار السعر قبل الخصم.** في بطاقات المنتج التي يرسمها القالب وفي صفحة المنتج، تظهر الشارة بجوار السعر قبل الخصم مشطوبًا، وتُخفى حيث لا سعر مشطوب.
 - **ترجمة عربية كاملة** في `languages/`، ومعها ملف `pot` للغات الأخرى.
 
 ## ما لا يفعله
@@ -178,8 +178,8 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 - **WooCommerce templates.** Shop with filters, search, single product, cart, checkout with its own header and footer, order confirmation, and coming soon.
 - **33 patterns.** 23 to insert from the editor, 10 that build the templates. Count them: `ls patterns/*.php | wc -l`; the hidden ones: `grep -l "Inserter: no" patterns/*.php | wc -l`.
 - **Three style variations besides the default.** Dark, Nili and Hajar. Count them: `ls styles/*.json | wc -l`.
-- **It states no terms, numbers or opinions for your store.** The header, footer and front page print what your site holds: its title, tagline, logo, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and write yourself.
-- **A discount beside its regular price.** On product cards and the product page, a sale badge shows only beside the regular price, struck through.
+- **The header, footer and front page are built from your site.** They show its title, tagline, logo, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes go in patterns you insert and write yourself.
+- **A sale badge beside the regular price.** On the theme's product cards and on the product page, the badge shows beside the struck-through regular price, and is hidden where there is none.
 - **A complete Arabic translation** in `languages/`, with a `pot` file for other languages.
 
 ## What it does not do

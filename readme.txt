@@ -16,13 +16,13 @@ Khazaf Store is a block theme for online stores. It was designed in Arabic first
 The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
 
 * Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading. Both are bundled; no font is loaded from another site.
-* Prices stay in ink, never red. On product cards and the product page, a discount badge shows only beside the regular price, struck through.
-* Text links are underlined. Every link, button and menu the theme draws works with the keyboard, with a visible focus indicator. Known limits in WooCommerce blocks are listed under Accessibility.
+* Prices are set in the text color, sale prices included; a regular price beside a sale price is struck through in a quieter tone. On the theme's product cards and on the product page, a discount badge shows beside that struck-through price, and is hidden where there is none.
+* Text links are underlined. Links, buttons and menus in the theme's templates and patterns work with the keyboard and show a visible focus indicator; known limits in blocks from WooCommerce and WordPress are listed under Accessibility.
 * A Dark style and two more variations, Nili and Hajar.
 * Block styles: Line headings, Panel and Ruled groups, Nuqta lists, paragraphs and separators.
 * 33 patterns: 23 you insert from the editor, and 10 that build the templates.
 
-Nothing the theme shows by default states a term, a number or an opinion for your store. The header, footer and front page print what your site itself holds: its title, tagline, logo, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and fill with your own words.
+The header, footer and front page are built from what your site holds: its title, tagline, logo, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes go in patterns you insert and fill with your own words.
 
 The theme works with or without WooCommerce. It adds no settings page, no tracking and no demo import.
 
@@ -44,11 +44,11 @@ With a static front page (Settings > Reading), the front page opens with your si
 
 To change the front page's sections, open the Front Page template in Appearance > Editor > Templates. The template does not show the text of the page you chose as your front page; to show it, add the Content block to the template.
 
-To add your own headline, shipping terms, a story or customer quotes, open the same template and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each holds short instructions written as its text, such as "Write your main heading here", which show on the site as they are until you write over them. The button of the Newsletter invitation pattern leads nowhere until you link it to your signup page.
+To add your own headline, shipping terms, a story or customer quotes, open the same template and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each holds short instructions written as its text, such as "Write your main heading here", which show on the site as they are until you write over them. The button of the Newsletter invitation pattern has no link until you add one to your signup page.
 
 = Where do I write my shipping terms and my registration numbers? =
 
-In patterns you insert, never in the theme's defaults. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. A commercial registration and VAT number can go in a paragraph you add to the footer in the Site Editor.
+In patterns you insert. The Announcement bar holds one short message for the top of the header. The Trust strip holds four lines: delivery, returns, payment and support. A commercial registration and VAT number can go in a paragraph you add to the footer in the Site Editor.
 
 = How do I show "VAT included" under the price? =
 
@@ -68,7 +68,7 @@ The theme is written in English and ships with a complete Arabic translation in 
 
 = Which plugins were tried with the theme? =
 
-The theme needs none. Two were tried with its templates in November 2026 and work without any change: TI WooCommerce Wishlist (its button appears by itself under Add to cart) and FiboSearch (insert its block in the header in place of the search block). Their look comes from their own settings.
+The theme needs none. Two were tried with its templates in November 2026: TI WooCommerce Wishlist, whose button appears by itself under Add to cart, and FiboSearch, whose block you insert in the header in place of the search block. Their look comes from their own settings.
 
 The product page already shows options as buttons, so a swatches plugin is not needed. Plugins that add their buttons through the classic WooCommerce templates, such as compare buttons, do not appear by themselves in block templates.
 
@@ -98,11 +98,11 @@ The theme was built against WCAG 2.2 level AA and checked with axe-core and by k
 
 What the theme does:
 
-* Links inside text are underlined, and every focused control has a visible indicator, in the default style and its three variations.
+* Links inside text are underlined, and focused controls show a visible indicator, in the default style and its three variations.
 * Text and controls meet the AA contrast ratios in the default style and its three variations.
 * Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
 * Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
-* One h1 on every template but "Page (no title)", which prints none of its own: it is for pages whose content starts with their own heading. Landmarks for the header, main content and footer, and a skip link from WordPress.
+* The templates give the page's title the h1, and the sections inside it h2 and below. "Page (no title)" prints no title, for pages whose content starts with their own heading. Landmarks for the header, main content and footer, and a skip link from WordPress.
 * Motion stops when the visitor asks for reduced motion.
 
 Known limits, which come from blocks the theme styles but does not write:
@@ -128,13 +128,13 @@ These belong to WooCommerce and WordPress and are fixed there. The theme does no
 * The default front page shows the site logo beside the store name when one is set, and the name, tagline and shop button alone otherwise. The dallah drawing stays in the Hero pattern.
 * "Most loved" is now "Best sellers". It lists only products that have sold, and the whole section stays hidden until one has.
 * On the product page, "You may also like" is hidden when no product is related.
-* On the product page, the sale badge shows only beside a struck-through regular price, as on product cards. The Product spotlight pattern now shows its sale badge beside a struck-through price.
+* On the product page, the sale badge shows only beside a struck-through regular price, as on the theme's product cards. The Product spotlight pattern now shows its sale badge beside a struck-through price.
 * The product description panel is titled "Description".
 * The 404 page is headed "Page not found".
 * An empty product section reads "No products here right now."
 * The footer credit reads "Khazaf Store theme by Sultan".
 * Without WooCommerce, the search fields search the site, the 404 page has one button back to the home page, and Shop by category is headed Categories, with no link to a shop.
-* Readme: the keyboard, sale badge and defaults claims are exact; the percentage sale badge needs WooCommerce 11.3 or later; the Front Page template and its Content block are explained; the companion plugin is no longer recommended here until it is in the directory.
+* Readme: the keyboard, sale badge and front page passages are rewritten; the percentage sale badge needs WooCommerce 11.3 or later; the Front Page template and its Content block are explained; the companion plugin is no longer recommended here until it is in the directory.
 
 = 1.0.0 =
 First release.
