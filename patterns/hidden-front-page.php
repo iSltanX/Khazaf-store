@@ -3,7 +3,7 @@
  * Title: Store front page
  * Slug: khazaf-store/hidden-front-page
  * Inserter: no
- * Description: The front page. With a static front page: the store name and tagline, then categories, best sellers and new arrivals when WooCommerce is active. Everything it shows comes from the site itself; add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog.
+ * Description: The front page. With a static front page: the store name, its tagline and the site logo when one is set, then categories, best sellers and new arrivals when WooCommerce is active. Add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog.
  *
  * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>

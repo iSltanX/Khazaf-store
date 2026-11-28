@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T12:02:00+00:00\n"
+"POT-Creation-Date: 2026-11-28T12:12:20+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: khazaf-store\n"
@@ -120,7 +120,7 @@ msgid "Sultan on GitHub"
 msgstr ""
 
 #: inc/admin-about.php:49
-msgid "Khazaf Store is a block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. Every number a shopper sees comes from your store."
+msgid "Khazaf Store is a block theme for WooCommerce stores, designed in Arabic first. It lays out pages right to left or left to right, following the site language."
 msgstr ""
 
 #. translators: %s: Theme version number.
@@ -582,7 +582,7 @@ msgstr ""
 
 #: patterns/hidden-front-hero.php
 msgctxt "Pattern description"
-msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. It shows only what the site itself says; for your own headline and a drawing, replace it with the Hero pattern."
+msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. For your own headline and a drawing, replace it with the Hero pattern."
 msgstr ""
 
 #: patterns/hidden-front-hero.php:27
@@ -596,7 +596,7 @@ msgstr ""
 
 #: patterns/hidden-front-page.php
 msgctxt "Pattern description"
-msgid "The front page. With a static front page: the store name and tagline, then categories, best sellers and new arrivals when WooCommerce is active. Everything it shows comes from the site itself; add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
+msgid "The front page. With a static front page: the store name, its tagline and the site logo when one is set, then categories, best sellers and new arrivals when WooCommerce is active. Add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
 msgstr ""
 
 #: patterns/hidden-no-results.php

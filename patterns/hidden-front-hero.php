@@ -3,7 +3,7 @@
  * Title: Front page hero
  * Slug: khazaf-store/hidden-front-hero
  * Inserter: no
- * Description: The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. It shows only what the site itself says; for your own headline and a drawing, replace it with the Hero pattern.
+ * Description: The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. For your own headline and a drawing, replace it with the Hero pattern.
  *
  * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>

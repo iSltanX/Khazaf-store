@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:50:37+00:00\n"
+"POT-Creation-Date: 2026-11-28T12:12:20+00:00\n"
 "PO-Revision-Date: 2026-11-28 12:02+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -117,8 +117,8 @@ msgid "Sultan on GitHub"
 msgstr "سلطان على GitHub"
 
 #: inc/admin-about.php:49
-msgid "Khazaf Store is a block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. Every number a shopper sees comes from your store."
-msgstr "«خزف» قالب مكوّنات لمتاجر WooCommerce، صُمّم للعربية أولًا ويدعم الكتابة من اليمين إلى اليسار دعمًا كاملًا. كل رقم يراه المشتري يأتي من متجرك."
+msgid "Khazaf Store is a block theme for WooCommerce stores, designed in Arabic first. It lays out pages right to left or left to right, following the site language."
+msgstr "«خزف» قالب مكوّنات لمتاجر WooCommerce، صُمّم للعربية أولًا. يرتّب الصفحات من اليمين إلى اليسار أو من اليسار إلى اليمين بحسب لغة الموقع."
 
 #. translators: %s: Theme version number.
 #: inc/admin-about.php:55
@@ -564,8 +564,8 @@ msgstr "صدر الصفحة الرئيسية"
 
 #: patterns/hidden-front-hero.php
 msgctxt "Pattern description"
-msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. It shows only what the site itself says; for your own headline and a drawing, replace it with the Hero pattern."
-msgstr "مطلع الصفحة الرئيسية: اسم المتجر عنوانًا للصفحة، ووصفه، وزر إلى المتجر حين يعمل WooCommerce، وشعار الموقع إن أضفته. لا يعرض إلا ما يقوله الموقع نفسه. وإن أردت عنوانًا من عندك ورسمًا فاستبدل به نمط «صدر الصفحة»."
+msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. For your own headline and a drawing, replace it with the Hero pattern."
+msgstr "مطلع الصفحة الرئيسية: اسم المتجر عنوانًا للصفحة، ووصفه، وزر إلى المتجر حين يعمل WooCommerce، وشعار الموقع إن أضفته. وإن أردت عنوانًا من عندك ورسمًا فاستبدل به نمط «صدر الصفحة»."
 
 #: patterns/hidden-front-hero.php:27
 msgid "Shop all products"
@@ -578,8 +578,8 @@ msgstr "الصفحة الرئيسية للمتجر"
 
 #: patterns/hidden-front-page.php
 msgctxt "Pattern description"
-msgid "The front page. With a static front page: the store name and tagline, then categories, best sellers and new arrivals when WooCommerce is active. Everything it shows comes from the site itself; add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
-msgstr "الصفحة الرئيسية. مع صفحة رئيسية ثابتة: اسم المتجر ووصفه، ثم «تسوّق حسب القسم» و«الأكثر مبيعًا» و«وصل حديثًا» حين يعمل WooCommerce. كل ما تعرضه يأتي من الموقع نفسه، وتضيف إليها أنماط «صدر الصفحة» و«قصة الصنعة» و«آراء العملاء» و«شريط الثقة» لتقول كلامك. ومع أحدث المقالات في الصفحة الرئيسية (الإعدادات ← قراءة): المقالات كما في المدوّنة."
+msgid "The front page. With a static front page: the store name, its tagline and the site logo when one is set, then categories, best sellers and new arrivals when WooCommerce is active. Add the Hero, Craft story, Testimonials or Trust strip patterns for your own words. With the latest posts on the front page (Settings > Reading): the posts, as on the blog."
+msgstr "الصفحة الرئيسية. مع صفحة رئيسية ثابتة: اسم المتجر ووصفه وشعار الموقع إن أضفته، ثم «تسوّق حسب القسم» و«الأكثر مبيعًا» و«وصل حديثًا» حين يعمل WooCommerce. وأضف إليها أنماط «صدر الصفحة» و«قصة الصنعة» و«آراء العملاء» و«شريط الثقة» لتقول كلامك. ومع أحدث المقالات في الصفحة الرئيسية (الإعدادات ← قراءة): المقالات كما في المدوّنة."
 
 #: patterns/hidden-no-results.php
 msgctxt "Pattern title"

@@ -123,7 +123,7 @@ These belong to WooCommerce and WordPress and are fixed there. The theme does no
 = 1.1.0 =
 28 November 2026.
 
-* The theme description states what the theme does: every number a shopper sees comes from your store.
+* The theme description is rewritten.
 * The checkout header shows the store name and the link back to the cart. The lock and the "Secure checkout" note are gone.
 * The default front page shows the site logo beside the store name when one is set, and the name, tagline and shop button alone otherwise. The dallah drawing stays in the Hero pattern.
 * "Most loved" is now "Best sellers". It lists only products that have sold, and the whole section stays hidden until one has.
