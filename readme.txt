@@ -16,13 +16,13 @@ Khazaf Store is a block theme for online stores. It was designed in Arabic first
 The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
 
 * Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading. Both are bundled; no font is loaded from another site.
-* Prices stay in ink, never red. A discount badge shows only beside a price that has its price before the discount.
-* Text links are underlined, focus is always visible, and every control works with the keyboard.
+* Prices stay in ink, never red. On product cards and the product page, a discount badge shows only beside the regular price, struck through.
+* Text links are underlined. Every link, button and menu the theme draws works with the keyboard, with a visible focus indicator. Known limits in WooCommerce blocks are listed under Accessibility.
 * A Dark style and two more variations, Nili and Hajar.
 * Block styles: Line headings, Panel and Ruled groups, Nuqta lists, paragraphs and separators.
 * 33 patterns: 23 you insert from the editor, and 10 that build the templates.
 
-Nothing the theme shows by default speaks for your store. The header, footer and front page print only what your site itself says: its title, tagline, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and fill with your own words.
+Nothing the theme shows by default states a term, a number or an opinion for your store. The header, footer and front page print what your site itself holds: its title, tagline, logo, menus, categories and products. Shipping terms, return periods, registration numbers and customer quotes live in patterns you insert and fill with your own words.
 
 The theme works with or without WooCommerce. It adds no settings page, no tracking and no demo import.
 
