@@ -338,10 +338,14 @@ input[type="radio"] {
 	padding-block: 12px;
 }
 
-/* A discount badge is shown only beside the price it came down from. A
-   variable product lists a price range with no earlier price, so its badge
-   would announce a saving the shopper cannot check. */
-.wc-block-product:not(:has(.khazaf-card__price del)) .khazaf-card__media .wc-block-components-product-sale-badge {
+/* A discount badge is shown only beside the regular price, struck through,
+   on product cards and on the product page. A variable product lists a
+   price range with no regular price beside it, so its badge would announce
+   a saving the shopper cannot check. When an option is chosen, WooCommerce
+   shows that option's price, and with it a struck-through regular price,
+   so the badge returns. */
+.wc-block-product:not(:has(.khazaf-card__price del)) .khazaf-card__media .wc-block-components-product-sale-badge,
+.khazaf-product__price:not(:has(del)) .wp-block-woocommerce-product-sale-badge {
 	display: none;
 }
 
