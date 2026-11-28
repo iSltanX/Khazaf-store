@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:39:03+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:39:34+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -660,8 +660,8 @@ msgid "Category: "
 msgstr "القسم: "
 
 #: patterns/hidden-single-product.php:101
-msgid "About this piece"
-msgstr "عن القطعة"
+msgid "Description"
+msgstr "الوصف"
 
 #: patterns/hidden-single-product.php:111
 msgid "Specifications"

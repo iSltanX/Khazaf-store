@@ -98,7 +98,7 @@ $khazaf_store_meta_categories = khazaf_store_block_attrs(
 <div class="wp-block-woocommerce-product-details alignwide khazaf-product__details" style="margin-top:var(--wp--preset--spacing--80)"><!-- wp:accordion -->
 <div role="group" class="wp-block-accordion"><!-- wp:accordion-item {"openByDefault":true} -->
 <div class="wp-block-accordion-item is-open"><!-- wp:accordion-heading {"level":2} -->
-<h2 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title"><?php esc_html_e( 'About this piece', 'khazaf-store' ); ?></span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h2>
+<h2 class="wp-block-accordion-heading has-icon has-icon-right"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title"><?php esc_html_e( 'Description', 'khazaf-store' ); ?></span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h2>
 <!-- /wp:accordion-heading -->
 
 <!-- wp:accordion-panel -->
