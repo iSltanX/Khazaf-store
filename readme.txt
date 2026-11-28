@@ -100,7 +100,7 @@ What the theme does:
 * Text and controls meet the AA contrast ratios in the default style and its three variations.
 * Pages reflow at 320 pixels, and nothing is lost when text spacing is increased.
 * Touch targets are at least 24 by 24 pixels. The menu, search, cart, add to cart and checkout buttons, and the tab bar on phones, are at least 44.
-* One h1 on every template, landmarks for the header, main content and footer, and a skip link from WordPress.
+* One h1 on every template but "Page (no title)", which prints none of its own: it is for pages whose content starts with their own heading. Landmarks for the header, main content and footer, and a skip link from WordPress.
 * Motion stops when the visitor asks for reduced motion.
 
 Known limits, which come from blocks the theme styles but does not write:
