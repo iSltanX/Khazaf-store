@@ -15,7 +15,7 @@ Khazaf Store is a block theme for online stores. It was designed in Arabic first
 
 The design follows one idea: the dot (nuqta) balances the letter, and the line balances the page. Thin lines organize the content instead of boxes and shadows, and a single saffron accent marks what matters: discounts, ratings, the cart count.
 
-* Two typefaces only: Cairo for headings, prices and buttons, Almarai for reading. Both are bundled; no font is loaded from another site.
+* Cairo for headings, prices and buttons, Almarai for reading, and Khazaf Digits, a small font made from Almarai's digits, for number fields. All three are bundled; no font is loaded from another site.
 * Prices are set in the text color, sale prices included; a regular price beside a sale price is struck through in a quieter tone. On the theme's product cards and on the product page, a discount badge shows beside that struck-through price, and is hidden where there is none.
 * Text links are underlined. Links, buttons and menus in the theme's templates and patterns work with the keyboard and show a visible focus indicator; known limits in blocks from WooCommerce and WordPress are listed under Accessibility.
 * A Dark style and two more variations, Nili and Hajar.

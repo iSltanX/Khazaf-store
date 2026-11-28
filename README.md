@@ -23,7 +23,7 @@
 ## ما يفعله
 
 - **قالب كتلي كامل.** كل قالب صفحة وجزء ونمط يُحرَّر من محرر الموقع. لا صفحة إعدادات، ولا منشئ صفحات.
-- **الاتجاه من أصل التصميم.** خصائص CSS منطقية في كل ملف، فلا ملف `rtl.css` ولا قلب للصفحة. يعمل بالعربية وبالإنجليزية من الشيفرة نفسها.
+- **الاتجاه من أصل التصميم.** يرتّب القالب الصفحة بخصائص CSS منطقية، فلا ملف `rtl.css` ولا قلب للصفحة. والصورة التي يحاذيها كاتبها يسارًا أو يمينًا في المحرر الكلاسيكي تبقى في الجهة التي اختارها. يعمل بالعربية وبالإنجليزية من الشيفرة نفسها.
 - **خطّان في الحزمة.** القاهرة للعناوين والأسعار، والمراعي للقراءة، في ستة ملفات woff2. لا يُحمَّل خط من موقع آخر.
 - **أرقام حقل الكمية كأرقام الأسعار.** المتصفح يرسم حقول الأرقام بأرقام نظام الزائر لا بأرقام الصفحة، فتظهر الكمية «٤» بجوار سعر مكتوب «140.00» إذا كان نظامه يكتب الأرقام الهندية. فمع القالب خط صغير، Khazaf Digits، في ملفين، فيه أرقام المراعي على رموز تلك الأرقام، فتُقرأ الكمية «4» كالسعر بجوارها. بلا JavaScript.
 - **قوالب WooCommerce.** المتجر والتصفية، والبحث، وصفحة المنتج، والسلة، وإتمام الطلب بترويسته وتذييله، وتأكيد الطلب، وصفحة «قريبًا».
@@ -172,7 +172,7 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 ## What it does
 
 - **A full block theme.** Every template, template part and pattern is edited in the Site Editor. No settings page, no page builder.
-- **Direction is part of the design.** Logical CSS properties in every file, so there is no `rtl.css` and no mirrored page. Arabic and English run on the same code.
+- **Direction is part of the design.** The theme lays out the page with logical CSS properties, so there is no `rtl.css` and no mirrored page. An image its author floats left or right in the classic editor stays on the side the author chose. Arabic and English run on the same code.
 - **Two bundled typefaces.** Cairo for headings and prices, Almarai for reading, in six woff2 files. No font is loaded from another site.
 - **A quantity reads like the price beside it.** A browser draws number fields with the digits of the visitor's system, not the page's, so a quantity reads "٤" beside a price written "140.00" where the system writes Arabic-Indic digits. The theme carries a small font, Khazaf Digits, in two files: Almarai's digits on those code points, so the quantity reads "4" like the price next to it. No JavaScript.
 - **WooCommerce templates.** Shop with filters, search, single product, cart, checkout with its own header and footer, order confirmation, and coming soon.
