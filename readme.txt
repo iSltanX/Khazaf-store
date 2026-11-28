@@ -7,7 +7,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A calm, honest block theme for WooCommerce, designed Arabic-first with full RTL support, clear prices and visible focus.
+A block theme for WooCommerce, designed Arabic-first with full RTL support and visible focus. Every number a shopper sees comes from your store.
 
 == Description ==
 

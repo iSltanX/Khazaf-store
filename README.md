@@ -4,7 +4,7 @@
 
 <p align="center">
   قالب كتلي مجاني لمتاجر WooCommerce، كُتب للعربية أولًا.<br>
-  يعرض ما يقوله متجرك كما هو: سعر واضح، وخصم بسعره السابق، وبلا تتبّع.
+  كل رقم يراه المشتري يأتي من متجرك، ولا تظهر شارة خصم إلا بجوار السعر قبل الخصم. ولا يضيف القالب تتبّعًا.
 </p>
 
 <p align="center">
@@ -35,9 +35,9 @@
 
 ## ما لا يفعله
 
-- **لا يضيف وظائف.** شريط الشحن المجاني، وزر واتساب، وسطر السجل التجاري، ورمز الريال الجديد، والوضع الداكن للزائر في الإضافة المرافقة [Khazaf Tools](https://bysltan.com/themes/khazaf-tools). القالب للعرض وحده، كما يطلب دليل قوالب WordPress.org.
-- **لا يطبع وسوم SEO ولا إشعار ملفات الارتباط.** هذه عمل إضافات تختارها أنت.
-- **لا يتتبّع، ولا يتصل بموقع آخر، ولا يضع ملف ارتباط.** WooCommerce نفسه يضع ملفات ارتباط للسلة والجلسة ولميزة «إسناد الطلبات»، وتُطفأ الأخيرة من إعداداته.
+- **لا يضيف وظائف.** شريط الشحن المجاني، وزر واتساب، وبيانات المنشأة، ورمز الريال الجديد، والوضع الداكن للزائر في الإضافة المرافقة [Khazaf Tools](https://bysltan.com/themes/khazaf-tools). القالب للعرض وحده، كما يطلب دليل قوالب WordPress.org.
+- **لا يطبع وسوم SEO ولا إشعار ملفات تعريف الارتباط.** هذه عمل إضافات تختارها أنت.
+- **لا يتتبّع، ولا يتصل بموقع آخر، ولا يضع ملف تعريف ارتباط.** WooCommerce نفسه يضع ملفات تعريف الارتباط للسلة والجلسة ولميزة «إسناد الطلبات»، وتُطفأ الأخيرة من إعداداته.
 - **لا يحمل وسم accessibility-ready بعد.** بُني على WCAG 2.2 بالمستوى AA وفُحص بـaxe ولوحة المفاتيح. والوسم يُطلب بعد التجربة بقارئ شاشة على أجهزة حقيقية. والقيود المعروفة من كتل WooCommerce مكتوبة في قسم Accessibility من `readme.txt`.
 - **لا يستورد محتوى تجريبيًّا.**
 
@@ -160,7 +160,7 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 
 <p align="center">
   A free block theme for WooCommerce, written Arabic-first.<br>
-  It shows what your store says, as it is: a clear price, a discount beside its earlier price, no tracking.
+  Every number a shopper sees comes from your store, and a sale badge shows only beside the regular price. The theme adds no tracking.
 </p>
 
 <p align="center">
@@ -184,7 +184,7 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 
 ## What it does not do
 
-- **It adds no features.** The free-shipping bar, WhatsApp button, business registration line, new riyal sign and visitor dark mode are in the companion plugin, [Khazaf Tools](https://bysltan.com/themes/khazaf-tools?lang=en). The theme is presentation only, as the WordPress.org theme guidelines ask.
+- **It adds no features.** The free-shipping bar, WhatsApp button, Business Details, new riyal sign and visitor dark mode are in the companion plugin, [Khazaf Tools](https://bysltan.com/themes/khazaf-tools?lang=en). The theme is presentation only, as the WordPress.org theme guidelines ask.
 - **It prints no SEO tags and no cookie notice.** Those belong to plugins you choose.
 - **It does not track, contact another site, or set a cookie.** WooCommerce itself sets cookies for the cart, the session and its Order Attribution feature; the last can be turned off in its settings.
 - **It does not carry the accessibility-ready tag yet.** It was built against WCAG 2.2 level AA and checked with axe and by keyboard. The tag is requested after testing with screen readers on real devices. The known limits of the WooCommerce blocks are listed under Accessibility in `readme.txt`.

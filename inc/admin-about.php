@@ -46,7 +46,7 @@ if ( ! function_exists( 'khazaf_store_render_about_page' ) ) :
 		<div class="wrap">
 			<h1><?php esc_html_e( 'About Khazaf', 'khazaf-store' ); ?></h1>
 
-			<p><?php esc_html_e( 'Khazaf Store is a calm, honest block theme for WooCommerce stores, designed Arabic-first with full right-to-left support.', 'khazaf-store' ); ?></p>
+			<p><?php esc_html_e( 'Khazaf Store is a block theme for WooCommerce stores, designed Arabic-first with full right-to-left support. Every number a shopper sees comes from your store.', 'khazaf-store' ); ?></p>
 
 			<p>
 				<?php
