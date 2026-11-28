@@ -3,7 +3,7 @@ Contributors: bysltanx
 Requires at least: 7.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -119,6 +119,22 @@ Known limits, which come from blocks the theme styles but does not write:
 These belong to WooCommerce and WordPress and are fixed there. The theme does not hide them with code of its own.
 
 == Changelog ==
+
+= 1.1.0 =
+28 November 2026.
+
+* The theme description states what the theme does: every number a shopper sees comes from your store.
+* The checkout header shows the store name and the link back to the cart. The lock and the "Secure checkout" note are gone.
+* The default front page shows the site logo beside the store name when one is set, and the name, tagline and shop button alone otherwise. The dallah drawing stays in the Hero pattern.
+* "Most loved" is now "Best sellers". It lists only products that have sold, and the whole section stays hidden until one has.
+* On the product page, "You may also like" is hidden when no product is related.
+* On the product page, the sale badge shows only beside a struck-through regular price, as on product cards. The Product spotlight pattern now shows its sale badge beside a struck-through price.
+* The product description panel is titled "Description".
+* The 404 page is headed "Page not found".
+* An empty product section reads "No products here right now."
+* The footer credit reads "Khazaf Store theme by Sultan".
+* Without WooCommerce, the search fields search the site, the 404 page has one button back to the home page, and Shop by category is headed Categories, with no link to a shop.
+* Readme: the keyboard, sale badge and defaults claims are exact; the percentage sale badge needs WooCommerce 11.3 or later; the Front Page template and its Content block are explained; the companion plugin is no longer recommended here until it is in the directory.
 
 = 1.0.0 =
 First release.

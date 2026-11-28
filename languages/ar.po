@@ -2,10 +2,10 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Khazaf Store 1.0.0\n"
+"Project-Id-Version: Khazaf Store 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
 "POT-Creation-Date: 2026-11-28T11:50:37+00:00\n"
-"PO-Revision-Date: 2026-11-28 11:38+0000\n"
+"PO-Revision-Date: 2026-11-28 12:02+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
 "Language: ar\n"

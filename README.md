@@ -11,7 +11,7 @@
   <a href="https://bysltan.com/themes/khazaf">صفحة القالب</a> ·
   <a href="#english">English</a> ·
   <a href="LICENSE">الرخصة: GPLv2 أو أحدث</a> ·
-  الإصدار 1.0.0
+  الإصدار 1.1.0
 </p>
 
 <p align="center">
@@ -166,7 +166,7 @@ Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط �
 <p align="center">
   <a href="https://bysltan.com/themes/khazaf?lang=en">Theme page</a> ·
   <a href="LICENSE">License: GPLv2 or later</a> ·
-  Version 1.0.0
+  Version 1.1.0
 </p>
 
 ## What it does
