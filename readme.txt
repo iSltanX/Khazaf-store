@@ -168,7 +168,7 @@ Source: https://fonts.google.com/specimen/Almarai
 Files: assets/fonts/almarai/ (Arabic and Latin subsets, weights 400 and 700)
 
 Khazaf Digits
-A modified subset of Almarai: its ten digits, period and comma, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators, and renamed as the license asks. Used for number fields.
+A modified subset of Almarai: its ten digits, period and comma, placed on the Arabic-Indic digits and the Arabic decimal and thousands separators, and distributed under a name of its own. Used for number fields.
 Copyright 2018 Boutros International
 Copyright 2019 The Almarai Project Authors
 Modified by Sultan, 2026

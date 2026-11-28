@@ -10,8 +10,9 @@ property changes that, but the font the field is drawn with can. style.css
 uses this font for number fields, so a quantity reads like the prices
 around it.
 
-The font is a subset of Almarai (SIL Open Font License 1.1), modified and
-renamed as the license asks. It holds nothing but those twelve glyphs.
+The font is a modified subset of Almarai, distributed under a name of its
+own under the SIL Open Font License 1.1. It holds nothing but those twelve
+glyphs.
 
 Usage, from the theme's root, with fontTools and brotli installed:
 

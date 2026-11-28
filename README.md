@@ -144,7 +144,7 @@ unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.D
 Khazaf Store WordPress Theme, Copyright 2026 Sultan. يُوزَّع بشروط رخصة GNU العمومية، الإصدار الثاني أو أي إصدار لاحق ([LICENSE](LICENSE)).
 
 - الخطّان القاهرة والمراعي بترخيص SIL Open Font License 1.1، ورخصتاهما في `assets/fonts/`.
-- Khazaf Digits جزء معدَّل من المراعي بالترخيص نفسه، غُيّر اسمه كما تشترط الرخصة. يبنيه `tools/build-digits-font.py`.
+- Khazaf Digits جزء معدَّل من المراعي، يُوزَّع باسم مستقل تحت SIL OFL 1.1. يبنيه `tools/build-digits-font.py`.
 - الرسوم والأيقونات من عمل سلطان، بترخيص GPLv2 أو أحدث.
 - التفاصيل في قسم Resources من `readme.txt`.
 
@@ -291,7 +291,7 @@ The number is raised in: `Version` in `style.css`, `Stable tag` and the changelo
 Khazaf Store WordPress Theme, Copyright 2026 Sultan. Distributed under the GNU General Public License, version 2 or any later version ([LICENSE](LICENSE)).
 
 - Cairo and Almarai are under the SIL Open Font License 1.1; their licenses are in `assets/fonts/`.
-- Khazaf Digits is a modified subset of Almarai under the same license, renamed as the license asks. `tools/build-digits-font.py` builds it.
+- Khazaf Digits is a modified subset of Almarai, distributed under a name of its own under the SIL OFL 1.1. `tools/build-digits-font.py` builds it.
 - The drawings and icons are Sultan's work, under GPLv2 or later.
 - Details are in the Resources section of `readme.txt`.
 
