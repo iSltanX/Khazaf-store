@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:41:34+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:41:49+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -127,7 +127,7 @@ msgid "Version %s"
 msgstr "الإصدار %s"
 
 #. translators: %s: Theme author name, linked to the author's website.
-#: inc/admin-about.php:65 patterns/footer.php:151
+#: inc/admin-about.php:65
 #, php-format
 msgid "Designed and developed by %s"
 msgstr "تصميم وتطوير: %s"
@@ -390,6 +390,12 @@ msgstr "المتجر"
 #: patterns/footer.php:115 patterns/footer.php:118
 msgid "Help"
 msgstr "المساعدة"
+
+#. translators: %s: Theme author name, linked to the author's website. The line credits the theme the store runs on, not the design of the store itself.
+#: patterns/footer.php:151
+#, php-format
+msgid "Khazaf Store theme by %s"
+msgstr "قالب «خزف» من %s"
 
 #: patterns/header.php
 msgctxt "Pattern title"

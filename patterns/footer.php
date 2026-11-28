@@ -147,8 +147,8 @@ if ( ! is_wp_error( $khazaf_store_shop_terms ) ) {
 <p class="has-ink-3-color has-text-color has-x-small-font-size">
 <?php
 printf(
-	/* translators: %s: Theme author name, linked to the author's website. */
-	esc_html__( 'Designed and developed by %s', 'khazaf-store' ),
+	/* translators: %s: Theme author name, linked to the author's website. The line credits the theme the store runs on, not the design of the store itself. */
+	esc_html__( 'Khazaf Store theme by %s', 'khazaf-store' ),
 	'<a href="' . esc_url( 'https://bysltan.com/themes' ) . '">' . esc_html__( 'Sultan', 'khazaf-store' ) . '</a>'
 );
 ?>
