@@ -64,15 +64,15 @@ Yes. Replies are nested under their comment, up to the depth set in Settings > D
 
 The theme is written in English and ships with a complete Arabic translation in the languages folder, together with a POT file for other languages. When your site language is Arabic and no language pack for the theme is installed, every text the theme adds appears in Arabic and the layout reads right to left. A translation from translate.wordpress.org, once one exists for your language, replaces the bundled file.
 
-= Which plugins does the theme work with? =
+= Which plugins were tried with the theme? =
 
-The theme needs none. Two were tested with its templates in November 2026 and work without any change: TI WooCommerce Wishlist (its button appears by itself under Add to cart) and FiboSearch (insert its block in the header in place of the search block). Their look comes from their own settings.
+The theme needs none. Two were tried with its templates in November 2026 and work without any change: TI WooCommerce Wishlist (its button appears by itself under Add to cart) and FiboSearch (insert its block in the header in place of the search block). Their look comes from their own settings.
 
 The product page already shows options as buttons, so a swatches plugin is not needed. Plugins that add their buttons through the classic WooCommerce templates, such as compare buttons, do not appear by themselves in block templates.
 
-= Which plugins do Saudi stores usually add? =
+= Are there payment and shipping plugins for Saudi Arabia? =
 
-These are in the WordPress.org directory as of November 2026. They were not tested with the theme, because each needs a merchant account with its provider; check that the one you choose supports the block-based checkout. Payments: Moyasar, Tabby Checkout, Tamara Checkout. Shipping: Torod, OTO Shipping Gateway, SMSA Shipping (official), Aramex eCommCore.
+These are in the WordPress.org directory as of November 2026. They were not tried with the theme, because each needs a merchant account with its provider; check that the one you choose supports the block-based checkout. Payments: Moyasar, Tabby Checkout, Tamara Checkout. Shipping: Torod, OTO Shipping Gateway, SMSA Shipping (official), Aramex eCommCore.
 
 = Does the theme add SEO tags or a cookie notice? =
 
