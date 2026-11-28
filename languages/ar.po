@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:38:34+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:39:03+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -79,8 +79,8 @@ msgid "Save "
 msgstr "وفّر "
 
 #: functions.php:394
-msgid "New pieces are on their way. Check back soon."
-msgstr "قطع جديدة في الطريق. عُد إلينا قريبًا."
+msgid "No products here right now."
+msgstr "لا منتجات في هذا القسم الآن."
 
 #: functions.php:422
 msgctxt "pattern category"

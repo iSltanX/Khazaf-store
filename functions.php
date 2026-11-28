@@ -391,7 +391,7 @@ if ( ! function_exists( 'khazaf_store_product_collection_markup' ) ) :
 			. '<!-- /wp:woocommerce/product-template -->' . "\n\n"
 			. '<!-- wp:woocommerce/product-collection-no-results -->' . "\n"
 			. '<!-- wp:paragraph {"textColor":"ink-2"} -->' . "\n"
-			. '<p class="has-ink-2-color has-text-color">' . esc_html__( 'New pieces are on their way. Check back soon.', 'khazaf-store' ) . '</p>' . "\n"
+			. '<p class="has-ink-2-color has-text-color">' . esc_html__( 'No products here right now.', 'khazaf-store' ) . '</p>' . "\n"
 			. '<!-- /wp:paragraph -->' . "\n"
 			. '<!-- /wp:woocommerce/product-collection-no-results --></div>' . "\n"
 			. '<!-- /wp:woocommerce/product-collection -->';
