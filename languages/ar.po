@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:39:34+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:40:52+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -439,7 +439,7 @@ msgctxt "Pattern description"
 msgid "A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider."
 msgstr "صدر صفحة ثابت فيه سطر قصير فوق العنوان، والعنوان الرئيسي، وجملة واحدة، وزرّان، ورسم. نصوصه نائبة تكتب مكانها نصوصك. بلا شرائح متحركة."
 
-#: patterns/hero.php:20 patterns/hidden-front-hero.php:18
+#: patterns/hero.php:20 patterns/hidden-front-hero.php:34
 msgctxt "block name"
 msgid "Hero"
 msgstr "صدر الصفحة"
@@ -464,7 +464,7 @@ msgstr "تسوّق المجموعة"
 msgid "See what is new"
 msgstr "اكتشف الجديد"
 
-#: patterns/hero.php:49 patterns/hidden-front-hero.php:37
+#: patterns/hero.php:49
 msgid "A drawing of a dallah"
 msgstr "رسم لدلّة"
 
@@ -545,10 +545,10 @@ msgstr "صدر الصفحة الرئيسية"
 
 #: patterns/hidden-front-hero.php
 msgctxt "Pattern description"
-msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and a drawing. It shows only what the site itself says; for your own headline, replace it with the Hero pattern."
-msgstr "مطلع الصفحة الرئيسية: اسم المتجر عنوانًا للصفحة، ووصفه، وزر إلى المتجر حين يعمل WooCommerce، ورسم. لا يعرض إلا ما يقوله الموقع نفسه. وإن أردت عنوانًا من عندك فاستبدل به نمط «صدر الصفحة»."
+msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. It shows only what the site itself says; for your own headline and a drawing, replace it with the Hero pattern."
+msgstr "مطلع الصفحة الرئيسية: اسم المتجر عنوانًا للصفحة، ووصفه، وزر إلى المتجر حين يعمل WooCommerce، وشعار الموقع إن أضفته. لا يعرض إلا ما يقوله الموقع نفسه. وإن أردت عنوانًا من عندك ورسمًا فاستبدل به نمط «صدر الصفحة»."
 
-#: patterns/hidden-front-hero.php:28
+#: patterns/hidden-front-hero.php:27
 msgid "Shop all products"
 msgstr "تسوّق كل المنتجات"
 

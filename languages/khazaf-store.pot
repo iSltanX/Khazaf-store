@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T11:39:34+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:40:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: khazaf-store\n"
@@ -456,7 +456,7 @@ msgid "A still hero with a short line above the heading, the main heading, one s
 msgstr ""
 
 #: patterns/hero.php:20
-#: patterns/hidden-front-hero.php:18
+#: patterns/hidden-front-hero.php:34
 msgctxt "block name"
 msgid "Hero"
 msgstr ""
@@ -483,7 +483,6 @@ msgid "See what is new"
 msgstr ""
 
 #: patterns/hero.php:49
-#: patterns/hidden-front-hero.php:37
 msgid "A drawing of a dallah"
 msgstr ""
 
@@ -565,10 +564,10 @@ msgstr ""
 
 #: patterns/hidden-front-hero.php
 msgctxt "Pattern description"
-msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and a drawing. It shows only what the site itself says; for your own headline, replace it with the Hero pattern."
+msgid "The opening of the front page: the store name as the page heading, its tagline, a button to the shop when WooCommerce is active, and the site logo when one is set. It shows only what the site itself says; for your own headline and a drawing, replace it with the Hero pattern."
 msgstr ""
 
-#: patterns/hidden-front-hero.php:28
+#: patterns/hidden-front-hero.php:27
 msgid "Shop all products"
 msgstr ""
 

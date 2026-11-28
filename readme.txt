@@ -40,7 +40,7 @@ Go to Appearance > Editor > Styles and choose Dark.
 
 = What does the front page show? =
 
-With a static front page (Settings > Reading), the front page opens with your site title and tagline, then shows your categories, best sellers and new arrivals. The product sections and the button to the shop appear only when WooCommerce is active. If the front page is set to show your latest posts, it shows them as on the blog.
+With a static front page (Settings > Reading), the front page opens with your site title, its tagline and, once you set one, your site logo, then shows your categories, best sellers and new arrivals. The product sections and the button to the shop appear only when WooCommerce is active. If the front page is set to show your latest posts, it shows them as on the blog.
 
 To add your own headline, shipping terms, a story or customer quotes, edit Appearance > Editor > Templates > Front Page and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each comes with placeholder text for you to replace.
 
