@@ -42,7 +42,7 @@ Go to Appearance > Editor > Styles and choose Dark.
 
 With a static front page (Settings > Reading), the front page opens with your site title, its tagline and, once you set one, your site logo, then shows your categories, best sellers and new arrivals. The product sections and the button to the shop appear only when WooCommerce is active. If the front page is set to show your latest posts, it shows them as on the blog.
 
-To add your own headline, shipping terms, a story or customer quotes, edit Appearance > Editor > Templates > Front Page and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each comes with placeholder text for you to replace.
+To add your own headline, shipping terms, a story or customer quotes, edit Appearance > Editor > Templates > Front Page and insert the Hero, Trust strip, Craft story or Testimonials patterns. Each holds short instructions written as its text, such as "Write your main heading here", which show on the site as they are until you write over them. The button of the Newsletter invitation pattern leads nowhere until you link it to your signup page.
 
 = Where do I write my shipping terms and my registration numbers? =
 
