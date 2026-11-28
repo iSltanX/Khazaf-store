@@ -132,10 +132,10 @@ git archive --format=zip --prefix=khazaf-store/ -o ../khazaf-store.zip HEAD
 ثم تحقّق، وهذا الأمر يجب ألا يُخرج شيئًا:
 
 ```bash
-unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|SECURITY\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
 ```
 
-ما يُستبعد من الحزمة محدّد في `.gitattributes` بـ`export-ignore`: هذا الملف، و`tools/`، و`.github/`، وملفا تعليمات العمل.
+ما يُستبعد من الحزمة محدّد في `.gitattributes` بـ`export-ignore`: هذا الملف، و`SECURITY.md`، و`tools/`، و`.github/`، وملفا تعليمات العمل.
 
 ### الإصدار
 
@@ -281,10 +281,10 @@ git archive --format=zip --prefix=khazaf-store/ -o ../khazaf-store.zip HEAD
 Then check it; this command must print nothing:
 
 ```bash
-unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
+unzip -l ../khazaf-store.zip | grep -E '/\.|README\.md|SECURITY\.md|AGENTS\.md|CLAUDE\.md|\.DS_Store|\.po~|\.l10n\.php|/tools/'
 ```
 
-What stays out of the package is listed in `.gitattributes` with `export-ignore`: this file, `tools/`, `.github/`, and the two working-instruction files.
+What stays out of the package is listed in `.gitattributes` with `export-ignore`: this file, `SECURITY.md`, `tools/`, `.github/`, and the two working-instruction files.
 
 ### Releasing
 
