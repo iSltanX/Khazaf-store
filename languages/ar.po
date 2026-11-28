@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T12:12:20+00:00\n"
+"POT-Creation-Date: 2026-11-28T12:13:30+00:00\n"
 "PO-Revision-Date: 2026-11-28 12:02+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -228,8 +228,8 @@ msgstr "تذييل صفحة إتمام الطلب"
 
 #: patterns/checkout-footer.php
 msgctxt "Pattern description"
-msgid "A quiet footer for the checkout: the copyright line and the store policies, nothing that leads away from paying."
-msgstr "تذييل هادئ لصفحة إتمام الطلب: سطر حقوق النشر وسياسات المتجر، ولا شيء يُبعد عن الدفع."
+msgid "A quiet footer for the checkout: the copyright line and the store policies."
+msgstr "تذييل هادئ لصفحة إتمام الطلب: سطر حقوق النشر وسياسات المتجر."
 
 #: patterns/checkout-footer.php:32
 msgctxt "block name"
@@ -455,8 +455,8 @@ msgstr "صدر الصفحة"
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider."
-msgstr "صدر صفحة ثابت فيه سطر قصير فوق العنوان، والعنوان الرئيسي، وجملة واحدة، وزرّان، ورسم. نصوصه نائبة تكتب مكانها نصوصك. بلا شرائح متحركة."
+msgid "A hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over."
+msgstr "صدر صفحة فيه سطر قصير فوق العنوان، والعنوان الرئيسي، وجملة واحدة، وزرّان، ورسم. نصوصه نائبة تكتب مكانها نصوصك."
 
 #: patterns/hero.php:20 patterns/hidden-front-hero.php:34
 msgctxt "block name"
@@ -949,8 +949,8 @@ msgstr "آراء العملاء"
 
 #: patterns/testimonials.php
 msgctxt "Pattern description"
-msgid "Three places for customer quotes, each with a name and a city. The pattern ships with no quotes: write your own customers' words."
-msgstr "ثلاثة مواضع لأقوال العملاء، مع كل قول اسم ومدينة. النمط يأتي بلا أقوال: اكتب كلام عملائك أنفسهم."
+msgid "Three places for customer quotes, each with a name and a city. They hold instructions for you to write over with your own customers' words."
+msgstr "ثلاثة مواضع لأقوال العملاء، مع كل قول اسم ومدينة. وفيها تعليمات تكتب فوقها كلام عملائك أنفسهم."
 
 #: patterns/testimonials.php:23
 msgid "Write here what a customer told you, in their own words."

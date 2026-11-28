@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T12:12:20+00:00\n"
+"POT-Creation-Date: 2026-11-28T12:13:30+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: khazaf-store\n"
@@ -232,7 +232,7 @@ msgstr ""
 
 #: patterns/checkout-footer.php
 msgctxt "Pattern description"
-msgid "A quiet footer for the checkout: the copyright line and the store policies, nothing that leads away from paying."
+msgid "A quiet footer for the checkout: the copyright line and the store policies."
 msgstr ""
 
 #: patterns/checkout-footer.php:32
@@ -469,7 +469,7 @@ msgstr ""
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider."
+msgid "A hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over."
 msgstr ""
 
 #: patterns/hero.php:20
@@ -968,7 +968,7 @@ msgstr ""
 
 #: patterns/testimonials.php
 msgctxt "Pattern description"
-msgid "Three places for customer quotes, each with a name and a city. The pattern ships with no quotes: write your own customers' words."
+msgid "Three places for customer quotes, each with a name and a city. They hold instructions for you to write over with your own customers' words."
 msgstr ""
 
 #: patterns/testimonials.php:23

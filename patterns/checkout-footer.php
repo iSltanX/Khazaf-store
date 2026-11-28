@@ -4,7 +4,7 @@
  * Slug: khazaf-store/checkout-footer
  * Categories: footer
  * Block Types: core/template-part/footer
- * Description: A quiet footer for the checkout: the copyright line and the store policies, nothing that leads away from paying.
+ * Description: A quiet footer for the checkout: the copyright line and the store policies.
  *
  * @package khazaf-store
  * @author  Sultan <https://bysltan.com/themes>

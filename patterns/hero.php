@@ -4,7 +4,7 @@
  * Slug: khazaf-store/hero
  * Categories: khazaf-store, banner, featured
  * Keywords: hero, banner, cover, intro
- * Description: A still hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over. No slider.
+ * Description: A hero with a short line above the heading, the main heading, one sentence, two buttons and a drawing. The text is a placeholder to write over.
  * Viewport width: 1440
  *
  * @package khazaf-store

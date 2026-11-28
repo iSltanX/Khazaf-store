@@ -4,7 +4,7 @@
  * Slug: khazaf-store/testimonials
  * Categories: khazaf-store, testimonials
  * Keywords: reviews, testimonials, quotes, customers
- * Description: Three places for customer quotes, each with a name and a city. The pattern ships with no quotes: write your own customers' words.
+ * Description: Three places for customer quotes, each with a name and a city. They hold instructions for you to write over with your own customers' words.
  * Viewport width: 1440
  *
  * @package khazaf-store
