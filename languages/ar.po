@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Khazaf Store 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/khazaf-store\n"
-"POT-Creation-Date: 2026-11-28T11:40:52+00:00\n"
+"POT-Creation-Date: 2026-11-28T11:41:34+00:00\n"
 "PO-Revision-Date: 2026-11-28 11:38+0000\n"
 "Last-Translator: Sultan\n"
 "Language-Team: Arabic\n"
@@ -483,8 +483,8 @@ msgid "Search the store"
 msgstr "ابحث في المتجر"
 
 #: patterns/hidden-404.php:36
-msgid "This page stepped off the line"
-msgstr "خرجت هذه الصفحة عن السطر"
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
 
 #: patterns/hidden-404.php:40
 msgid "Its link may have changed, or it was removed. Try a search, or start again from one of these:"

@@ -33,7 +33,7 @@ $khazaf_store_search = khazaf_store_block_attrs(
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"fontSize":"xxx-large"} -->
-<h1 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'This page stepped off the line', 'khazaf-store' ); ?></h1>
+<h1 class="wp-block-heading has-xxx-large-font-size"><?php esc_html_e( 'Page not found', 'khazaf-store' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"ink-2","fontSize":"large"} -->
